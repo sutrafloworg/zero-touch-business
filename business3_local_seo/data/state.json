@@ -1,12 +1,12 @@
 {
-  "total_runs": 29,
-  "total_emails_sent": 932,
+  "total_runs": 30,
+  "total_emails_sent": 998,
   "total_reports_generated": 0,
   "consecutive_failures": 0,
   "last_status": "OK",
-  "last_run": "2026-11-24T00:37:26.501238+00:00",
+  "last_run": "2026-12-01T03:30:35.987709+00:00",
   "last_scans": 60,
-  "last_alerts": 133,
+  "last_alerts": 156,
   "last_reports": 0,
-  "last_emails_sent": 60
+  "last_emails_sent": 66
 }
