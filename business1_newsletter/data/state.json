@@ -1,18 +1,8 @@
 {
-  "last_run": "2026-11-24T18:34:53.075567+00:00",
-  "issues_published": 30,
+  "last_run": "2026-12-02T03:53:11.202738+00:00",
+  "issues_published": 31,
   "consecutive_failures": 0,
   "last_published_urls": [
-    "https://openai.com/index/reimagining-advertising-with-ai",
-    "https://www.technologyreview.com/2026/09/22/1144867/dont-be-fooled-summer-ai-hype/",
-    "https://techcrunch.com/2026/09/21/metas-muse-is-outpacing-chatgpts-early-mobile-launch/",
-    "https://openai.com/index/advisory-group-on-mathematics-and-ai",
-    "https://openai.com/index/higgsfield-from-prompt-to-production-with-astra",
-    "https://openai.com/index/v7",
-    "https://openai.com/index/astra-for-law",
-    "https://openai.com/index/helping-older-adults-use-ai-in-everyday-life",
-    "https://techcrunch.com/2026/09/21/openai-forms-math-advisory-group-as-its-ai-resolves-more-than-100-open-problems/",
-    "https://techcrunch.com/2026/09/21/metas-ai-agent-has-been-blocked-from-using-amazon-com/",
     "https://openai.com/index/ringg",
     "https://www.technologyreview.com/2026/09/28/1145230/when-can-we-say-ai-made-a-scientific-discovery/",
     "https://www.technologyreview.com/2026/09/23/1144940/ai-hype-index-ai-loves-cheating/",
@@ -102,11 +92,21 @@
     "https://openai.com/index/research-acceleration-jagged-frontier",
     "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "https://openai.com/index/advancing-chip-design-with-our-models",
-    "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/"
+    "https://www.technologyreview.com/2026/11/24/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+    "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
+    "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+    "https://openai.com/business/customer-stories/netomi-2026",
+    "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+    "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
+    "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+    "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+    "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+    "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
   ],
-  "affiliate_rotation_index": 66,
+  "affiliate_rotation_index": 68,
   "pending_retry": [],
   "total_subscribers_last_check": 2,
   "last_status": "OK",
-  "last_broadcast_id": "27264893"
+  "last_broadcast_id": "27413319"
 }
