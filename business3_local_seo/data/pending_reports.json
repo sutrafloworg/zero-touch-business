@@ -114263,12 +114263,495 @@
             "category_avg_rating": 4.9,
             "position_summary": "competitive"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 4.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Nov 02",
+              "rank": 2
+            },
+            {
+              "date": "Nov 16",
+              "rank": 2
+            },
+            {
+              "date": "Dec 01",
+              "rank": 16
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Nov 02",
+              "reviews": 14
+            },
+            {
+              "date": "Nov 16",
+              "reviews": 15
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 15
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              2,
+              2,
+              16
+            ],
+            "dates": [
+              "Nov 02",
+              "Nov 16",
+              "Dec 01"
+            ],
+            "direction": "declining",
+            "best_rank": 2,
+            "worst_rank": 16
+          },
+          "review_velocity": {
+            "per_week": 0.25,
+            "total_gained": 1,
+            "weeks": 4.0,
+            "verdict": "slow"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "Jessica Kaufman \u2013 Luxury Real Estate Expert | NY & FL",
+              "rating": 5.0,
+              "reviews": 17,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJTXMr7dtZwokRB8a1G-DUwFY"
+            },
+            {
+              "rank": 2,
+              "name": "Brian K. Lewis | NYC Luxury Property Sales",
+              "rating": 5.0,
+              "reviews": 18,
+              "review_velocity": 0.32,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJaaxnbJtZwokROeCd5SdOdrk"
+            },
+            {
+              "rank": 3,
+              "name": "Sere Conde Luxury Realtor",
+              "rating": 5.0,
+              "reviews": 29,
+              "review_velocity": 0.13,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJTffV-FNZwokRKncqfNtNh7c"
+            },
+            {
+              "rank": 4,
+              "name": "Fausto Rodriguez | Upper East Side \u2022 Tribeca \u2022 Manhattan \u2022 New York City Luxury Real Estate | BARNES International Realty",
+              "rating": 5.0,
+              "reviews": 3,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJI0ntMfhZwokRMoDNkhB1I1A"
+            },
+            {
+              "rank": 5,
+              "name": "SERHANT. - NYC Real Estate Agency",
+              "rating": 4.4,
+              "reviews": 98,
+              "review_velocity": 0.22,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJs0GwcsBbwokRIXdZ0KN3kv8"
+            },
+            {
+              "rank": 6,
+              "name": "NestApple",
+              "rating": 5.0,
+              "reviews": 146,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJAaj-v7hZwokRTq8eO8cCnfM"
+            },
+            {
+              "rank": 7,
+              "name": "Luxury NYC Living",
+              "rating": 5.0,
+              "reviews": 1,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJ62-_6KZZwokRdMU3UgpiP0M"
+            },
+            {
+              "rank": 8,
+              "name": "Digs Realty Group",
+              "rating": 5.0,
+              "reviews": 212,
+              "review_velocity": 1.14,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJGSnPdIlYwokRXwj7OWC3IlI"
+            },
+            {
+              "rank": 9,
+              "name": "N\u014cVEM Real Estate | Top 1% NYC Realtors",
+              "rating": 5.0,
+              "reviews": 86,
+              "review_velocity": -0.23,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJ7xrBfrNZwokRcC2Y-nYn0UI"
+            },
+            {
+              "rank": 10,
+              "name": "Noble Black & Partners Real Estate",
+              "rating": 4.9,
+              "reviews": 90,
+              "review_velocity": -0.3,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJbYR_w_pYwokRECeXDDTKWmU"
+            },
+            {
+              "rank": 11,
+              "name": "The NYC Luxury Homes (By Appointment Only)",
+              "rating": 5.0,
+              "reviews": 4,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJnfdGHJ1ZwokR73RZnOvFzU4"
+            },
+            {
+              "rank": 12,
+              "name": "Michael Bhagwandin - New York City - FIND Real Estate",
+              "rating": 5.0,
+              "reviews": 47,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJz9p-URtZwokRbfsXD0xndIs"
+            },
+            {
+              "rank": 13,
+              "name": "Apple Luo \u7ebd\u7ea6\u4e13\u4e1a\u5730\u4ea7\u7ecf\u7eaa\u7f57\u5c0f\u59d0 New York Luxury Real Estate Agent Apple Luo",
+              "rating": 5.0,
+              "reviews": 30,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJ6UaC6xNZwokRjHCOFW7_klk"
+            },
+            {
+              "rank": 14,
+              "name": "ELIKA Real Estate",
+              "rating": 4.9,
+              "reviews": 73,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJISZMRRFawokRXE4xjDMVuxU"
+            },
+            {
+              "rank": 15,
+              "name": "Sydney Blumstein New York Real Estate Expert",
+              "rating": 5.0,
+              "reviews": 63,
+              "review_velocity": 0.22,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJQx9WuZVZwokRUDQHJrdx_vA"
+            },
+            {
+              "rank": 16,
+              "name": "Greenwich | Hill \u2014 Alejandro Beitler | NYC Luxury Real Estate",
+              "rating": 5.0,
+              "reviews": 15,
+              "review_velocity": 0.25,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJHfXhM5RbwokR1y_jhIu_tLs"
+            },
+            {
+              "rank": 17,
+              "name": "The Bizzarro Agency, New York Real Estate Agents",
+              "rating": 5.0,
+              "reviews": 1061,
+              "review_velocity": -1.14,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJWSpmegT0wokR22hzsT1jGew"
+            },
+            {
+              "rank": 18,
+              "name": "New York Living Solutions @ Keller Williams NYC",
+              "rating": 4.9,
+              "reviews": 246,
+              "review_velocity": 0.22,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJzYoYXD1awokR0ALmdgugTcI"
+            },
+            {
+              "rank": 19,
+              "name": "NYC Luxury Real Estate Advisory",
+              "rating": 5.0,
+              "reviews": 35,
+              "review_velocity": 0.25,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJ6SHGayvwBGoRPea8LAGyDII"
+            },
+            {
+              "rank": 20,
+              "name": "LEVEN Real Estate",
+              "rating": 4.9,
+              "reviews": 58,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJNd0kDxBZwokRs588bIut59k"
+            }
+          ],
+          "subject": {
+            "rank": 16,
+            "name": "Greenwich | Hill \u2014 Alejandro Beitler | NYC Luxury Real Estate",
+            "rating": 5.0,
+            "reviews": 15,
+            "review_velocity": 0.25,
+            "website": true,
+            "type": "Real estate agent",
+            "_key": "ChIJHfXhM5RbwokR1y_jhIu_tLs"
+          },
+          "benchmarks": {
+            "avg_rating": 4.95,
+            "avg_reviews": 117,
+            "median_reviews": 52,
+            "typical_reviews": 52,
+            "skewed": true,
+            "your_reviews": 15,
+            "your_rating": 5.0,
+            "reviews_percentile": 20,
+            "pack_size": 20,
+            "top_reviews": 1061
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "Jessica Kaufman \u2013 Luxury Real Estate Expert | NY & FL",
+              "rating": 5.0,
+              "reviews": 17,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJTXMr7dtZwokRB8a1G-DUwFY",
+              "rank_delta": 0,
+              "review_gain": 0
+            },
+            {
+              "rank": 3,
+              "name": "Sere Conde Luxury Realtor",
+              "rating": 5.0,
+              "reviews": 29,
+              "review_velocity": 0.13,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJTffV-FNZwokRKncqfNtNh7c",
+              "rank_delta": 3,
+              "review_gain": 3
+            },
+            {
+              "rank": 5,
+              "name": "SERHANT. - NYC Real Estate Agency",
+              "rating": 4.4,
+              "reviews": 98,
+              "review_velocity": 0.22,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJs0GwcsBbwokRIXdZ0KN3kv8",
+              "rank_delta": -1,
+              "review_gain": 5
+            },
+            {
+              "rank": 7,
+              "name": "Luxury NYC Living",
+              "rating": 5.0,
+              "reviews": 1,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJ62-_6KZZwokRdMU3UgpiP0M",
+              "rank_delta": 4,
+              "review_gain": 0
+            },
+            {
+              "rank": 11,
+              "name": "The NYC Luxury Homes (By Appointment Only)",
+              "rating": 5.0,
+              "reviews": 4,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJnfdGHJ1ZwokR73RZnOvFzU4",
+              "rank_delta": -9,
+              "review_gain": 1
+            },
+            {
+              "rank": 12,
+              "name": "Michael Bhagwandin - New York City - FIND Real Estate",
+              "rating": 5.0,
+              "reviews": 47,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJz9p-URtZwokRbfsXD0xndIs",
+              "rank_delta": 0,
+              "review_gain": 4
+            },
+            {
+              "rank": 13,
+              "name": "Apple Luo \u7ebd\u7ea6\u4e13\u4e1a\u5730\u4ea7\u7ecf\u7eaa\u7f57\u5c0f\u59d0 New York Luxury Real Estate Agent Apple Luo",
+              "rating": 5.0,
+              "reviews": 30,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJ6UaC6xNZwokRjHCOFW7_klk",
+              "rank_delta": -3,
+              "review_gain": 1
+            },
+            {
+              "rank": 14,
+              "name": "ELIKA Real Estate",
+              "rating": 4.9,
+              "reviews": 73,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJISZMRRFawokRXE4xjDMVuxU",
+              "rank_delta": -9,
+              "review_gain": -1
+            },
+            {
+              "rank": 15,
+              "name": "Sydney Blumstein New York Real Estate Expert",
+              "rating": 5.0,
+              "reviews": 63,
+              "review_velocity": 0.22,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJQx9WuZVZwokRUDQHJrdx_vA",
+              "rank_delta": -12,
+              "review_gain": 5
+            },
+            {
+              "rank": 18,
+              "name": "New York Living Solutions @ Keller Williams NYC",
+              "rating": 4.9,
+              "reviews": 246,
+              "review_velocity": 0.22,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJzYoYXD1awokR0ALmdgugTcI",
+              "rank_delta": -9,
+              "review_gain": 5
+            },
+            {
+              "rank": 20,
+              "name": "LEVEN Real Estate",
+              "rating": 4.9,
+              "reviews": 58,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJNd0kDxBZwokRs588bIut59k",
+              "rank_delta": -13,
+              "review_gain": 2
+            }
+          ],
+          "fastest_climber": {
+            "rank": 7,
+            "name": "Luxury NYC Living",
+            "rating": 5.0,
+            "reviews": 1,
+            "review_velocity": 0.0,
+            "website": true,
+            "type": "Real estate agency",
+            "_key": "ChIJ62-_6KZZwokRdMU3UgpiP0M",
+            "rank_delta": 4,
+            "review_gain": 0
+          },
+          "fastest_review_gainer": {
+            "rank": 5,
+            "name": "SERHANT. - NYC Real Estate Agency",
+            "rating": 4.4,
+            "reviews": 98,
+            "review_velocity": 0.22,
+            "website": true,
+            "type": "Real estate agency",
+            "_key": "ChIJs0GwcsBbwokRIXdZ0KN3kv8",
+            "rank_delta": -1,
+            "review_gain": 5
+          },
+          "visibility": {
+            "current_rank": 16,
+            "best_rank": 2,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 22.1,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 21.3,
+            "lost_vs_best_rel": 96,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": false,
+              "label": "Review volume at/above category average",
+              "detail": "You have 15 vs a typical competitor's 52. Close the 37-review gap to match the pack."
+            },
+            {
+              "ok": true,
+              "label": "Star rating at/above category average",
+              "detail": "Your 5.0 vs category 4.95."
+            },
+            {
+              "ok": false,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 0.25/week (slow). Listings that add 3+/week consistently outrank those below 1/week."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "SERHANT. - NYC Real Estate Agency added 5 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 16,
+          "start_rank": 2,
+          "net_change": -14,
+          "best_rank": 2,
+          "worst_rank": 16
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 04, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-01T03:30:35.905828+00:00",
       "status": "pending",
-      "delivered_at": null
+      "delivered_at": null,
+      "free_report_sent": "2026-12-04T08:16:33.003239+00:00",
+      "free_report_email": "alejandro@compass.com"
     },
     {
       "id": "2b84591e2989",
@@ -114960,12 +115443,543 @@
             "category_avg_rating": 4.8,
             "position_summary": "competitive"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 10.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Sep 21",
+              "rank": 20
+            },
+            {
+              "date": "Nov 16",
+              "rank": 3
+            },
+            {
+              "date": "Dec 01",
+              "rank": 18
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Sep 21",
+              "reviews": 70
+            },
+            {
+              "date": "Nov 16",
+              "reviews": 514
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 966
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              20,
+              3,
+              18
+            ],
+            "dates": [
+              "Sep 21",
+              "Nov 16",
+              "Dec 01"
+            ],
+            "direction": "improving",
+            "best_rank": 3,
+            "worst_rank": 20
+          },
+          "review_velocity": {
+            "per_week": 89.6,
+            "total_gained": 896,
+            "weeks": 10.0,
+            "verdict": "strong"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "Malman Law",
+              "rating": 4.8,
+              "reviews": 5490,
+              "review_velocity": 25.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJNX5Q7LksDogRyP2RQqDa4uk"
+            },
+            {
+              "rank": 2,
+              "name": "Horwitz, Horwitz & Associates, Ltd.",
+              "rating": 4.9,
+              "reviews": 1133,
+              "review_velocity": 0.91,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJTZHMAqUsDogRTMUnm0mOjjg"
+            },
+            {
+              "rank": 3,
+              "name": "Ankin Law",
+              "rating": 4.8,
+              "reviews": 1373,
+              "review_velocity": 1.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ_YEhdbQsDogRwVaIZxKs7H0"
+            },
+            {
+              "rank": 4,
+              "name": "Lerner and Rowe Injury Attorneys",
+              "rating": 4.9,
+              "reviews": 1179,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJFR2UJ2QtDogR8CAB5yaB90c"
+            },
+            {
+              "rank": 5,
+              "name": "The Kryder Law Group, LLC",
+              "rating": 4.9,
+              "reviews": 557,
+              "review_velocity": 0.48,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ64RsIrosDogRm7DEZnr7-Vg"
+            },
+            {
+              "rank": 6,
+              "name": "Costa Ivone, LLC",
+              "rating": 4.7,
+              "reviews": 1306,
+              "review_velocity": 4.3,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJGSENjmc0DogRM2VTcv3KPE8"
+            },
+            {
+              "rank": 7,
+              "name": "Disparti Law Group",
+              "rating": 4.7,
+              "reviews": 3520,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJmRjHar8sDogRpbkqubuLn4g"
+            },
+            {
+              "rank": 8,
+              "name": "Morgan & Morgan",
+              "rating": 4.8,
+              "reviews": 2198,
+              "review_velocity": 2.91,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJl7dE1JstDogRiHSXrsFqFxU"
+            },
+            {
+              "rank": 9,
+              "name": "Abels & Annes, P.C.",
+              "rating": 5.0,
+              "reviews": 253,
+              "review_velocity": 0.74,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJp6pa2LosDogR18tVV9R9gQM"
+            },
+            {
+              "rank": 10,
+              "name": "Zayed Law Personal Injury Attorneys",
+              "rating": 4.8,
+              "reviews": 615,
+              "review_velocity": 3.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJRym6wbssDogRbAhYrIj82h8"
+            },
+            {
+              "rank": 11,
+              "name": "Rosenfeld Injury Lawyers LLC",
+              "rating": 4.9,
+              "reviews": 449,
+              "review_velocity": 1.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJp6pa2LosDogRnEqIt5kGI94"
+            },
+            {
+              "rank": 12,
+              "name": "Levin & Perconti",
+              "rating": 4.8,
+              "reviews": 608,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJVYFIH7EsDogR7qVPXG2TT4M"
+            },
+            {
+              "rank": 13,
+              "name": "Shea Law Group",
+              "rating": 4.9,
+              "reviews": 317,
+              "review_velocity": 0.87,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ3er_oJrSD4gReMs5rCvCOmo"
+            },
+            {
+              "rank": 14,
+              "name": "844SeeMike Personal Injury Lawyers",
+              "rating": 4.9,
+              "reviews": 1289,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJJXRADM7SD4gRW8oc1w6QxcU"
+            },
+            {
+              "rank": 15,
+              "name": "Attorneys of Chicago Personal Injury Lawyers",
+              "rating": 4.9,
+              "reviews": 140,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJL0Yu-oo_DogRD2GRrDdaw9U"
+            },
+            {
+              "rank": 16,
+              "name": "Powell and Pisman",
+              "rating": 4.8,
+              "reviews": 463,
+              "review_velocity": 1.35,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ1Vtpk03TD4gRN_oPxUEQNVM"
+            },
+            {
+              "rank": 17,
+              "name": "Willens & Baez Personal Injury Lawyers, P.C.",
+              "rating": 4.9,
+              "reviews": 163,
+              "review_velocity": -0.26,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJSwAazbssDogRz5Kw4LrDj4A"
+            },
+            {
+              "rank": 18,
+              "name": "TopDog Law Personal Injury Lawyers",
+              "rating": 4.8,
+              "reviews": 966,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ__5EXf8vDogR_B4II7KKw5o"
+            },
+            {
+              "rank": 19,
+              "name": "Gainsberg Injury and Accident Lawyers",
+              "rating": 4.9,
+              "reviews": 528,
+              "review_velocity": 0.74,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJhYmczbosDogRwkmGwY0BUlo"
+            },
+            {
+              "rank": 20,
+              "name": "TopDog Law Personal Injury Lawyers",
+              "rating": 4.8,
+              "reviews": 534,
+              "review_velocity": 10.0,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJC4NsiTPLD4gRyJYR5A2Ey8s"
+            }
+          ],
+          "subject": {
+            "rank": 18,
+            "name": "TopDog Law Personal Injury Lawyers",
+            "rating": 4.8,
+            "reviews": 966,
+            "review_velocity": 0.0,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJ__5EXf8vDogR_B4II7KKw5o"
+          },
+          "benchmarks": {
+            "avg_rating": 4.84,
+            "avg_reviews": 1154,
+            "median_reviews": 612,
+            "typical_reviews": 612,
+            "skewed": true,
+            "your_reviews": 966,
+            "your_rating": 4.8,
+            "reviews_percentile": 60,
+            "pack_size": 20,
+            "top_reviews": 5490
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "Malman Law",
+              "rating": 4.8,
+              "reviews": 5490,
+              "review_velocity": 25.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJNX5Q7LksDogRyP2RQqDa4uk",
+              "rank_delta": 0,
+              "review_gain": 579
+            },
+            {
+              "rank": 2,
+              "name": "Horwitz, Horwitz & Associates, Ltd.",
+              "rating": 4.9,
+              "reviews": 1133,
+              "review_velocity": 0.91,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJTZHMAqUsDogRTMUnm0mOjjg",
+              "rank_delta": 15,
+              "review_gain": 21
+            },
+            {
+              "rank": 3,
+              "name": "Ankin Law",
+              "rating": 4.8,
+              "reviews": 1373,
+              "review_velocity": 1.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ_YEhdbQsDogRwVaIZxKs7H0",
+              "rank_delta": 11,
+              "review_gain": 27
+            },
+            {
+              "rank": 5,
+              "name": "The Kryder Law Group, LLC",
+              "rating": 4.9,
+              "reviews": 557,
+              "review_velocity": 0.48,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ64RsIrosDogRm7DEZnr7-Vg",
+              "rank_delta": 2,
+              "review_gain": 11
+            },
+            {
+              "rank": 6,
+              "name": "Costa Ivone, LLC",
+              "rating": 4.7,
+              "reviews": 1306,
+              "review_velocity": 4.3,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJGSENjmc0DogRM2VTcv3KPE8",
+              "rank_delta": 2,
+              "review_gain": 99
+            },
+            {
+              "rank": 8,
+              "name": "Morgan & Morgan",
+              "rating": 4.8,
+              "reviews": 2198,
+              "review_velocity": 2.91,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJl7dE1JstDogRiHSXrsFqFxU",
+              "rank_delta": 4,
+              "review_gain": 67
+            },
+            {
+              "rank": 9,
+              "name": "Abels & Annes, P.C.",
+              "rating": 5.0,
+              "reviews": 253,
+              "review_velocity": 0.74,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJp6pa2LosDogR18tVV9R9gQM",
+              "rank_delta": -7,
+              "review_gain": 17
+            },
+            {
+              "rank": 10,
+              "name": "Zayed Law Personal Injury Attorneys",
+              "rating": 4.8,
+              "reviews": 615,
+              "review_velocity": 3.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJRym6wbssDogRbAhYrIj82h8",
+              "rank_delta": -5,
+              "review_gain": 70
+            },
+            {
+              "rank": 11,
+              "name": "Rosenfeld Injury Lawyers LLC",
+              "rating": 4.9,
+              "reviews": 449,
+              "review_velocity": 1.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJp6pa2LosDogRnEqIt5kGI94",
+              "rank_delta": 8,
+              "review_gain": 27
+            },
+            {
+              "rank": 12,
+              "name": "Levin & Perconti",
+              "rating": 4.8,
+              "reviews": 608,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJVYFIH7EsDogR7qVPXG2TT4M",
+              "rank_delta": -9,
+              "review_gain": -1
+            },
+            {
+              "rank": 13,
+              "name": "Shea Law Group",
+              "rating": 4.9,
+              "reviews": 317,
+              "review_velocity": 0.87,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ3er_oJrSD4gReMs5rCvCOmo",
+              "rank_delta": 2,
+              "review_gain": 20
+            },
+            {
+              "rank": 15,
+              "name": "Attorneys of Chicago Personal Injury Lawyers",
+              "rating": 4.9,
+              "reviews": 140,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJL0Yu-oo_DogRD2GRrDdaw9U",
+              "rank_delta": -9,
+              "review_gain": 2
+            },
+            {
+              "rank": 16,
+              "name": "Powell and Pisman",
+              "rating": 4.8,
+              "reviews": 463,
+              "review_velocity": 1.35,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ1Vtpk03TD4gRN_oPxUEQNVM",
+              "rank_delta": -7,
+              "review_gain": 31
+            },
+            {
+              "rank": 17,
+              "name": "Willens & Baez Personal Injury Lawyers, P.C.",
+              "rating": 4.9,
+              "reviews": 163,
+              "review_velocity": -0.26,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJSwAazbssDogRz5Kw4LrDj4A",
+              "rank_delta": 1,
+              "review_gain": -6
+            },
+            {
+              "rank": 19,
+              "name": "Gainsberg Injury and Accident Lawyers",
+              "rating": 4.9,
+              "reviews": 528,
+              "review_velocity": 0.74,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJhYmczbosDogRwkmGwY0BUlo",
+              "rank_delta": -3,
+              "review_gain": 17
+            }
+          ],
+          "fastest_climber": {
+            "rank": 2,
+            "name": "Horwitz, Horwitz & Associates, Ltd.",
+            "rating": 4.9,
+            "reviews": 1133,
+            "review_velocity": 0.91,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJTZHMAqUsDogRTMUnm0mOjjg",
+            "rank_delta": 15,
+            "review_gain": 21
+          },
+          "fastest_review_gainer": {
+            "rank": 1,
+            "name": "Malman Law",
+            "rating": 4.8,
+            "reviews": 5490,
+            "review_velocity": 25.17,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJNX5Q7LksDogRyP2RQqDa4uk",
+            "rank_delta": 0,
+            "review_gain": 579
+          },
+          "visibility": {
+            "current_rank": 18,
+            "best_rank": 3,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 15.1,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 14.3,
+            "lost_vs_best_rel": 95,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": true,
+              "label": "Review volume at/above category average",
+              "detail": "You have 966 vs a typical competitor's 612."
+            },
+            {
+              "ok": false,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.8 vs category 4.84. A 0.04-star gap costs trust at a glance."
+            },
+            {
+              "ok": true,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 89.6/week (strong)."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "Malman Law added 579 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 18,
+          "start_rank": 20,
+          "net_change": 2,
+          "best_rank": 3,
+          "worst_rank": 20
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 04, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-01T03:30:35.905862+00:00",
       "status": "pending",
-      "delivered_at": null
+      "delivered_at": null,
+      "free_report_sent": "2026-12-04T08:16:00.434177+00:00",
+      "free_report_email": "reception@topdoglaw.com"
     },
     {
       "id": "fb264451804b",
@@ -117041,12 +118055,619 @@
             "category_avg_rating": 4.8,
             "position_summary": "competitive"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 23.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Jun 22",
+              "rank": 13
+            },
+            {
+              "date": "Jun 29",
+              "rank": 13
+            },
+            {
+              "date": "Sep 07",
+              "rank": 13
+            },
+            {
+              "date": "Oct 19",
+              "rank": 8
+            },
+            {
+              "date": "Nov 02",
+              "rank": 4
+            },
+            {
+              "date": "Nov 16",
+              "rank": 2
+            },
+            {
+              "date": "Dec 01",
+              "rank": 13
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Jun 22",
+              "reviews": 186
+            },
+            {
+              "date": "Jun 29",
+              "reviews": 186
+            },
+            {
+              "date": "Sep 07",
+              "reviews": 188
+            },
+            {
+              "date": "Oct 19",
+              "reviews": 188
+            },
+            {
+              "date": "Nov 02",
+              "reviews": 185
+            },
+            {
+              "date": "Nov 16",
+              "reviews": 185
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 185
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              13,
+              13,
+              13,
+              8,
+              4,
+              2,
+              13
+            ],
+            "dates": [
+              "Jun 22",
+              "Jun 29",
+              "Sep 07",
+              "Oct 19",
+              "Nov 02",
+              "Nov 16",
+              "Dec 01"
+            ],
+            "direction": "volatile",
+            "best_rank": 2,
+            "worst_rank": 13
+          },
+          "review_velocity": {
+            "per_week": -0.04,
+            "total_gained": -1,
+            "weeks": 23.0,
+            "verdict": "stalled"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "The Dental Spa Center City",
+              "rating": 4.9,
+              "reviews": 531,
+              "review_velocity": 1.48,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJ28StdDDGxokRnppB897_KMY"
+            },
+            {
+              "rank": 2,
+              "name": "Amsterdam Dental Group",
+              "rating": 4.9,
+              "reviews": 820,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJKWpTuy_GxokRTByHFCry3Yg"
+            },
+            {
+              "rank": 3,
+              "name": "Philadelphia Dentistry",
+              "rating": 4.7,
+              "reviews": 1077,
+              "review_velocity": 1.61,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJgbajDDDGxokR9zbRr2iXwug"
+            },
+            {
+              "rank": 4,
+              "name": "PhillySmiles",
+              "rating": 4.8,
+              "reviews": 286,
+              "review_velocity": 0.39,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJEWVcJTrGxokRN6CbFbF1PJM"
+            },
+            {
+              "rank": 5,
+              "name": "Walnut Street Smiles",
+              "rating": 4.8,
+              "reviews": 331,
+              "review_velocity": -0.17,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJ28StdDDGxokRg9go29RNFvo"
+            },
+            {
+              "rank": 6,
+              "name": "WELNOX Studio | Philadelphia Dental & Facial Esthetics",
+              "rating": 5.0,
+              "reviews": 265,
+              "review_velocity": 0.22,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJs4ysYlnHxokRoRknWVIS2rY"
+            },
+            {
+              "rank": 7,
+              "name": "Whitman Dental Center",
+              "rating": 4.9,
+              "reviews": 1514,
+              "review_velocity": 2.43,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJvSz45KrIxokRbceCU_o9Vv4"
+            },
+            {
+              "rank": 8,
+              "name": "Dentistry for Life",
+              "rating": 4.9,
+              "reviews": 727,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJ28StdDDGxokRQ9bQMO7JB9U"
+            },
+            {
+              "rank": 9,
+              "name": "Dental Arts Group - South Philadelphia",
+              "rating": 4.9,
+              "reviews": 1357,
+              "review_velocity": 4.87,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJlbQJTebFxokR-dLYjrZej7I"
+            },
+            {
+              "rank": 10,
+              "name": "Dentistry at 1818 Market Street",
+              "rating": 4.7,
+              "reviews": 799,
+              "review_velocity": 1.04,
+              "website": true,
+              "type": "Dental clinic",
+              "_key": "ChIJY6_tJDHGxokR6OXKx_HRC4g"
+            },
+            {
+              "rank": 11,
+              "name": "Pennsylvania Center for Dental Excellence",
+              "rating": 4.8,
+              "reviews": 539,
+              "review_velocity": 0.3,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJ544Fa2CyxokRLn_askQVJ6c"
+            },
+            {
+              "rank": 12,
+              "name": "Rittenhouse Smiles",
+              "rating": 5.0,
+              "reviews": 497,
+              "review_velocity": 0.74,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJnchiFWvxNIgRJLkWUeCbNI4"
+            },
+            {
+              "rank": 13,
+              "name": "Nicholas Cosmetic Dental Center",
+              "rating": 4.4,
+              "reviews": 185,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJHayrqijGxokR3gFrE2yV5rw"
+            },
+            {
+              "rank": 14,
+              "name": "Razavi Dental",
+              "rating": 5.0,
+              "reviews": 191,
+              "review_velocity": 0.43,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJE5Ua--_HxokRVt_mHoZHrEg"
+            },
+            {
+              "rank": 15,
+              "name": "Opus Dental Esthetics: Derek Conover, DMD",
+              "rating": 5.0,
+              "reviews": 203,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJh0fICzDGxokR7eY2NcBnXSo"
+            },
+            {
+              "rank": 16,
+              "name": "Philadelphia Dental - Broad St",
+              "rating": 4.8,
+              "reviews": 1398,
+              "review_velocity": 2.39,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJM0fnq6PHxokRSaqzr5RgPpc"
+            },
+            {
+              "rank": 17,
+              "name": "Smile Design Studio by KC",
+              "rating": 4.8,
+              "reviews": 410,
+              "review_velocity": 2.09,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJMS12WTrGxokRUkAIBp2qTaU"
+            },
+            {
+              "rank": 18,
+              "name": "Team Dental - Northern Liberties",
+              "rating": 4.9,
+              "reviews": 770,
+              "review_velocity": 0.83,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJlyRjh2_IxokRkAadq52X3T8"
+            },
+            {
+              "rank": 19,
+              "name": "Cosmetic & Family Dentistry",
+              "rating": 4.7,
+              "reviews": 65,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Dental clinic",
+              "_key": "ChIJMcnPwkm4xokR561L2Z_i7eY"
+            },
+            {
+              "rank": 20,
+              "name": "City Dental Arts",
+              "rating": 4.9,
+              "reviews": 990,
+              "review_velocity": 2.0,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJv_J_i1zHxokR9Kj9JEywBaQ"
+            }
+          ],
+          "subject": {
+            "rank": 13,
+            "name": "Nicholas Cosmetic Dental Center",
+            "rating": 4.4,
+            "reviews": 185,
+            "review_velocity": -0.04,
+            "website": true,
+            "type": "Cosmetic dentist",
+            "_key": "ChIJHayrqijGxokR3gFrE2yV5rw"
+          },
+          "benchmarks": {
+            "avg_rating": 4.84,
+            "avg_reviews": 648,
+            "median_reviews": 535,
+            "typical_reviews": 648,
+            "skewed": false,
+            "your_reviews": 185,
+            "your_rating": 4.4,
+            "reviews_percentile": 10,
+            "pack_size": 20,
+            "top_reviews": 1514
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "The Dental Spa Center City",
+              "rating": 4.9,
+              "reviews": 531,
+              "review_velocity": 1.48,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJ28StdDDGxokRnppB897_KMY",
+              "rank_delta": 0,
+              "review_gain": 34
+            },
+            {
+              "rank": 2,
+              "name": "Amsterdam Dental Group",
+              "rating": 4.9,
+              "reviews": 820,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJKWpTuy_GxokRTByHFCry3Yg",
+              "rank_delta": 0,
+              "review_gain": 2
+            },
+            {
+              "rank": 3,
+              "name": "Philadelphia Dentistry",
+              "rating": 4.7,
+              "reviews": 1077,
+              "review_velocity": 1.61,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJgbajDDDGxokR9zbRr2iXwug",
+              "rank_delta": 1,
+              "review_gain": 37
+            },
+            {
+              "rank": 4,
+              "name": "PhillySmiles",
+              "rating": 4.8,
+              "reviews": 286,
+              "review_velocity": 0.39,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJEWVcJTrGxokRN6CbFbF1PJM",
+              "rank_delta": -1,
+              "review_gain": 9
+            },
+            {
+              "rank": 5,
+              "name": "Walnut Street Smiles",
+              "rating": 4.8,
+              "reviews": 331,
+              "review_velocity": -0.17,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJ28StdDDGxokRg9go29RNFvo",
+              "rank_delta": 0,
+              "review_gain": -4
+            },
+            {
+              "rank": 6,
+              "name": "WELNOX Studio | Philadelphia Dental & Facial Esthetics",
+              "rating": 5.0,
+              "reviews": 265,
+              "review_velocity": 0.22,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJs4ysYlnHxokRoRknWVIS2rY",
+              "rank_delta": 0,
+              "review_gain": 5
+            },
+            {
+              "rank": 7,
+              "name": "Whitman Dental Center",
+              "rating": 4.9,
+              "reviews": 1514,
+              "review_velocity": 2.43,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJvSz45KrIxokRbceCU_o9Vv4",
+              "rank_delta": 5,
+              "review_gain": 56
+            },
+            {
+              "rank": 8,
+              "name": "Dentistry for Life",
+              "rating": 4.9,
+              "reviews": 727,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJ28StdDDGxokRQ9bQMO7JB9U",
+              "rank_delta": -1,
+              "review_gain": -1
+            },
+            {
+              "rank": 9,
+              "name": "Dental Arts Group - South Philadelphia",
+              "rating": 4.9,
+              "reviews": 1357,
+              "review_velocity": 4.87,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJlbQJTebFxokR-dLYjrZej7I",
+              "rank_delta": 6,
+              "review_gain": 112
+            },
+            {
+              "rank": 10,
+              "name": "Dentistry at 1818 Market Street",
+              "rating": 4.7,
+              "reviews": 799,
+              "review_velocity": 1.04,
+              "website": true,
+              "type": "Dental clinic",
+              "_key": "ChIJY6_tJDHGxokR6OXKx_HRC4g",
+              "rank_delta": 1,
+              "review_gain": 24
+            },
+            {
+              "rank": 11,
+              "name": "Pennsylvania Center for Dental Excellence",
+              "rating": 4.8,
+              "reviews": 539,
+              "review_velocity": 0.3,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJ544Fa2CyxokRLn_askQVJ6c",
+              "rank_delta": -2,
+              "review_gain": 7
+            },
+            {
+              "rank": 12,
+              "name": "Rittenhouse Smiles",
+              "rating": 5.0,
+              "reviews": 497,
+              "review_velocity": 0.74,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJnchiFWvxNIgRJLkWUeCbNI4",
+              "rank_delta": -4,
+              "review_gain": 17
+            },
+            {
+              "rank": 13,
+              "name": "Nicholas Cosmetic Dental Center",
+              "rating": 4.4,
+              "reviews": 185,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJHayrqijGxokR3gFrE2yV5rw",
+              "rank_delta": 0,
+              "review_gain": -1
+            },
+            {
+              "rank": 14,
+              "name": "Razavi Dental",
+              "rating": 5.0,
+              "reviews": 191,
+              "review_velocity": 0.43,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJE5Ua--_HxokRVt_mHoZHrEg",
+              "rank_delta": -4,
+              "review_gain": 10
+            },
+            {
+              "rank": 15,
+              "name": "Opus Dental Esthetics: Derek Conover, DMD",
+              "rating": 5.0,
+              "reviews": 203,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJh0fICzDGxokR7eY2NcBnXSo",
+              "rank_delta": -1,
+              "review_gain": 2
+            },
+            {
+              "rank": 16,
+              "name": "Philadelphia Dental - Broad St",
+              "rating": 4.8,
+              "reviews": 1398,
+              "review_velocity": 2.39,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJM0fnq6PHxokRSaqzr5RgPpc",
+              "rank_delta": 0,
+              "review_gain": 55
+            },
+            {
+              "rank": 17,
+              "name": "Smile Design Studio by KC",
+              "rating": 4.8,
+              "reviews": 410,
+              "review_velocity": 2.09,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJMS12WTrGxokRUkAIBp2qTaU",
+              "rank_delta": 3,
+              "review_gain": 48
+            },
+            {
+              "rank": 18,
+              "name": "Team Dental - Northern Liberties",
+              "rating": 4.9,
+              "reviews": 770,
+              "review_velocity": 0.83,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJlyRjh2_IxokRkAadq52X3T8",
+              "rank_delta": 1,
+              "review_gain": 19
+            }
+          ],
+          "fastest_climber": {
+            "rank": 9,
+            "name": "Dental Arts Group - South Philadelphia",
+            "rating": 4.9,
+            "reviews": 1357,
+            "review_velocity": 4.87,
+            "website": true,
+            "type": "Dentist",
+            "_key": "ChIJlbQJTebFxokR-dLYjrZej7I",
+            "rank_delta": 6,
+            "review_gain": 112
+          },
+          "fastest_review_gainer": {
+            "rank": 9,
+            "name": "Dental Arts Group - South Philadelphia",
+            "rating": 4.9,
+            "reviews": 1357,
+            "review_velocity": 4.87,
+            "website": true,
+            "type": "Dentist",
+            "_key": "ChIJlbQJTebFxokR-dLYjrZej7I",
+            "rank_delta": 6,
+            "review_gain": 112
+          },
+          "visibility": {
+            "current_rank": 13,
+            "best_rank": 2,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 22.1,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 21.3,
+            "lost_vs_best_rel": 96,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": false,
+              "label": "Review volume at/above category average",
+              "detail": "You have 185 vs a typical competitor's 648. Close the 463-review gap to match the pack."
+            },
+            {
+              "ok": false,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.4 vs category 4.84. A 0.44-star gap costs trust at a glance."
+            },
+            {
+              "ok": false,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at -0.04/week (stalled). Listings that add 3+/week consistently outrank those below 1/week."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "Dental Arts Group - South Philadelphia added 112 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 13,
+          "start_rank": 13,
+          "net_change": 0,
+          "best_rank": 2,
+          "worst_rank": 13
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 04, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-01T03:30:35.905956+00:00",
       "status": "pending",
-      "delivered_at": null
+      "delivered_at": null,
+      "free_report_sent": "2026-12-04T08:16:52.518593+00:00",
+      "free_report_email": "NCDCservice@gmail.com"
     },
     {
       "id": "c98b8a08c805",
