@@ -1,0 +1,30 @@
+2026-12-08 19:15:25,277 [INFO] orchestrator — ============================================================
+2026-12-08 19:15:25,277 [INFO] orchestrator — Starting AI Tools Weekly pipeline
+2026-12-08 19:15:25,277 [INFO] orchestrator — Timestamp: 2026-12-08T19:15:25.277599+00:00
+2026-12-08 19:15:25,277 [INFO] orchestrator — ============================================================
+2026-12-08 19:15:25,306 [INFO] orchestrator — [1/4] Feed Agent: fetching RSS sources...
+2026-12-08 19:15:25,414 [INFO] agents.feed_agent —   TechCrunch AI: fetched 20 fresh items
+2026-12-08 19:15:26,123 [WARNING] agents.feed_agent — Feed error for The Verge AI: <unknown>:7:28: not well-formed (invalid token)
+2026-12-08 19:15:26,689 [INFO] agents.feed_agent —   MIT Technology Review AI: fetched 5 fresh items
+2026-12-08 19:15:27,268 [WARNING] agents.feed_agent — Feed error for VentureBeat AI: <unknown>:2:39: not well-formed (invalid token)
+2026-12-08 19:15:33,405 [INFO] agents.feed_agent —   Hacker News (Top): fetched 20 fresh items
+2026-12-08 19:15:34,032 [INFO] agents.feed_agent —   Product Hunt AI: fetched 42 fresh items
+2026-12-08 19:15:34,845 [WARNING] agents.feed_agent — Feed error for Anthropic Blog: text/html; charset=utf-8 is not an XML media type
+2026-12-08 19:15:36,109 [INFO] agents.feed_agent —   OpenAI Blog: fetched 15 fresh items
+2026-12-08 19:15:36,613 [INFO] agents.feed_agent — Feed Agent: selected 10 items from 102 total
+2026-12-08 19:15:36,613 [INFO] orchestrator —       Got 10 items
+2026-12-08 19:15:36,613 [INFO] orchestrator — [2/4] Content Agent: generating newsletter via Claude...
+2026-12-08 19:15:36,614 [INFO] agents.content_agent — Generating newsletter with sponsors: Rytr, Notion
+2026-12-08 19:15:53,579 [INFO] httpx2 — HTTP Request: POST https://api.anthropic.com/v1/messages "HTTP/1.1 200 OK"
+2026-12-08 19:15:53,592 [INFO] agents.content_agent — Content Agent: generated issue — Subject: 'AI agents are ordering your lunch now'
+2026-12-08 19:15:53,592 [INFO] orchestrator —       Subject: 'AI agents are ordering your lunch now'
+2026-12-08 19:15:53,592 [INFO] orchestrator — [3/4] Publisher Agent: sending via Kit API...
+2026-12-08 19:15:53,592 [INFO] agents.publisher_agent — Creating and scheduling broadcast via Kit API v3...
+2026-12-08 19:15:53,983 [INFO] agents.publisher_agent — Publisher Agent: broadcast scheduled for 2026-12-08T19:18:53+0000, ID=27536687
+2026-12-08 19:15:54,053 [INFO] orchestrator —       Broadcast ID: 27536687, Subscribers: 2
+2026-12-08 19:15:54,053 [INFO] orchestrator — [4/4] Monitor Agent: health checks + self-correction...
+2026-12-08 19:15:54,054 [INFO] agents.monitor_agent — Monitor: Newsletter published OK. Broadcast ID: 27536687
+2026-12-08 19:15:55,545 [INFO] agents.monitor_agent — Alert email sent: [Weekly Report] AI Tools Weekly
+2026-12-08 19:15:55,545 [INFO] orchestrator — ============================================================
+2026-12-08 19:15:55,546 [INFO] orchestrator — Pipeline complete. Status: SUCCESS
+2026-12-08 19:15:55,546 [INFO] orchestrator — ============================================================
