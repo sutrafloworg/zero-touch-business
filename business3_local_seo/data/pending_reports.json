@@ -113746,7 +113746,620 @@
             "category_avg_rating": 4.9,
             "position_summary": "above average"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 22.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Jul 06",
+              "rank": 13
+            },
+            {
+              "date": "Aug 17",
+              "rank": 20
+            },
+            {
+              "date": "Aug 31",
+              "rank": 20
+            },
+            {
+              "date": "Sep 28",
+              "rank": 19
+            },
+            {
+              "date": "Oct 12",
+              "rank": 6
+            },
+            {
+              "date": "Oct 26",
+              "rank": 19
+            },
+            {
+              "date": "Nov 09",
+              "rank": 11
+            },
+            {
+              "date": "Nov 24",
+              "rank": 20
+            },
+            {
+              "date": "Dec 08",
+              "rank": 14
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Jul 06",
+              "reviews": 230
+            },
+            {
+              "date": "Aug 17",
+              "reviews": 312
+            },
+            {
+              "date": "Aug 31",
+              "reviews": 251
+            },
+            {
+              "date": "Sep 28",
+              "reviews": 316
+            },
+            {
+              "date": "Oct 12",
+              "reviews": 263
+            },
+            {
+              "date": "Oct 26",
+              "reviews": 316
+            },
+            {
+              "date": "Nov 09",
+              "reviews": 269
+            },
+            {
+              "date": "Nov 24",
+              "reviews": 273
+            },
+            {
+              "date": "Dec 08",
+              "reviews": 274
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              13,
+              20,
+              20,
+              19,
+              6,
+              19,
+              11,
+              20,
+              14
+            ],
+            "dates": [
+              "Jul 06",
+              "Aug 17",
+              "Aug 31",
+              "Sep 28",
+              "Oct 12",
+              "Oct 26",
+              "Nov 09",
+              "Nov 24",
+              "Dec 08"
+            ],
+            "direction": "volatile",
+            "best_rank": 6,
+            "worst_rank": 20
+          },
+          "review_velocity": {
+            "per_week": 2.0,
+            "total_gained": 44,
+            "weeks": 22.0,
+            "verdict": "moderate"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "Ivory Dental Group",
+              "rating": 4.9,
+              "reviews": 435,
+              "review_velocity": 0.32,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJMRW_45Yys1IRRGnrVCsnqWU"
+            },
+            {
+              "rank": 2,
+              "name": "J & D Dental",
+              "rating": 5.0,
+              "reviews": 735,
+              "review_velocity": 0.55,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJ90t95Jkys1IRhydLDGmRQsg"
+            },
+            {
+              "rank": 3,
+              "name": "Minneapolis Dental PA",
+              "rating": 4.9,
+              "reviews": 89,
+              "review_velocity": 0.23,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJpX7Wtpsys1IRT5mbD-eFwk4"
+            },
+            {
+              "rank": 4,
+              "name": "Dental Arts of Minneapolis",
+              "rating": 4.9,
+              "reviews": 423,
+              "review_velocity": 0.73,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJrd9SHJcys1IRIDMvwAStVDM"
+            },
+            {
+              "rank": 5,
+              "name": "Linden Hills Dentistry",
+              "rating": 4.9,
+              "reviews": 342,
+              "review_velocity": 1.36,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJzxrzTxcn9ocRnUq7zuouA2I"
+            },
+            {
+              "rank": 6,
+              "name": "Minneapolis Dentistry Company",
+              "rating": 4.7,
+              "reviews": 141,
+              "review_velocity": 0.23,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJkUjgOikn9ocR-jG3nC9m_Tc"
+            },
+            {
+              "rank": 7,
+              "name": "Isles Dental",
+              "rating": 4.9,
+              "reviews": 547,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJdfTKStQys1IRDr2OZYIS0cE"
+            },
+            {
+              "rank": 8,
+              "name": "Mill District Dental",
+              "rating": 4.9,
+              "reviews": 399,
+              "review_velocity": 0.86,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJtzl3X2Yts1IRC-sYByhDCWs"
+            },
+            {
+              "rank": 9,
+              "name": "Onyx Dental",
+              "rating": 5.0,
+              "reviews": 3,
+              "review_velocity": 0.5,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJRTlYOi0zs1IRP0ldYFgi1bs"
+            },
+            {
+              "rank": 10,
+              "name": "Cosmetic, Family & Sports Dentistry",
+              "rating": 5.0,
+              "reviews": 193,
+              "review_velocity": 1.27,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJB5kUDqUm9ocRlOau-lR4tBw"
+            },
+            {
+              "rank": 11,
+              "name": "Holger Dental Group - Minneapolis",
+              "rating": 4.9,
+              "reviews": 174,
+              "review_velocity": 0.95,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJrd9SHJcys1IRjwMR4wuSCQ4"
+            },
+            {
+              "rank": 12,
+              "name": "Parkway Dental Center - Minneapolis",
+              "rating": 4.9,
+              "reviews": 682,
+              "review_velocity": 1.64,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJQV9oj8on9ocR5lXl56PTIAs"
+            },
+            {
+              "rank": 13,
+              "name": "CityTooth Ltd",
+              "rating": 4.9,
+              "reviews": 160,
+              "review_velocity": 0.64,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJI2_P45Yys1IRp-jPU7fvdK8"
+            },
+            {
+              "rank": 14,
+              "name": "City Dental",
+              "rating": 4.9,
+              "reviews": 274,
+              "review_velocity": 2.0,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJQcCP9l4n9ocRhnMvePSWlOI"
+            },
+            {
+              "rank": 15,
+              "name": "CityScape Dental Arts - Dr. Oz, DDS",
+              "rating": 4.9,
+              "reviews": 136,
+              "review_velocity": 0.64,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJrd9SHJcys1IRck6VszVDXOY"
+            },
+            {
+              "rank": 16,
+              "name": "Diamond Lake Dental",
+              "rating": 4.9,
+              "reviews": 221,
+              "review_velocity": 0.14,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJB5kUDqUm9ocRYz-ZwbEF4cM"
+            },
+            {
+              "rank": 17,
+              "name": "Smiles At France",
+              "rating": 5.0,
+              "reviews": 155,
+              "review_velocity": 1.73,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJd6efINgm9ocRMg5vHSAjwmY"
+            },
+            {
+              "rank": 18,
+              "name": "Loop Dental",
+              "rating": 4.9,
+              "reviews": 389,
+              "review_velocity": 2.57,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJE1_ax4gys1IR_BHzBs95AmM"
+            },
+            {
+              "rank": 19,
+              "name": "Le Centre Dentistry",
+              "rating": 4.8,
+              "reviews": 345,
+              "review_velocity": 0.39,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJM1j2eHkts1IRer2BZQP7OC0"
+            },
+            {
+              "rank": 20,
+              "name": "Skyway Dental Clinic",
+              "rating": 4.9,
+              "reviews": 418,
+              "review_velocity": 1.5,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJmaXYl5wys1IRQqYaIPE5yn8"
+            }
+          ],
+          "subject": {
+            "rank": 14,
+            "name": "City Dental",
+            "rating": 4.9,
+            "reviews": 274,
+            "review_velocity": 2.0,
+            "website": true,
+            "type": "Dentist",
+            "_key": "ChIJQcCP9l4n9ocRhnMvePSWlOI"
+          },
+          "benchmarks": {
+            "avg_rating": 4.91,
+            "avg_reviews": 313,
+            "median_reviews": 308,
+            "typical_reviews": 313,
+            "skewed": false,
+            "your_reviews": 274,
+            "your_rating": 4.9,
+            "reviews_percentile": 50,
+            "pack_size": 20,
+            "top_reviews": 735
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "Ivory Dental Group",
+              "rating": 4.9,
+              "reviews": 435,
+              "review_velocity": 0.32,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJMRW_45Yys1IRRGnrVCsnqWU",
+              "rank_delta": 0,
+              "review_gain": 7
+            },
+            {
+              "rank": 2,
+              "name": "J & D Dental",
+              "rating": 5.0,
+              "reviews": 735,
+              "review_velocity": 0.55,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJ90t95Jkys1IRhydLDGmRQsg",
+              "rank_delta": 0,
+              "review_gain": 12
+            },
+            {
+              "rank": 3,
+              "name": "Minneapolis Dental PA",
+              "rating": 4.9,
+              "reviews": 89,
+              "review_velocity": 0.23,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJpX7Wtpsys1IRT5mbD-eFwk4",
+              "rank_delta": 0,
+              "review_gain": 5
+            },
+            {
+              "rank": 4,
+              "name": "Dental Arts of Minneapolis",
+              "rating": 4.9,
+              "reviews": 423,
+              "review_velocity": 0.73,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJrd9SHJcys1IRIDMvwAStVDM",
+              "rank_delta": 1,
+              "review_gain": 16
+            },
+            {
+              "rank": 5,
+              "name": "Linden Hills Dentistry",
+              "rating": 4.9,
+              "reviews": 342,
+              "review_velocity": 1.36,
+              "website": true,
+              "type": "Cosmetic dentist",
+              "_key": "ChIJzxrzTxcn9ocRnUq7zuouA2I",
+              "rank_delta": -1,
+              "review_gain": 30
+            },
+            {
+              "rank": 6,
+              "name": "Minneapolis Dentistry Company",
+              "rating": 4.7,
+              "reviews": 141,
+              "review_velocity": 0.23,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJkUjgOikn9ocR-jG3nC9m_Tc",
+              "rank_delta": 4,
+              "review_gain": 5
+            },
+            {
+              "rank": 7,
+              "name": "Isles Dental",
+              "rating": 4.9,
+              "reviews": 547,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJdfTKStQys1IRDr2OZYIS0cE",
+              "rank_delta": -1,
+              "review_gain": 0
+            },
+            {
+              "rank": 8,
+              "name": "Mill District Dental",
+              "rating": 4.9,
+              "reviews": 399,
+              "review_velocity": 0.86,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJtzl3X2Yts1IRC-sYByhDCWs",
+              "rank_delta": 1,
+              "review_gain": 19
+            },
+            {
+              "rank": 10,
+              "name": "Cosmetic, Family & Sports Dentistry",
+              "rating": 5.0,
+              "reviews": 193,
+              "review_velocity": 1.27,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJB5kUDqUm9ocRlOau-lR4tBw",
+              "rank_delta": 2,
+              "review_gain": 28
+            },
+            {
+              "rank": 11,
+              "name": "Holger Dental Group - Minneapolis",
+              "rating": 4.9,
+              "reviews": 174,
+              "review_velocity": 0.95,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJrd9SHJcys1IRjwMR4wuSCQ4",
+              "rank_delta": 9,
+              "review_gain": 21
+            },
+            {
+              "rank": 12,
+              "name": "Parkway Dental Center - Minneapolis",
+              "rating": 4.9,
+              "reviews": 682,
+              "review_velocity": 1.64,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJQV9oj8on9ocR5lXl56PTIAs",
+              "rank_delta": -4,
+              "review_gain": 36
+            },
+            {
+              "rank": 13,
+              "name": "CityTooth Ltd",
+              "rating": 4.9,
+              "reviews": 160,
+              "review_velocity": 0.64,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJI2_P45Yys1IRp-jPU7fvdK8",
+              "rank_delta": 5,
+              "review_gain": 14
+            },
+            {
+              "rank": 14,
+              "name": "City Dental",
+              "rating": 4.9,
+              "reviews": 274,
+              "review_velocity": 2.0,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJQcCP9l4n9ocRhnMvePSWlOI",
+              "rank_delta": -1,
+              "review_gain": 44
+            },
+            {
+              "rank": 15,
+              "name": "CityScape Dental Arts - Dr. Oz, DDS",
+              "rating": 4.9,
+              "reviews": 136,
+              "review_velocity": 0.64,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJrd9SHJcys1IRck6VszVDXOY",
+              "rank_delta": -4,
+              "review_gain": 14
+            },
+            {
+              "rank": 16,
+              "name": "Diamond Lake Dental",
+              "rating": 4.9,
+              "reviews": 221,
+              "review_velocity": 0.14,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJB5kUDqUm9ocRYz-ZwbEF4cM",
+              "rank_delta": 1,
+              "review_gain": 3
+            },
+            {
+              "rank": 17,
+              "name": "Smiles At France",
+              "rating": 5.0,
+              "reviews": 155,
+              "review_velocity": 1.73,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJd6efINgm9ocRMg5vHSAjwmY",
+              "rank_delta": -10,
+              "review_gain": 38
+            },
+            {
+              "rank": 20,
+              "name": "Skyway Dental Clinic",
+              "rating": 4.9,
+              "reviews": 418,
+              "review_velocity": 1.5,
+              "website": true,
+              "type": "Dentist",
+              "_key": "ChIJmaXYl5wys1IRQqYaIPE5yn8",
+              "rank_delta": -5,
+              "review_gain": 33
+            }
+          ],
+          "fastest_climber": {
+            "rank": 11,
+            "name": "Holger Dental Group - Minneapolis",
+            "rating": 4.9,
+            "reviews": 174,
+            "review_velocity": 0.95,
+            "website": true,
+            "type": "Dentist",
+            "_key": "ChIJrd9SHJcys1IRjwMR4wuSCQ4",
+            "rank_delta": 9,
+            "review_gain": 21
+          },
+          "fastest_review_gainer": {
+            "rank": 14,
+            "name": "City Dental",
+            "rating": 4.9,
+            "reviews": 274,
+            "review_velocity": 2.0,
+            "website": true,
+            "type": "Dentist",
+            "_key": "ChIJQcCP9l4n9ocRhnMvePSWlOI",
+            "rank_delta": -1,
+            "review_gain": 44
+          },
+          "visibility": {
+            "current_rank": 14,
+            "best_rank": 6,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 3.4,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 2.6,
+            "lost_vs_best_rel": 76,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": false,
+              "label": "Review volume at/above category average",
+              "detail": "You have 274 vs a typical competitor's 313. Close the 39-review gap to match the pack."
+            },
+            {
+              "ok": false,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.9 vs category 4.91. A 0.01-star gap costs trust at a glance."
+            },
+            {
+              "ok": true,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 2.0/week (moderate)."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "City Dental added 44 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 14,
+          "start_rank": 13,
+          "net_change": -1,
+          "best_rank": 6,
+          "worst_rank": 20
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 11, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-11-24T00:37:26.389231+00:00",
@@ -113761,7 +114374,9 @@
           "type": "followup_2",
           "sent_at": "2026-12-08T02:49:31.937644+00:00"
         }
-      ]
+      ],
+      "free_report_sent": "2026-12-11T06:30:58.372502+00:00",
+      "free_report_email": "info@citydentalmn.com"
     },
     {
       "id": "bcfbd9871508",
@@ -116671,7 +117286,628 @@
             "category_avg_rating": 4.8,
             "position_summary": "needs attention"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 23.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Jun 22",
+              "rank": 7
+            },
+            {
+              "date": "Jun 29",
+              "rank": 4
+            },
+            {
+              "date": "Jul 13",
+              "rank": 4
+            },
+            {
+              "date": "Jul 27",
+              "rank": 6
+            },
+            {
+              "date": "Aug 10",
+              "rank": 5
+            },
+            {
+              "date": "Aug 24",
+              "rank": 5
+            },
+            {
+              "date": "Sep 07",
+              "rank": 6
+            },
+            {
+              "date": "Oct 19",
+              "rank": 5
+            },
+            {
+              "date": "Nov 02",
+              "rank": 5
+            },
+            {
+              "date": "Nov 16",
+              "rank": 5
+            },
+            {
+              "date": "Dec 01",
+              "rank": 13
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Jun 22",
+              "reviews": 227
+            },
+            {
+              "date": "Jun 29",
+              "reviews": 227
+            },
+            {
+              "date": "Jul 13",
+              "reviews": 227
+            },
+            {
+              "date": "Jul 27",
+              "reviews": 227
+            },
+            {
+              "date": "Aug 10",
+              "reviews": 227
+            },
+            {
+              "date": "Aug 24",
+              "reviews": 227
+            },
+            {
+              "date": "Sep 07",
+              "reviews": 227
+            },
+            {
+              "date": "Oct 19",
+              "reviews": 228
+            },
+            {
+              "date": "Nov 02",
+              "reviews": 228
+            },
+            {
+              "date": "Nov 16",
+              "reviews": 229
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 229
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              7,
+              4,
+              4,
+              6,
+              5,
+              5,
+              6,
+              5,
+              5,
+              5,
+              13
+            ],
+            "dates": [
+              "Jun 22",
+              "Jun 29",
+              "Jul 13",
+              "Jul 27",
+              "Aug 10",
+              "Aug 24",
+              "Sep 07",
+              "Oct 19",
+              "Nov 02",
+              "Nov 16",
+              "Dec 01"
+            ],
+            "direction": "declining",
+            "best_rank": 4,
+            "worst_rank": 13
+          },
+          "review_velocity": {
+            "per_week": 0.09,
+            "total_gained": 2,
+            "weeks": 23.0,
+            "verdict": "slow"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "Reliant Plumbing - Austin",
+              "rating": 4.7,
+              "reviews": 1759,
+              "review_velocity": 8.43,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJO3z3jPnLRIYRdSUTGwQd_dk"
+            },
+            {
+              "rank": 2,
+              "name": "Reliant Plumbing",
+              "rating": 4.7,
+              "reviews": 2942,
+              "review_velocity": 1.43,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJh1OjHuE5W4YR8VRBJKE2jfU"
+            },
+            {
+              "rank": 3,
+              "name": "Plumb Masters, Inc.",
+              "rating": 4.8,
+              "reviews": 441,
+              "review_velocity": -0.13,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJQYXDBDLNRIYRWc65A3CsNe0"
+            },
+            {
+              "rank": 4,
+              "name": "ABC Home & Commercial - Plumbing Services Department",
+              "rating": 4.9,
+              "reviews": 1113,
+              "review_velocity": 3.09,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJcRXPtoLJRIYRmjMbQ5YHTiA"
+            },
+            {
+              "rank": 5,
+              "name": "Clarke Kent Plumbing",
+              "rating": 4.5,
+              "reviews": 631,
+              "review_velocity": 1.96,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJt5Drbcq0RIYRIYj8euPKCTU"
+            },
+            {
+              "rank": 6,
+              "name": "Roto-Rooter Plumbing & Water Cleanup",
+              "rating": 4.8,
+              "reviews": 3489,
+              "review_velocity": 6.3,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJMXxnzYq1RIYROh92NrQNXHE"
+            },
+            {
+              "rank": 7,
+              "name": "Ultimate Plumber",
+              "rating": 5.0,
+              "reviews": 69,
+              "review_velocity": 2.64,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ1x3-d97JRIYR5yGw_R5D2-k"
+            },
+            {
+              "rank": 8,
+              "name": "Austin's Greatest Plumbing",
+              "rating": 5.0,
+              "reviews": 359,
+              "review_velocity": 3.83,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJazYWSUjP4AERC36KZ_YMFYQ"
+            },
+            {
+              "rank": 9,
+              "name": "Radiant Plumbing, Air Conditioning, & Electrical",
+              "rating": 4.8,
+              "reviews": 18272,
+              "review_velocity": 48.78,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJgaWi-H21RIYRSO43JeIAhSY"
+            },
+            {
+              "rank": 10,
+              "name": "We Plumb LLC",
+              "rating": 4.9,
+              "reviews": 193,
+              "review_velocity": 0.87,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ38TNWX-nqqwR5EAxGRAyz_c"
+            },
+            {
+              "rank": 11,
+              "name": "1st Home & Commercial Services",
+              "rating": 4.8,
+              "reviews": 848,
+              "review_velocity": 1.48,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJzQVpc8ZMW4YRpHSiiuztxWQ"
+            },
+            {
+              "rank": 12,
+              "name": "Mr. Rooter Plumbing of Austin",
+              "rating": 4.8,
+              "reviews": 784,
+              "review_velocity": 2.87,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJU5VayC3NRIYRkdvH2VXVu2Q"
+            },
+            {
+              "rank": 13,
+              "name": "Austin Plumbery",
+              "rating": 4.8,
+              "reviews": 229,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJb38Aygy0RIYRl5xtKBp-Tjs"
+            },
+            {
+              "rank": 14,
+              "name": "Abacus Plumbing, Air Conditioning & Electrical",
+              "rating": 4.7,
+              "reviews": 689,
+              "review_velocity": 18.0,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJAyOnJAW1RIYRD41grY3B6uM"
+            },
+            {
+              "rank": 15,
+              "name": "Rooter-Man Plumbing Austin TX",
+              "rating": 4.9,
+              "reviews": 1237,
+              "review_velocity": 1.74,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJbWeSpYzPRIYRTklNGQobWSM"
+            },
+            {
+              "rank": 16,
+              "name": "PlumbAZING",
+              "rating": 4.9,
+              "reviews": 66,
+              "review_velocity": 1.39,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJO296lGh81EMRN4YAGmrQbjg"
+            },
+            {
+              "rank": 17,
+              "name": "L & P Plumbing, LLC",
+              "rating": 4.8,
+              "reviews": 183,
+              "review_velocity": 0.74,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJu8oFG73LRIYR6NoivbCGPvQ"
+            },
+            {
+              "rank": 18,
+              "name": "Beyond Wow Plumbing & Drains",
+              "rating": 4.8,
+              "reviews": 2632,
+              "review_velocity": 6.7,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJpxUGhC_LRIYR2g941oH50ow"
+            },
+            {
+              "rank": 19,
+              "name": "Economy Plumbing Services, LLC",
+              "rating": 4.6,
+              "reviews": 614,
+              "review_velocity": 0.87,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJzwKq2Qu1RIYRRa82s95GBMQ"
+            },
+            {
+              "rank": 20,
+              "name": "BenjaminBL Plumbing",
+              "rating": 4.9,
+              "reviews": 287,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJQaUibGO1RIYRrq_W1qRHraU"
+            }
+          ],
+          "subject": {
+            "rank": 13,
+            "name": "Austin Plumbery",
+            "rating": 4.8,
+            "reviews": 229,
+            "review_velocity": 0.09,
+            "website": true,
+            "type": "Plumber",
+            "_key": "ChIJb38Aygy0RIYRl5xtKBp-Tjs"
+          },
+          "benchmarks": {
+            "avg_rating": 4.8,
+            "avg_reviews": 1842,
+            "median_reviews": 660,
+            "typical_reviews": 660,
+            "skewed": true,
+            "your_reviews": 229,
+            "your_rating": 4.8,
+            "reviews_percentile": 25,
+            "pack_size": 20,
+            "top_reviews": 18272
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "Reliant Plumbing - Austin",
+              "rating": 4.7,
+              "reviews": 1759,
+              "review_velocity": 8.43,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJO3z3jPnLRIYRdSUTGwQd_dk",
+              "rank_delta": 0,
+              "review_gain": 194
+            },
+            {
+              "rank": 2,
+              "name": "Reliant Plumbing",
+              "rating": 4.7,
+              "reviews": 2942,
+              "review_velocity": 1.43,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJh1OjHuE5W4YR8VRBJKE2jfU",
+              "rank_delta": 1,
+              "review_gain": 33
+            },
+            {
+              "rank": 3,
+              "name": "Plumb Masters, Inc.",
+              "rating": 4.8,
+              "reviews": 441,
+              "review_velocity": -0.13,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJQYXDBDLNRIYRWc65A3CsNe0",
+              "rank_delta": -1,
+              "review_gain": -3
+            },
+            {
+              "rank": 4,
+              "name": "ABC Home & Commercial - Plumbing Services Department",
+              "rating": 4.9,
+              "reviews": 1113,
+              "review_velocity": 3.09,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJcRXPtoLJRIYRmjMbQ5YHTiA",
+              "rank_delta": 4,
+              "review_gain": 71
+            },
+            {
+              "rank": 5,
+              "name": "Clarke Kent Plumbing",
+              "rating": 4.5,
+              "reviews": 631,
+              "review_velocity": 1.96,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJt5Drbcq0RIYRIYj8euPKCTU",
+              "rank_delta": 0,
+              "review_gain": 45
+            },
+            {
+              "rank": 6,
+              "name": "Roto-Rooter Plumbing & Water Cleanup",
+              "rating": 4.8,
+              "reviews": 3489,
+              "review_velocity": 6.3,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJMXxnzYq1RIYROh92NrQNXHE",
+              "rank_delta": -2,
+              "review_gain": 145
+            },
+            {
+              "rank": 8,
+              "name": "Austin's Greatest Plumbing",
+              "rating": 5.0,
+              "reviews": 359,
+              "review_velocity": 3.83,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJazYWSUjP4AERC36KZ_YMFYQ",
+              "rank_delta": 4,
+              "review_gain": 88
+            },
+            {
+              "rank": 9,
+              "name": "Radiant Plumbing, Air Conditioning, & Electrical",
+              "rating": 4.8,
+              "reviews": 18272,
+              "review_velocity": 48.78,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJgaWi-H21RIYRSO43JeIAhSY",
+              "rank_delta": 4,
+              "review_gain": 1122
+            },
+            {
+              "rank": 10,
+              "name": "We Plumb LLC",
+              "rating": 4.9,
+              "reviews": 193,
+              "review_velocity": 0.87,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ38TNWX-nqqwR5EAxGRAyz_c",
+              "rank_delta": 1,
+              "review_gain": 20
+            },
+            {
+              "rank": 11,
+              "name": "1st Home & Commercial Services",
+              "rating": 4.8,
+              "reviews": 848,
+              "review_velocity": 1.48,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJzQVpc8ZMW4YRpHSiiuztxWQ",
+              "rank_delta": 3,
+              "review_gain": 34
+            },
+            {
+              "rank": 12,
+              "name": "Mr. Rooter Plumbing of Austin",
+              "rating": 4.8,
+              "reviews": 784,
+              "review_velocity": 2.87,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJU5VayC3NRIYRkdvH2VXVu2Q",
+              "rank_delta": 3,
+              "review_gain": 66
+            },
+            {
+              "rank": 13,
+              "name": "Austin Plumbery",
+              "rating": 4.8,
+              "reviews": 229,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJb38Aygy0RIYRl5xtKBp-Tjs",
+              "rank_delta": -6,
+              "review_gain": 2
+            },
+            {
+              "rank": 15,
+              "name": "Rooter-Man Plumbing Austin TX",
+              "rating": 4.9,
+              "reviews": 1237,
+              "review_velocity": 1.74,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJbWeSpYzPRIYRTklNGQobWSM",
+              "rank_delta": -6,
+              "review_gain": 40
+            },
+            {
+              "rank": 17,
+              "name": "L & P Plumbing, LLC",
+              "rating": 4.8,
+              "reviews": 183,
+              "review_velocity": 0.74,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJu8oFG73LRIYR6NoivbCGPvQ",
+              "rank_delta": 2,
+              "review_gain": 17
+            },
+            {
+              "rank": 18,
+              "name": "Beyond Wow Plumbing & Drains",
+              "rating": 4.8,
+              "reviews": 2632,
+              "review_velocity": 6.7,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJpxUGhC_LRIYR2g941oH50ow",
+              "rank_delta": -8,
+              "review_gain": 154
+            },
+            {
+              "rank": 19,
+              "name": "Economy Plumbing Services, LLC",
+              "rating": 4.6,
+              "reviews": 614,
+              "review_velocity": 0.87,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJzwKq2Qu1RIYRRa82s95GBMQ",
+              "rank_delta": -13,
+              "review_gain": 20
+            }
+          ],
+          "fastest_climber": {
+            "rank": 9,
+            "name": "Radiant Plumbing, Air Conditioning, & Electrical",
+            "rating": 4.8,
+            "reviews": 18272,
+            "review_velocity": 48.78,
+            "website": true,
+            "type": "Plumber",
+            "_key": "ChIJgaWi-H21RIYRSO43JeIAhSY",
+            "rank_delta": 4,
+            "review_gain": 1122
+          },
+          "fastest_review_gainer": {
+            "rank": 9,
+            "name": "Radiant Plumbing, Air Conditioning, & Electrical",
+            "rating": 4.8,
+            "reviews": 18272,
+            "review_velocity": 48.78,
+            "website": true,
+            "type": "Plumber",
+            "_key": "ChIJgaWi-H21RIYRSO43JeIAhSY",
+            "rank_delta": 4,
+            "review_gain": 1122
+          },
+          "visibility": {
+            "current_rank": 13,
+            "best_rank": 4,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 6.4,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 5.6,
+            "lost_vs_best_rel": 88,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": false,
+              "label": "Review volume at/above category average",
+              "detail": "You have 229 vs a typical competitor's 660. Close the 431-review gap to match the pack."
+            },
+            {
+              "ok": true,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.8 vs category 4.8."
+            },
+            {
+              "ok": false,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 0.09/week (slow). Listings that add 3+/week consistently outrank those below 1/week."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "Radiant Plumbing, Air Conditioning, &. added 1122 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 13,
+          "start_rank": 7,
+          "net_change": -6,
+          "best_rank": 4,
+          "worst_rank": 13
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 11, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-01T03:30:35.905871+00:00",
@@ -116682,7 +117918,9 @@
           "type": "followup_1",
           "sent_at": "2026-12-08T02:49:31.937644+00:00"
         }
-      ]
+      ],
+      "free_report_sent": "2026-12-11T06:31:18.240666+00:00",
+      "free_report_email": "hello@austinplumbery.com"
     },
     {
       "id": "c645262a8af5",
@@ -122159,12 +123397,595 @@
             "category_avg_rating": 4.9,
             "position_summary": "competitive"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 12.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Sep 14",
+              "rank": 1
+            },
+            {
+              "date": "Sep 28",
+              "rank": 1
+            },
+            {
+              "date": "Oct 12",
+              "rank": 1
+            },
+            {
+              "date": "Oct 26",
+              "rank": 1
+            },
+            {
+              "date": "Nov 09",
+              "rank": 1
+            },
+            {
+              "date": "Nov 24",
+              "rank": 1
+            },
+            {
+              "date": "Dec 08",
+              "rank": 14
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Sep 14",
+              "reviews": 103
+            },
+            {
+              "date": "Sep 28",
+              "reviews": 104
+            },
+            {
+              "date": "Oct 12",
+              "reviews": 105
+            },
+            {
+              "date": "Oct 26",
+              "reviews": 105
+            },
+            {
+              "date": "Nov 09",
+              "reviews": 105
+            },
+            {
+              "date": "Nov 24",
+              "reviews": 105
+            },
+            {
+              "date": "Dec 08",
+              "reviews": 106
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              14
+            ],
+            "dates": [
+              "Sep 14",
+              "Sep 28",
+              "Oct 12",
+              "Oct 26",
+              "Nov 09",
+              "Nov 24",
+              "Dec 08"
+            ],
+            "direction": "declining",
+            "best_rank": 1,
+            "worst_rank": 14
+          },
+          "review_velocity": {
+            "per_week": 0.25,
+            "total_gained": 3,
+            "weeks": 12.0,
+            "verdict": "slow"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "Moseley Collins Law",
+              "rating": 5.0,
+              "reviews": 1849,
+              "review_velocity": 3.36,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJJZW2pzALlVQRoxkGceqOay0"
+            },
+            {
+              "rank": 2,
+              "name": "Law Offices of Jon Friedman",
+              "rating": 5.0,
+              "reviews": 163,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJsbdENxsKlVQRHuZ7b4kcxC8"
+            },
+            {
+              "rank": 3,
+              "name": "Bridge City Law",
+              "rating": 4.9,
+              "reviews": 271,
+              "review_velocity": 0.91,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ8xKrshwKlVQRqUlvM6nhs5s"
+            },
+            {
+              "rank": 4,
+              "name": "Johnston Law Firm",
+              "rating": 4.9,
+              "reviews": 182,
+              "review_velocity": 1.05,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ5Qgc4hEKlVQRYGk_09tvNro"
+            },
+            {
+              "rank": 5,
+              "name": "Tillmann Law - Personal Injury Lawyers",
+              "rating": 4.9,
+              "reviews": 102,
+              "review_velocity": 0.36,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ_0NiVAUKlVQRCTQ09UVMGuE"
+            },
+            {
+              "rank": 6,
+              "name": "Goldberg & Loren",
+              "rating": 4.6,
+              "reviews": 506,
+              "review_velocity": 0.82,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ278PTVINlVQRtBPZMfSOjLI"
+            },
+            {
+              "rank": 7,
+              "name": "Rosenbaum Law Group",
+              "rating": 4.9,
+              "reviews": 73,
+              "review_velocity": 0.77,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJqWUeicqglVQRpoBmFZLNKfM"
+            },
+            {
+              "rank": 8,
+              "name": "Morgan & Morgan",
+              "rating": 4.7,
+              "reviews": 630,
+              "review_velocity": 4.32,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJu0fvRP8LlVQRHfyUy_dsKv0"
+            },
+            {
+              "rank": 9,
+              "name": "The Advocates Injury Attorneys",
+              "rating": 4.9,
+              "reviews": 137,
+              "review_velocity": 0.45,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJZ3XckewJlVQRD5fZI-sv-YI"
+            },
+            {
+              "rank": 10,
+              "name": "Portland Legal Group",
+              "rating": 5.0,
+              "reviews": 617,
+              "review_velocity": 4.05,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJuR9Z_yuhlVQRYwrZkN7RBoo"
+            },
+            {
+              "rank": 11,
+              "name": "Sears Injury Law",
+              "rating": 4.8,
+              "reviews": 138,
+              "review_velocity": 0.14,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ6T9PGKihlVQRFTNOjBtYK-0"
+            },
+            {
+              "rank": 12,
+              "name": "Lowe Law Group",
+              "rating": 4.9,
+              "reviews": 202,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJm1muqd0LlVQRgMDEgV7LmxQ"
+            },
+            {
+              "rank": 13,
+              "name": "ELG Injury & Accident Lawyers",
+              "rating": 4.9,
+              "reviews": 163,
+              "review_velocity": 2.64,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ3_PYzEGhlVQRCT1XVzMmz7k"
+            },
+            {
+              "rank": 14,
+              "name": "Dawson Law Group: Portland Car Accident & Injury Lawyers",
+              "rating": 5.0,
+              "reviews": 106,
+              "review_velocity": 0.14,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJJZgbOhsKlVQRik28cJWi7a0"
+            },
+            {
+              "rank": 15,
+              "name": "D'Amore Law Group",
+              "rating": 4.8,
+              "reviews": 53,
+              "review_velocity": -0.18,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJC6GEqxoKlVQRrOeFKPrSEUE"
+            },
+            {
+              "rank": 16,
+              "name": "DuBois Law Group - PDX Injury Law",
+              "rating": 4.8,
+              "reviews": 79,
+              "review_velocity": 0.64,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ00hIFesKlVQRyVfEWpD28hk"
+            },
+            {
+              "rank": 17,
+              "name": "Thomas, Coon, Newton & Frost",
+              "rating": 4.9,
+              "reviews": 181,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJuR9-eg8KlVQRMnaz1WSu23c"
+            },
+            {
+              "rank": 18,
+              "name": "Kaplan Law, LLC",
+              "rating": 4.8,
+              "reviews": 53,
+              "review_velocity": 0.14,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ5Qgc4hEKlVQR8tZUHoYvTs4"
+            },
+            {
+              "rank": 19,
+              "name": "Law Office of Chad Stavley",
+              "rating": 5.0,
+              "reviews": 97,
+              "review_velocity": 0.12,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJCX2py_kJlVQRvMvd_zUOA_k"
+            },
+            {
+              "rank": 20,
+              "name": "Levin and Levine, LLP",
+              "rating": 5.0,
+              "reviews": 132,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJpdOTlo2glVQRPhQkldCuqtE"
+            }
+          ],
+          "subject": {
+            "rank": 14,
+            "name": "Dawson Law Group: Portland Car Accident & Injury Lawyers",
+            "rating": 5.0,
+            "reviews": 106,
+            "review_velocity": 0.14,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJJZgbOhsKlVQRik28cJWi7a0"
+          },
+          "benchmarks": {
+            "avg_rating": 4.88,
+            "avg_reviews": 287,
+            "median_reviews": 150,
+            "typical_reviews": 150,
+            "skewed": true,
+            "your_reviews": 106,
+            "your_rating": 5.0,
+            "reviews_percentile": 35,
+            "pack_size": 20,
+            "top_reviews": 1849
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "Moseley Collins Law",
+              "rating": 5.0,
+              "reviews": 1849,
+              "review_velocity": 3.36,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJJZW2pzALlVQRoxkGceqOay0",
+              "rank_delta": 8,
+              "review_gain": 74
+            },
+            {
+              "rank": 2,
+              "name": "Law Offices of Jon Friedman",
+              "rating": 5.0,
+              "reviews": 163,
+              "review_velocity": 0.09,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJsbdENxsKlVQRHuZ7b4kcxC8",
+              "rank_delta": 0,
+              "review_gain": 2
+            },
+            {
+              "rank": 3,
+              "name": "Bridge City Law",
+              "rating": 4.9,
+              "reviews": 271,
+              "review_velocity": 0.91,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ8xKrshwKlVQRqUlvM6nhs5s",
+              "rank_delta": 5,
+              "review_gain": 20
+            },
+            {
+              "rank": 4,
+              "name": "Johnston Law Firm",
+              "rating": 4.9,
+              "reviews": 182,
+              "review_velocity": 1.05,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ5Qgc4hEKlVQRYGk_09tvNro",
+              "rank_delta": -1,
+              "review_gain": 23
+            },
+            {
+              "rank": 5,
+              "name": "Tillmann Law - Personal Injury Lawyers",
+              "rating": 4.9,
+              "reviews": 102,
+              "review_velocity": 0.36,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ_0NiVAUKlVQRCTQ09UVMGuE",
+              "rank_delta": -1,
+              "review_gain": 8
+            },
+            {
+              "rank": 6,
+              "name": "Goldberg & Loren",
+              "rating": 4.6,
+              "reviews": 506,
+              "review_velocity": 0.82,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ278PTVINlVQRtBPZMfSOjLI",
+              "rank_delta": 0,
+              "review_gain": 18
+            },
+            {
+              "rank": 7,
+              "name": "Rosenbaum Law Group",
+              "rating": 4.9,
+              "reviews": 73,
+              "review_velocity": 0.77,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJqWUeicqglVQRpoBmFZLNKfM",
+              "rank_delta": 6,
+              "review_gain": 17
+            },
+            {
+              "rank": 8,
+              "name": "Morgan & Morgan",
+              "rating": 4.7,
+              "reviews": 630,
+              "review_velocity": 4.32,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJu0fvRP8LlVQRHfyUy_dsKv0",
+              "rank_delta": 3,
+              "review_gain": 95
+            },
+            {
+              "rank": 9,
+              "name": "The Advocates Injury Attorneys",
+              "rating": 4.9,
+              "reviews": 137,
+              "review_velocity": 0.45,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJZ3XckewJlVQRD5fZI-sv-YI",
+              "rank_delta": 7,
+              "review_gain": 10
+            },
+            {
+              "rank": 10,
+              "name": "Portland Legal Group",
+              "rating": 5.0,
+              "reviews": 617,
+              "review_velocity": 4.05,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJuR9Z_yuhlVQRYwrZkN7RBoo",
+              "rank_delta": 5,
+              "review_gain": 89
+            },
+            {
+              "rank": 11,
+              "name": "Sears Injury Law",
+              "rating": 4.8,
+              "reviews": 138,
+              "review_velocity": 0.14,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ6T9PGKihlVQRFTNOjBtYK-0",
+              "rank_delta": 7,
+              "review_gain": 3
+            },
+            {
+              "rank": 13,
+              "name": "ELG Injury & Accident Lawyers",
+              "rating": 4.9,
+              "reviews": 163,
+              "review_velocity": 2.64,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ3_PYzEGhlVQRCT1XVzMmz7k",
+              "rank_delta": -6,
+              "review_gain": 58
+            },
+            {
+              "rank": 14,
+              "name": "Dawson Law Group: Portland Car Accident & Injury Lawyers",
+              "rating": 5.0,
+              "reviews": 106,
+              "review_velocity": 0.14,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJJZgbOhsKlVQRik28cJWi7a0",
+              "rank_delta": -13,
+              "review_gain": 3
+            },
+            {
+              "rank": 15,
+              "name": "D'Amore Law Group",
+              "rating": 4.8,
+              "reviews": 53,
+              "review_velocity": -0.18,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJC6GEqxoKlVQRrOeFKPrSEUE",
+              "rank_delta": 4,
+              "review_gain": -4
+            },
+            {
+              "rank": 16,
+              "name": "DuBois Law Group - PDX Injury Law",
+              "rating": 4.8,
+              "reviews": 79,
+              "review_velocity": 0.64,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ00hIFesKlVQRyVfEWpD28hk",
+              "rank_delta": -2,
+              "review_gain": 14
+            },
+            {
+              "rank": 18,
+              "name": "Kaplan Law, LLC",
+              "rating": 4.8,
+              "reviews": 53,
+              "review_velocity": 0.14,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ5Qgc4hEKlVQR8tZUHoYvTs4",
+              "rank_delta": -13,
+              "review_gain": 3
+            }
+          ],
+          "fastest_climber": {
+            "rank": 1,
+            "name": "Moseley Collins Law",
+            "rating": 5.0,
+            "reviews": 1849,
+            "review_velocity": 3.36,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJJZW2pzALlVQRoxkGceqOay0",
+            "rank_delta": 8,
+            "review_gain": 74
+          },
+          "fastest_review_gainer": {
+            "rank": 8,
+            "name": "Morgan & Morgan",
+            "rating": 4.7,
+            "reviews": 630,
+            "review_velocity": 4.32,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJu0fvRP8LlVQRHfyUy_dsKv0",
+            "rank_delta": 3,
+            "review_gain": 95
+          },
+          "visibility": {
+            "current_rank": 14,
+            "best_rank": 1,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 33.1,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 32.3,
+            "lost_vs_best_rel": 98,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": false,
+              "label": "Review volume at/above category average",
+              "detail": "You have 106 vs a typical competitor's 150. Close the 44-review gap to match the pack."
+            },
+            {
+              "ok": true,
+              "label": "Star rating at/above category average",
+              "detail": "Your 5.0 vs category 4.88."
+            },
+            {
+              "ok": false,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 0.25/week (slow). Listings that add 3+/week consistently outrank those below 1/week."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "Morgan & Morgan added 95 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 14,
+          "start_rank": 1,
+          "net_change": -13,
+          "best_rank": 1,
+          "worst_rank": 14
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 11, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-08T02:49:30.133767+00:00",
       "status": "pending",
-      "delivered_at": null
+      "delivered_at": null,
+      "free_report_sent": "2026-12-11T06:30:39.122324+00:00",
+      "free_report_email": "ben@dawlaw.net"
     },
     {
       "id": "757688f680ec",
