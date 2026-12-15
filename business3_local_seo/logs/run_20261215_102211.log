@@ -1,0 +1,469 @@
+2026-12-15 10:22:11,723 [INFO] local_seo_orchestrator — ============================================================
+2026-12-15 10:22:11,724 [INFO] local_seo_orchestrator — Starting Search Sentinel pipeline
+2026-12-15 10:22:11,724 [INFO] local_seo_orchestrator — Timestamp: 2026-12-15T10:22:11.724102+00:00
+2026-12-15 10:22:11,724 [INFO] local_seo_orchestrator — ============================================================
+2026-12-15 10:22:11,724 [INFO] local_seo_orchestrator — [1/5] Scanner Agent: fetching Google Maps rankings...
+2026-12-15 10:22:11,724 [INFO] local_seo_orchestrator —       Rotation group A (ISO week 51); 0 subscriber categories always included
+2026-12-15 10:22:11,724 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in New York NY' in New York, NY
+2026-12-15 10:22:13,125 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in New York NY'
+2026-12-15 10:22:17,126 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in New York NY' in New York, NY
+2026-12-15 10:22:18,432 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in New York NY'
+2026-12-15 10:22:22,432 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in New York NY' in New York, NY
+2026-12-15 10:22:23,425 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in New York NY'
+2026-12-15 10:22:27,426 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in New York NY' in New York, NY
+2026-12-15 10:22:28,937 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in New York NY'
+2026-12-15 10:22:32,938 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in New York NY' in New York, NY
+2026-12-15 10:22:34,110 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'regenerative medicine clinic in New York NY'
+2026-12-15 10:22:38,110 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in Los Angeles CA' in Los Angeles, CA
+2026-12-15 10:22:39,780 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in Los Angeles CA'
+2026-12-15 10:22:43,780 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in Los Angeles CA' in Los Angeles, CA
+2026-12-15 10:22:44,600 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in Los Angeles CA'
+2026-12-15 10:22:48,601 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in Los Angeles CA' in Los Angeles, CA
+2026-12-15 10:22:49,904 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in Los Angeles CA'
+2026-12-15 10:22:53,904 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in Los Angeles CA' in Los Angeles, CA
+2026-12-15 10:22:55,085 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in Los Angeles CA'
+2026-12-15 10:22:59,085 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in Los Angeles CA' in Los Angeles, CA
+2026-12-15 10:23:00,500 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'regenerative medicine clinic in Los Angeles CA'
+2026-12-15 10:23:04,501 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in Chicago IL' in Chicago, IL
+2026-12-15 10:23:05,475 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in Chicago IL'
+2026-12-15 10:23:09,475 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in Chicago IL' in Chicago, IL
+2026-12-15 10:23:10,196 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in Chicago IL'
+2026-12-15 10:23:14,196 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in Chicago IL' in Chicago, IL
+2026-12-15 10:23:14,949 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in Chicago IL'
+2026-12-15 10:23:18,949 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in Chicago IL' in Chicago, IL
+2026-12-15 10:23:21,377 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in Chicago IL'
+2026-12-15 10:23:25,377 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in Chicago IL' in Chicago, IL
+2026-12-15 10:23:26,638 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'regenerative medicine clinic in Chicago IL'
+2026-12-15 10:23:30,639 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in Austin TX' in Austin, TX
+2026-12-15 10:23:34,034 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in Austin TX'
+2026-12-15 10:23:38,034 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in Austin TX' in Austin, TX
+2026-12-15 10:23:39,008 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in Austin TX'
+2026-12-15 10:23:43,008 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in Austin TX' in Austin, TX
+2026-12-15 10:23:56,420 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in Austin TX'
+2026-12-15 10:24:00,420 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in Austin TX' in Austin, TX
+2026-12-15 10:24:05,606 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in Austin TX'
+2026-12-15 10:24:09,606 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in Austin TX' in Austin, TX
+2026-12-15 10:24:11,190 [INFO] agents.scanner_agent — Scanner [serpapi]: 13 results for 'regenerative medicine clinic in Austin TX'
+2026-12-15 10:24:15,190 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in Miami FL' in Miami, FL
+2026-12-15 10:24:16,090 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in Miami FL'
+2026-12-15 10:24:20,090 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in Miami FL' in Miami, FL
+2026-12-15 10:24:21,585 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in Miami FL'
+2026-12-15 10:24:25,586 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in Miami FL' in Miami, FL
+2026-12-15 10:24:27,029 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in Miami FL'
+2026-12-15 10:24:31,030 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in Miami FL' in Miami, FL
+2026-12-15 10:24:31,844 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in Miami FL'
+2026-12-15 10:24:35,844 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in Miami FL' in Miami, FL
+2026-12-15 10:24:41,872 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'regenerative medicine clinic in Miami FL'
+2026-12-15 10:24:45,872 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in Dallas TX' in Dallas, TX
+2026-12-15 10:24:48,295 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in Dallas TX'
+2026-12-15 10:24:52,295 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in Dallas TX' in Dallas, TX
+2026-12-15 10:24:53,322 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in Dallas TX'
+2026-12-15 10:24:57,323 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in Dallas TX' in Dallas, TX
+2026-12-15 10:24:58,166 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in Dallas TX'
+2026-12-15 10:25:02,166 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in Dallas TX' in Dallas, TX
+2026-12-15 10:25:02,941 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in Dallas TX'
+2026-12-15 10:25:06,941 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in Dallas TX' in Dallas, TX
+2026-12-15 10:25:08,007 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'regenerative medicine clinic in Dallas TX'
+2026-12-15 10:25:12,007 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in Phoenix AZ' in Phoenix, AZ
+2026-12-15 10:25:13,293 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in Phoenix AZ'
+2026-12-15 10:25:17,293 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in Phoenix AZ' in Phoenix, AZ
+2026-12-15 10:25:18,361 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in Phoenix AZ'
+2026-12-15 10:25:22,362 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in Phoenix AZ' in Phoenix, AZ
+2026-12-15 10:25:23,132 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in Phoenix AZ'
+2026-12-15 10:25:27,132 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in Phoenix AZ' in Phoenix, AZ
+2026-12-15 10:25:28,264 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in Phoenix AZ'
+2026-12-15 10:25:32,264 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in Phoenix AZ' in Phoenix, AZ
+2026-12-15 10:25:33,003 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'regenerative medicine clinic in Phoenix AZ'
+2026-12-15 10:25:37,003 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in Denver CO' in Denver, CO
+2026-12-15 10:25:39,200 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in Denver CO'
+2026-12-15 10:25:43,200 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in Denver CO' in Denver, CO
+2026-12-15 10:25:44,922 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in Denver CO'
+2026-12-15 10:25:48,922 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in Denver CO' in Denver, CO
+2026-12-15 10:25:49,954 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in Denver CO'
+2026-12-15 10:25:53,954 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in Denver CO' in Denver, CO
+2026-12-15 10:25:54,882 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in Denver CO'
+2026-12-15 10:25:58,882 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in Denver CO' in Denver, CO
+2026-12-15 10:26:04,962 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'regenerative medicine clinic in Denver CO'
+2026-12-15 10:26:08,963 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in Philadelphia PA' in Philadelphia, PA
+2026-12-15 10:26:09,778 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in Philadelphia PA'
+2026-12-15 10:26:13,778 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in Philadelphia PA' in Philadelphia, PA
+2026-12-15 10:26:15,026 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in Philadelphia PA'
+2026-12-15 10:26:19,026 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in Philadelphia PA' in Philadelphia, PA
+2026-12-15 10:26:20,185 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in Philadelphia PA'
+2026-12-15 10:26:24,185 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in Philadelphia PA' in Philadelphia, PA
+2026-12-15 10:26:25,078 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in Philadelphia PA'
+2026-12-15 10:26:29,078 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in Philadelphia PA' in Philadelphia, PA
+2026-12-15 10:26:29,805 [INFO] agents.scanner_agent — Scanner [serpapi]: 19 results for 'regenerative medicine clinic in Philadelphia PA'
+2026-12-15 10:26:33,806 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in Houston TX' in Houston, TX
+2026-12-15 10:26:35,112 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in Houston TX'
+2026-12-15 10:26:39,113 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in Houston TX' in Houston, TX
+2026-12-15 10:26:40,131 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in Houston TX'
+2026-12-15 10:26:44,131 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in Houston TX' in Houston, TX
+2026-12-15 10:26:45,351 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in Houston TX'
+2026-12-15 10:26:49,351 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in Houston TX' in Houston, TX
+2026-12-15 10:26:50,659 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in Houston TX'
+2026-12-15 10:26:54,659 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in Houston TX' in Houston, TX
+2026-12-15 10:27:01,337 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'regenerative medicine clinic in Houston TX'
+2026-12-15 10:27:05,337 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in San Francisco CA' in San Francisco, CA
+2026-12-15 10:27:06,994 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in San Francisco CA'
+2026-12-15 10:27:10,995 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in San Francisco CA' in San Francisco, CA
+2026-12-15 10:27:12,479 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in San Francisco CA'
+2026-12-15 10:27:16,479 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in San Francisco CA' in San Francisco, CA
+2026-12-15 10:27:17,785 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in San Francisco CA'
+2026-12-15 10:27:21,786 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in San Francisco CA' in San Francisco, CA
+2026-12-15 10:27:23,075 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in San Francisco CA'
+2026-12-15 10:27:27,075 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in San Francisco CA' in San Francisco, CA
+2026-12-15 10:27:27,952 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'regenerative medicine clinic in San Francisco CA'
+2026-12-15 10:27:31,952 [INFO] agents.scanner_agent — Scanner: scanning 'personal injury lawyer in Seattle WA' in Seattle, WA
+2026-12-15 10:27:33,248 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'personal injury lawyer in Seattle WA'
+2026-12-15 10:27:37,248 [INFO] agents.scanner_agent — Scanner: scanning 'emergency plumber in Seattle WA' in Seattle, WA
+2026-12-15 10:27:38,450 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'emergency plumber in Seattle WA'
+2026-12-15 10:27:42,451 [INFO] agents.scanner_agent — Scanner: scanning 'cosmetic dentist in Seattle WA' in Seattle, WA
+2026-12-15 10:27:43,570 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'cosmetic dentist in Seattle WA'
+2026-12-15 10:27:47,570 [INFO] agents.scanner_agent — Scanner: scanning 'luxury real estate agent in Seattle WA' in Seattle, WA
+2026-12-15 10:27:48,588 [INFO] agents.scanner_agent — Scanner [serpapi]: 20 results for 'luxury real estate agent in Seattle WA'
+2026-12-15 10:27:52,588 [INFO] agents.scanner_agent — Scanner: scanning 'regenerative medicine clinic in Seattle WA' in Seattle, WA
+2026-12-15 10:27:53,267 [INFO] agents.scanner_agent — Scanner [serpapi]: 8 results for 'regenerative medicine clinic in Seattle WA'
+2026-12-15 10:27:57,267 [INFO] agents.scanner_agent — Scanner: rotation group A — scanned 60, skipped 60 off-week combos
+2026-12-15 10:27:57,267 [INFO] agents.scanner_agent — Scanner: monthly usage after this run — SerpAPI 240/245, Outscraper 0/95, ValueSERP 0/95
+2026-12-15 10:27:57,267 [INFO] local_seo_orchestrator —       Scanned 60 categories
+2026-12-15 10:27:57,267 [INFO] local_seo_orchestrator — [2/5] Analyzer Agent: detecting rank changes...
+2026-12-15 10:27:57,815 [INFO] agents.analyzer_agent — Analyzer: found 131 rank drop alerts across 60 categories
+2026-12-15 10:27:57,827 [INFO] local_seo_orchestrator —       Found 131 rank drop alerts
+2026-12-15 10:27:57,849 [INFO] local_seo_orchestrator — [3/5] Outreach Agent: sending teaser emails for 131 drops...
+2026-12-15 10:28:00,985 [INFO] agents.outreach_agent — Found email Greensteinmilbauersocial@gmail.com on https://www.nyclawfirm.com/nyc-personal-injury-lawyer/?utm_source=google+&utm_medium=organic&utm_campaign=gbp+&utm_term=New+York+Personal+Injury+Lawyer
+2026-12-15 10:28:00,987 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Greenstein & Pittari, LLP
+2026-12-15 10:28:01,208 [INFO] agents.email_sender — Resend: sent to Greensteinmilbauersocial@gmail.com (id=01a2793e-b001-71c5-aee3-44f179916d96)
+2026-12-15 10:28:01,209 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to Greensteinmilbauersocial@gmail.com (Greenstein & Pittari, LLP)
+2026-12-15 10:28:06,115 [INFO] agents.outreach_agent — Outreach: no valid email for The Perecman Firm, P.L.L.C. (got: None)
+2026-12-15 10:28:06,633 [INFO] agents.outreach_agent — Outreach: no valid email for Ward Law New York (got: None)
+2026-12-15 10:28:06,820 [INFO] agents.outreach_agent — Found email dan@digsrealtynyc.com on https://digsrealtynyc.com/
+2026-12-15 10:28:06,821 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Digs Realty Group
+2026-12-15 10:28:06,952 [INFO] agents.email_sender — Resend: sent to dan@digsrealtynyc.com (id=01a2793e-c66e-7d62-a52f-41165fb00d1e)
+2026-12-15 10:28:06,953 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to dan@digsrealtynyc.com (Digs Realty Group)
+2026-12-15 10:28:10,107 [INFO] agents.outreach_agent — Found email coyne@serhant.com on https://serhant.com/
+2026-12-15 10:28:10,108 [INFO] agents.outreach_agent — Outreach: subject variant 0 for SERHANT. - NYC Real Estate Agency
+2026-12-15 10:28:10,236 [INFO] agents.email_sender — Resend: sent to coyne@serhant.com (id=01a2793e-d347-7b3c-b7f2-7c7c1e9296af)
+2026-12-15 10:28:10,237 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to coyne@serhant.com (SERHANT. - NYC Real Estate Agency)
+2026-12-15 10:28:13,365 [INFO] agents.outreach_agent — Found email noble@corcoran.com on https://nobleblackandpartners.com/?utm_source=gbp&utm_medium=organic
+2026-12-15 10:28:13,368 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Noble Black & Partners Real Estate
+2026-12-15 10:28:13,496 [INFO] agents.email_sender — Resend: sent to noble@corcoran.com (id=01a2793e-e002-7e69-a710-e961861e7f0f)
+2026-12-15 10:28:13,497 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to noble@corcoran.com (Noble Black & Partners Real Estate)
+2026-12-15 10:28:17,022 [INFO] agents.outreach_agent — Found email info@levinlegalhelp.com on https://www.levinlegalhelp.com/
+2026-12-15 10:28:17,023 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Law Offices of Jennie Levin, P.C.
+2026-12-15 10:28:17,144 [INFO] agents.email_sender — Resend: sent to info@levinlegalhelp.com (id=01a2793e-ee44-7412-8422-efea8d046176)
+2026-12-15 10:28:17,145 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@levinlegalhelp.com (Law Offices of Jennie Levin, P.C.)
+2026-12-15 10:28:20,364 [INFO] agents.outreach_agent — Outreach: no valid email for Sepulveda Law Group (got: None)
+2026-12-15 10:28:20,598 [INFO] agents.outreach_agent — Outreach: no valid email for Precision Emergency Plumber Los Angeles (got: None)
+2026-12-15 10:28:21,040 [INFO] agents.outreach_agent — Found email info@newproplumbing.com on https://newproplumbing.com/?utm_source=gmb&utm_medium=referral
+2026-12-15 10:28:21,041 [INFO] agents.outreach_agent — Outreach: subject variant 1 for New Pro Plumbing
+2026-12-15 10:28:21,175 [INFO] agents.email_sender — Resend: sent to info@newproplumbing.com (id=01a2793e-fdfa-7b54-95c6-4801f968a361)
+2026-12-15 10:28:21,176 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@newproplumbing.com (New Pro Plumbing)
+2026-12-15 10:28:26,523 [INFO] agents.outreach_agent — Found email info@pacificplumbingteam.com on https://pacificplumbingteam.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb
+2026-12-15 10:28:26,524 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Pacific Plumbing Team
+2026-12-15 10:28:26,646 [INFO] agents.email_sender — Resend: sent to info@pacificplumbingteam.com (id=01a2793f-1365-7a3d-9967-10a2dd6d97f8)
+2026-12-15 10:28:26,646 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@pacificplumbingteam.com (Pacific Plumbing Team)
+2026-12-15 10:28:31,846 [INFO] agents.outreach_agent — Outreach: no valid email for Cosmetic Dental of Westwood (got: None)
+2026-12-15 10:28:32,516 [INFO] agents.outreach_agent — Found email user@domain.com on https://alchemydentalca.com/
+2026-12-15 10:28:32,518 [INFO] agents.outreach_agent — Outreach: no valid email for Alchemy Dental (got: 'user@domain.com')
+2026-12-15 10:28:34,584 [INFO] agents.outreach_agent — Outreach: no valid email for Studio Smiles (got: None)
+2026-12-15 10:28:34,939 [INFO] agents.outreach_agent — Found email info@hollywoodestates.com on https://www.hollywoodestates.com/
+2026-12-15 10:28:34,941 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Hollywood Estates
+2026-12-15 10:28:35,066 [INFO] agents.email_sender — Resend: sent to info@hollywoodestates.com (id=01a2793f-3444-7473-9edd-815ce1a930e5)
+2026-12-15 10:28:35,067 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@hollywoodestates.com (Hollywood Estates)
+2026-12-15 10:28:38,881 [INFO] agents.outreach_agent — Found email info@drlox.com on https://www.drlox.com/los-angeles-california/
+2026-12-15 10:28:38,882 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Dennis M. Lox, M.D. - Sports and Regenerative Medicine Centers
+2026-12-15 10:28:39,021 [INFO] agents.email_sender — Resend: sent to info@drlox.com (id=01a2793f-43a7-7a9e-a5ff-05d108625a5d)
+2026-12-15 10:28:39,022 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@drlox.com (Dennis M. Lox, M.D. - Sports and Regenerative Medicine Centers)
+2026-12-15 10:28:44,184 [INFO] agents.outreach_agent — Found email pcannon@usc.edu on https://stemcell.keck.usc.edu/
+2026-12-15 10:28:44,185 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Eli and Edythe Broad Center for Regenerative Medicine
+2026-12-15 10:28:44,318 [INFO] agents.email_sender — Resend: sent to pcannon@usc.edu (id=01a2793f-5865-7c72-adc1-5864b5d1d12f)
+2026-12-15 10:28:44,319 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to pcannon@usc.edu (Eli and Edythe Broad Center for Regenerative Medicine)
+2026-12-15 10:28:47,481 [INFO] agents.outreach_agent — Found email akryder@kryderlaw.com on https://www.kryderlaw.com/?utm_source=google_gbp&utm_medium=organic&utm_campaign=GBPDowntownChicago
+2026-12-15 10:28:47,482 [INFO] agents.outreach_agent — Outreach: subject variant 2 for The Kryder Law Group, LLC
+2026-12-15 10:28:47,626 [INFO] agents.email_sender — Resend: sent to akryder@kryderlaw.com (id=01a2793f-6547-7524-aba8-b3ac80e1f129)
+2026-12-15 10:28:47,627 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to akryder@kryderlaw.com (The Kryder Law Group, LLC)
+2026-12-15 10:28:51,031 [INFO] agents.outreach_agent — Outreach: no valid email for Morgan & Morgan (got: None)
+2026-12-15 10:29:02,894 [INFO] agents.outreach_agent — Outreach: no valid email for The Dental Standard (got: None)
+2026-12-15 10:29:03,159 [INFO] agents.outreach_agent — Found email us@chicagosmiledesign.com on https://www.chicagosmiledesign.com/?y_source=1_MjAxODg5ODA3Ni03MTUtbG9jYXRpb24ud2Vic2l0ZQ%3D%3D
+2026-12-15 10:29:03,160 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Chicago Smile Design
+2026-12-15 10:29:03,328 [INFO] agents.email_sender — Resend: sent to us@chicagosmiledesign.com (id=01a2793f-a2ae-7b54-b2cf-f6a2290d363a)
+2026-12-15 10:29:03,329 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to us@chicagosmiledesign.com (Chicago Smile Design)
+2026-12-15 10:29:10,622 [INFO] agents.outreach_agent — Found email melissad@atproperties.com on http://www.melissadondalski.com/
+2026-12-15 10:29:10,623 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Melissa Dondalski | Luxury Real Estate, Development & Investment – Chicago & Naples
+2026-12-15 10:29:10,747 [INFO] agents.email_sender — Resend: sent to melissad@atproperties.com (id=01a2793f-bfa4-7d5b-b4e3-51fb9ae02d39)
+2026-12-15 10:29:10,748 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to melissad@atproperties.com (Melissa Dondalski | Luxury Real Estate, Development & Investment – Chicago & Naples)
+2026-12-15 10:29:15,664 [INFO] agents.outreach_agent — Outreach: no valid email for MB Luxury Group & Margaret Baczkowski (got: None)
+2026-12-15 10:29:17,167 [INFO] agents.outreach_agent — Outreach: no valid email for Gold Coast Realty Chicago (got: None)
+2026-12-15 10:29:17,315 [INFO] agents.outreach_agent — Outreach: no valid email for Regeneveda Chicago (got: None)
+2026-12-15 10:29:19,896 [INFO] agents.outreach_agent — Outreach: no valid email for The Regenerative Stem Cell Institute (got: None)
+2026-12-15 10:29:20,983 [INFO] agents.outreach_agent — Outreach: no valid email for Plumb Masters, Inc. (got: None)
+2026-12-15 10:29:21,065 [INFO] agents.outreach_agent — Outreach: no valid email for Radiant Plumbing, Air Conditioning, & Electrical (got: None)
+2026-12-15 10:29:26,447 [INFO] agents.outreach_agent — Outreach: no valid email for Abacus Plumbing, Air Conditioning & Electrical (got: None)
+2026-12-15 10:29:26,656 [INFO] agents.outreach_agent — Found email 18d2f96d279149989b95faf0a4b41882@sentry-next.wixpress.com on http://www.drmoossy.com/
+2026-12-15 10:29:26,657 [INFO] agents.outreach_agent — Outreach: no valid email for Moossy General & Cosmetic Dentistry (got: '18d2f96d279149989b95faf0a4b41882@sentry-next.wixpress.com')
+2026-12-15 10:29:26,658 [INFO] agents.suppression — Suppression: added 18d2f96d279149989b95faf0a4b41882@sentry-next.wixpress.com (reason: invalid_format)
+2026-12-15 10:29:28,576 [INFO] agents.outreach_agent — Outreach: no valid email for Smile 360 (got: None)
+2026-12-15 10:29:29,996 [INFO] agents.outreach_agent — Found email info@weomedia.com on https://solasmileaustin.com/
+2026-12-15 10:29:29,997 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Sola Smile Co.
+2026-12-15 10:29:30,127 [INFO] agents.email_sender — Resend: sent to info@weomedia.com (id=01a27940-0b5b-7983-adc0-285c2664df05)
+2026-12-15 10:29:30,128 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@weomedia.com (Sola Smile Co.)
+2026-12-15 10:29:33,670 [INFO] agents.outreach_agent — Outreach: no valid email for Glint Dental Studio (got: None)
+2026-12-15 10:29:33,911 [INFO] agents.outreach_agent — Found email Cynthia.Mattiza@KuperSir.com on https://cynthiamattiza.com/
+2026-12-15 10:29:33,913 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Cynthia Mattiza — Austin Luxury & West Austin Lifestyle Real Estate advisor (Bee Cave · Lakeway · Hill Country Westlake)
+2026-12-15 10:29:34,043 [INFO] agents.email_sender — Resend: sent to Cynthia.Mattiza@KuperSir.com (id=01a27940-1aa0-79a5-9cbb-e0e9ec8a19f6)
+2026-12-15 10:29:34,044 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to Cynthia.Mattiza@KuperSir.com (Cynthia Mattiza — Austin Luxury & West Austin Lifestyle Real Estate advisor (Bee Cave · Lakeway · Hill Country Westlake))
+2026-12-15 10:29:37,238 [INFO] agents.outreach_agent — Found email speedneurengroup@compass.com on http://speed-neurengroup.com/
+2026-12-15 10:29:37,238 [INFO] agents.outreach_agent — Outreach: subject variant 1 for The Speed & Neuren Group - Austin Realtors
+2026-12-15 10:29:37,374 [INFO] agents.email_sender — Resend: sent to speedneurengroup@compass.com (id=01a27940-27a7-7d75-ad0c-a3ebc1893270)
+2026-12-15 10:29:37,375 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to speedneurengroup@compass.com (The Speed & Neuren Group - Austin Realtors)
+2026-12-15 10:29:40,517 [INFO] agents.outreach_agent — Found email bugreport@moatable.com on https://realtyhaus.com/
+2026-12-15 10:29:40,518 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Realty Haus
+2026-12-15 10:29:40,647 [INFO] agents.email_sender — Resend: sent to bugreport@moatable.com (id=01a27940-346c-790f-921d-18cbdf16fa1e)
+2026-12-15 10:29:40,648 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to bugreport@moatable.com (Realty Haus)
+2026-12-15 10:29:43,758 [INFO] agents.outreach_agent — Outreach: no valid email for Spyglass Realty (got: None)
+2026-12-15 10:29:44,927 [INFO] agents.outreach_agent — Outreach: no valid email for RegenHealth & Wellness (got: None)
+2026-12-15 10:29:45,602 [INFO] agents.outreach_agent — Found email perkins@perkinslawoffices.com on https://www.perkinslawoffices.com/
+2026-12-15 10:29:45,604 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Perkins Personal Injury Lawyers
+2026-12-15 10:29:45,730 [INFO] agents.email_sender — Resend: sent to perkins@perkinslawoffices.com (id=01a27940-4850-7a04-8e67-f9dc190bb296)
+2026-12-15 10:29:45,731 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to perkins@perkinslawoffices.com (Perkins Personal Injury Lawyers)
+2026-12-15 10:29:49,449 [INFO] agents.outreach_agent — Outreach: no valid email for Miami Sedation & Cosmetic Dentistry (got: None)
+2026-12-15 10:29:49,762 [INFO] agents.outreach_agent — Found email info@vikaramiami.com on https://www.vikaramiami.com/
+2026-12-15 10:29:49,764 [INFO] agents.outreach_agent — Outreach: subject variant 0 for VIKARA
+2026-12-15 10:29:49,916 [INFO] agents.email_sender — Resend: sent to info@vikaramiami.com (id=01a27940-589f-727b-b22b-65a8e7e82af9)
+2026-12-15 10:29:49,917 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@vikaramiami.com (VIKARA)
+2026-12-15 10:29:54,440 [INFO] agents.outreach_agent — Found email info@smiledesignmia.com on https://www.smiledesignmia.com/
+2026-12-15 10:29:54,442 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Smile Design MIA - Cosmetic Dental Clinic Miami
+2026-12-15 10:29:54,636 [INFO] agents.email_sender — Resend: sent to info@smiledesignmia.com (id=01a27940-6ad5-7994-b23a-7f5d12946d2e)
+2026-12-15 10:29:54,637 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@smiledesignmia.com (Smile Design MIA - Cosmetic Dental Clinic Miami)
+2026-12-15 10:30:00,613 [INFO] agents.outreach_agent — Found email info@cgsmile.com on https://cgcsmile.com/
+2026-12-15 10:30:00,615 [INFO] agents.outreach_agent — Outreach: subject variant 2 for CG Smile
+2026-12-15 10:30:00,741 [INFO] agents.email_sender — Resend: sent to info@cgsmile.com (id=01a27940-82ee-7d1d-8422-a3b147e5a550)
+2026-12-15 10:30:00,742 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@cgsmile.com (CG Smile)
+2026-12-15 10:30:03,808 [INFO] agents.outreach_agent — Outreach: no valid email for Miami Dental Sedation Spa (got: None)
+2026-12-15 10:30:04,101 [INFO] agents.outreach_agent — Found email info@highcosmeticdentist.com on https://highcosmeticdentist.com/?utm_source=google&utm_medium=business_profile
+2026-12-15 10:30:04,102 [INFO] agents.outreach_agent — Outreach: subject variant 1 for High Cosmetic Dentist
+2026-12-15 10:30:04,287 [INFO] agents.email_sender — Resend: sent to info@highcosmeticdentist.com (id=01a27940-90cd-758d-8c8a-7f09ff1a15e3)
+2026-12-15 10:30:04,288 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@highcosmeticdentist.com (High Cosmetic Dentist)
+2026-12-15 10:30:07,418 [INFO] agents.outreach_agent — Found email info@hqdontics.com on https://www.hqdontics.com/
+2026-12-15 10:30:07,419 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Dentists in Brickell - HQ Dontics Dental Centre
+2026-12-15 10:30:07,546 [INFO] agents.email_sender — Resend: sent to info@hqdontics.com (id=01a27940-9d7e-7b8a-b122-05a1f853fa2d)
+2026-12-15 10:30:07,547 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@hqdontics.com (Dentists in Brickell - HQ Dontics Dental Centre)
+2026-12-15 10:30:11,886 [INFO] agents.outreach_agent — Found email info@precioussmiles.com on https://www.precioussmiles.com/
+2026-12-15 10:30:11,888 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Precious Smiles Cosmetic Dentistry
+2026-12-15 10:30:12,015 [INFO] agents.email_sender — Resend: sent to info@precioussmiles.com (id=01a27940-aef7-736e-8669-4e1fe0f615cb)
+2026-12-15 10:30:12,016 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@precioussmiles.com (Precious Smiles Cosmetic Dentistry)
+2026-12-15 10:30:17,957 [INFO] agents.outreach_agent — Found email Info@stemcellmiamifl.com on https://stemcellmiamifl.com/
+2026-12-15 10:30:17,958 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Stem Cell Miami Florida
+2026-12-15 10:30:18,076 [INFO] agents.email_sender — Resend: sent to Info@stemcellmiamifl.com (id=01a27940-c6a7-7e40-a26c-d30408c1b2aa)
+2026-12-15 10:30:18,077 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to Info@stemcellmiamifl.com (Stem Cell Miami Florida)
+2026-12-15 10:30:21,403 [INFO] agents.outreach_agent — Found email john@example.com on https://www.evolvelongevity.co/
+2026-12-15 10:30:21,404 [INFO] agents.outreach_agent — Outreach: no valid email for Evolve Longevity (got: 'john@example.com')
+2026-12-15 10:30:21,405 [INFO] agents.suppression — Suppression: added john@example.com (reason: invalid_format)
+2026-12-15 10:30:24,003 [INFO] agents.outreach_agent — Found email celulas@caa305.com on http://usastemcell.com/
+2026-12-15 10:30:24,004 [INFO] agents.outreach_agent — Outreach: subject variant 0 for USA Stem Cell
+2026-12-15 10:30:24,129 [INFO] agents.email_sender — Resend: sent to celulas@caa305.com (id=01a27940-de48-760b-b27a-744597b67b92)
+2026-12-15 10:30:24,130 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to celulas@caa305.com (USA Stem Cell)
+2026-12-15 10:30:27,222 [INFO] agents.outreach_agent — Found email mediainquiries@prexperts.net on https://www.witheritelaw.com/
+2026-12-15 10:30:27,224 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Witherite Law Group
+2026-12-15 10:30:27,355 [INFO] agents.email_sender — Resend: sent to mediainquiries@prexperts.net (id=01a27940-eae5-757d-80a6-3af5eed82427)
+2026-12-15 10:30:27,356 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to mediainquiries@prexperts.net (Witherite Law Group)
+2026-12-15 10:30:30,601 [INFO] agents.outreach_agent — Outreach: no valid email for Morgan & Morgan (got: None)
+2026-12-15 10:30:30,802 [INFO] agents.outreach_agent — Found email info@callmother.com on https://www.callmother.com/locations/dallas?utm_source=google&utm_medium=gbp&utm_campaign=GBP+-+Dallas
+2026-12-15 10:30:30,804 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Mother Modern Plumbing, Sewer & Drain
+2026-12-15 10:30:30,950 [INFO] agents.email_sender — Resend: sent to info@callmother.com (id=01a27940-f8ec-7e8d-a9a6-8e4301c243ef)
+2026-12-15 10:30:30,951 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@callmother.com (Mother Modern Plumbing, Sewer & Drain)
+2026-12-15 10:30:36,668 [INFO] agents.outreach_agent — Found email service@mrrooterdfw.com on https://www.mrrooterdallas.com/
+2026-12-15 10:30:36,670 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Mr. Rooter Plumbing of Dallas
+2026-12-15 10:30:36,813 [INFO] agents.email_sender — Resend: sent to service@mrrooterdfw.com (id=01a27941-0fd8-724d-91f7-dcd6f40a4e73)
+2026-12-15 10:30:36,814 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to service@mrrooterdfw.com (Mr. Rooter Plumbing of Dallas)
+2026-12-15 10:30:40,082 [INFO] agents.outreach_agent — Found email pureplumbingdfw@gmail.com on https://www.pureplumbingdfw.com/?utm_source=GMB&utm_medium=organic&utm_campaign=richardson
+2026-12-15 10:30:40,084 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Pure Plumbing
+2026-12-15 10:30:40,225 [INFO] agents.email_sender — Resend: sent to pureplumbingdfw@gmail.com (id=01a27941-1d27-7360-9f9a-ca6f21290ec5)
+2026-12-15 10:30:40,226 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to pureplumbingdfw@gmail.com (Pure Plumbing)
+2026-12-15 10:30:46,893 [INFO] agents.outreach_agent — Outreach: no valid email for Milestone Electric, A/C, & Plumbing (got: None)
+2026-12-15 10:30:48,905 [INFO] agents.outreach_agent — Found email Tom@evpromarketing.com on https://www.plumbingunit.com/
+2026-12-15 10:30:48,907 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Plumbing Unit
+2026-12-15 10:30:49,035 [INFO] agents.email_sender — Resend: sent to Tom@evpromarketing.com (id=01a27941-3f90-7e5c-9419-99a7e4f59418)
+2026-12-15 10:30:49,036 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to Tom@evpromarketing.com (Plumbing Unit)
+2026-12-15 10:30:52,221 [INFO] agents.outreach_agent — Outreach: no valid email for Tide Turners Plumbing (got: None)
+2026-12-15 10:30:53,134 [INFO] agents.outreach_agent — Outreach: no valid email for All Masters Plumbing (got: None)
+2026-12-15 10:30:53,457 [INFO] agents.outreach_agent — Outreach: no valid email for Dallas Esthetics (got: None)
+2026-12-15 10:30:53,611 [INFO] agents.outreach_agent — Found email Info@redefinedfw.com on https://www.redefinedfw.com/?utm_source=GMB&utm_medium=GMB&utm_campaign=gmb1&utm_id=gmb1
+2026-12-15 10:30:53,612 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Redefine: Dental Aesthetic and Wellness Center of Dallas by Darya Timin DDS
+2026-12-15 10:30:53,761 [INFO] agents.email_sender — Resend: sent to Info@redefinedfw.com (id=01a27941-5209-7438-bbe3-855c9239daf2)
+2026-12-15 10:30:53,762 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to Info@redefinedfw.com (Redefine: Dental Aesthetic and Wellness Center of Dallas by Darya Timin DDS)
+2026-12-15 10:30:57,061 [INFO] agents.outreach_agent — Found email hello@cddallas.com on https://cddallas.com/
+2026-12-15 10:30:57,063 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Contemporary Dentistry of Dallas
+2026-12-15 10:30:57,185 [INFO] agents.email_sender — Resend: sent to hello@cddallas.com (id=01a27941-5f6d-7747-99db-ceeedb20b34d)
+2026-12-15 10:30:57,186 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to hello@cddallas.com (Contemporary Dentistry of Dallas)
+2026-12-15 10:31:00,568 [INFO] agents.outreach_agent — Found email user@domain.com on https://www.mystistewartgroup.com/
+2026-12-15 10:31:00,569 [INFO] agents.outreach_agent — Outreach: no valid email for Mysti Stewart Group, Real Estate Agents (got: 'user@domain.com')
+2026-12-15 10:31:01,531 [INFO] agents.outreach_agent — Outreach: no valid email for Templeton Real Estate Group (got: None)
+2026-12-15 10:31:01,720 [INFO] agents.outreach_agent — Found email damon.williamson@theagencyre.com on https://txrootsglobalre.com/?utm_source=gbp&utm_medium=organic
+2026-12-15 10:31:01,721 [INFO] agents.outreach_agent — Outreach: subject variant 0 for The Agency Dallas
+2026-12-15 10:31:01,881 [INFO] agents.email_sender — Resend: sent to damon.williamson@theagencyre.com (id=01a27941-71bf-7167-b6bb-c7e599499616)
+2026-12-15 10:31:01,883 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to damon.williamson@theagencyre.com (The Agency Dallas)
+2026-12-15 10:31:05,009 [INFO] agents.outreach_agent — Found email contact@innovaretx.com on https://innovaretx.com/
+2026-12-15 10:31:05,010 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Innovare Tx Regenerative & Wellness Clinic
+2026-12-15 10:31:05,183 [INFO] agents.email_sender — Resend: sent to contact@innovaretx.com (id=01a27941-7ea7-73aa-8475-8c93bc949b92)
+2026-12-15 10:31:05,184 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to contact@innovaretx.com (Innovare Tx Regenerative & Wellness Clinic)
+2026-12-15 10:31:08,418 [INFO] agents.outreach_agent — Outreach: no valid email for Regenerative Medicine of Texas (got: None)
+2026-12-15 10:31:11,382 [INFO] agents.outreach_agent — Outreach: no valid email for Legacy Pain and Regenerative Medicine: Trace Alexander, DC, FNP (got: None)
+2026-12-15 10:31:12,384 [INFO] agents.outreach_agent — Found email staff@dfwregenmed.com on https://www.usaregen.com/
+2026-12-15 10:31:12,385 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Advanced Regenerative Medicine
+2026-12-15 10:31:12,526 [INFO] agents.email_sender — Resend: sent to staff@dfwregenmed.com (id=01a27941-9b56-7df3-ade9-e22d9275b124)
+2026-12-15 10:31:12,527 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to staff@dfwregenmed.com (Advanced Regenerative Medicine)
+2026-12-15 10:31:16,981 [INFO] agents.outreach_agent — Outreach: no valid email for Phillips Law Group (got: None)
+2026-12-15 10:31:18,093 [INFO] agents.outreach_agent — Outreach: no valid email for Torgenson Law (got: None)
+2026-12-15 10:31:18,642 [INFO] agents.outreach_agent — Outreach: no valid email for Shapiro Law Team (got: None)
+2026-12-15 10:31:22,456 [INFO] agents.outreach_agent — Outreach: no valid email for National Injury Attorneys, LLC (got: None)
+2026-12-15 10:31:22,606 [INFO] agents.outreach_agent — Outreach: no valid email for Solorzano Law Firm (got: None)
+2026-12-15 10:31:22,788 [INFO] agents.outreach_agent — Outreach: no valid email for Rafi Law Group (got: None)
+2026-12-15 10:31:23,847 [INFO] agents.outreach_agent — Outreach: no valid email for Esquire Law (got: None)
+2026-12-15 10:31:24,104 [INFO] agents.outreach_agent — Outreach: no valid email for Morgan & Morgan (got: None)
+2026-12-15 10:31:24,734 [INFO] agents.outreach_agent — Found email info@bigchadlaw.com on https://www.bigchadlaw.com/?utm_source=google&utm_medium=referral&utm_campaign=gbp_phoenix&utm_content=website
+2026-12-15 10:31:24,735 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Big Chad Law Injury & Accident Lawyers
+2026-12-15 10:31:24,860 [INFO] agents.email_sender — Resend: sent to info@bigchadlaw.com (id=01a27941-cb89-7a6d-99cf-7509c5c62743)
+2026-12-15 10:31:24,861 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@bigchadlaw.com (Big Chad Law Injury & Accident Lawyers)
+2026-12-15 10:31:28,471 [INFO] agents.outreach_agent — Outreach: no valid email for Springs Plumbing (got: None)
+2026-12-15 10:31:35,827 [INFO] agents.outreach_agent — Outreach: no valid email for Studio B Smiles - Phoenix, AZ (got: None)
+2026-12-15 10:31:36,236 [INFO] agents.outreach_agent — Found email meredithg.lane@gmail.com on https://meredithlaneaz.com/
+2026-12-15 10:31:36,238 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Local Luxury - Meredith Lane
+2026-12-15 10:31:36,361 [INFO] agents.email_sender — Resend: sent to meredithg.lane@gmail.com (id=01a27941-f876-7769-9104-5055a11cc09b)
+2026-12-15 10:31:36,362 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to meredithg.lane@gmail.com (Local Luxury - Meredith Lane)
+2026-12-15 10:31:39,883 [INFO] agents.outreach_agent — Found email drjwfrost64@protonmail.com on https://www.azregenmed.com/
+2026-12-15 10:31:39,884 [INFO] agents.outreach_agent — Outreach: subject variant 2 for AZ Regenerative Medicine
+2026-12-15 10:31:40,026 [INFO] agents.email_sender — Resend: sent to drjwfrost64@protonmail.com (id=01a27942-06b0-7b43-ae51-92ba51090796)
+2026-12-15 10:31:40,027 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to drjwfrost64@protonmail.com (AZ Regenerative Medicine)
+2026-12-15 10:31:45,552 [INFO] agents.outreach_agent — Outreach: no valid email for Stem Cell Rejuvenation Center (got: None)
+2026-12-15 10:31:48,101 [INFO] agents.outreach_agent — Outreach: no valid email for Stemulus Innovative Healthcare (got: None)
+2026-12-15 10:31:48,290 [INFO] agents.outreach_agent — Outreach: no valid email for Fang Injury & Accident Lawyers Denver (got: None)
+2026-12-15 10:31:48,818 [INFO] agents.outreach_agent — Found email tcf.servicesllc@gmail.com on http://www.tcfplumbing.com/
+2026-12-15 10:31:48,820 [INFO] agents.outreach_agent — Outreach: subject variant 2 for TCF Emergency Plumbing & Heating
+2026-12-15 10:31:48,949 [INFO] agents.email_sender — Resend: sent to tcf.servicesllc@gmail.com (id=01a27942-299e-7d5b-8e06-952c5394a0a3)
+2026-12-15 10:31:48,950 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to tcf.servicesllc@gmail.com (TCF Emergency Plumbing & Heating)
+2026-12-15 10:31:52,335 [INFO] agents.outreach_agent — Found email info@ecfamilydentist.com on http://ecfamilydentist.com/
+2026-12-15 10:31:52,336 [INFO] agents.outreach_agent — Outreach: subject variant 0 for EC Family & Cosmetic Dentistry
+2026-12-15 10:31:52,461 [INFO] agents.email_sender — Resend: sent to info@ecfamilydentist.com (id=01a27942-375a-7709-b166-f91176faa02d)
+2026-12-15 10:31:52,462 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@ecfamilydentist.com (EC Family & Cosmetic Dentistry)
+2026-12-15 10:31:57,884 [INFO] agents.outreach_agent — Found email johndoe@example.com on http://www.drlifedental.com/
+2026-12-15 10:31:57,887 [INFO] agents.outreach_agent — Outreach: no valid email for Dr. Leah Life, General & Cosmetic Dentist (got: 'johndoe@example.com')
+2026-12-15 10:31:57,920 [INFO] agents.suppression — Suppression: added johndoe@example.com (reason: invalid_format)
+2026-12-15 10:31:58,170 [INFO] agents.outreach_agent — Outreach: no valid email for Serenity Dental Arts (got: None)
+2026-12-15 10:31:58,747 [INFO] agents.outreach_agent — Found email luis.paglia@gmail.com on https://www.coldwellbankerhomes.com/co/denver/office/devonshire/oid_278/?utm_source=google&utm_medium=organic&utm_campaign=gmb&utm_content=CO_GlobalLuxuryDenver
+2026-12-15 10:31:58,748 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Coldwell Banker Realty - Global Luxury Denver
+2026-12-15 10:31:58,881 [INFO] agents.email_sender — Resend: sent to luis.paglia@gmail.com (id=01a27942-506c-7519-9a41-40b11e35ad9b)
+2026-12-15 10:31:58,882 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to luis.paglia@gmail.com (Coldwell Banker Realty - Global Luxury Denver)
+2026-12-15 10:32:02,447 [INFO] agents.outreach_agent — Found email hello@thrivemd.co on https://thrivemdclinic.com/
+2026-12-15 10:32:02,448 [INFO] agents.outreach_agent — Outreach: subject variant 1 for thriveMD
+2026-12-15 10:32:02,573 [INFO] agents.email_sender — Resend: sent to hello@thrivemd.co (id=01a27942-5ed5-7720-9baa-f06c8f74c155)
+2026-12-15 10:32:02,574 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to hello@thrivemd.co (thriveMD)
+2026-12-15 10:32:09,462 [INFO] agents.outreach_agent — Found email office@aspen-regenerativemedicine.com on https://aspen-regenerativemedicine.com/
+2026-12-15 10:32:09,463 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Aspen Institute for Anti-Aging and Regenerative Medicine - Denver
+2026-12-15 10:32:09,626 [INFO] agents.email_sender — Resend: sent to office@aspen-regenerativemedicine.com (id=01a27942-7a66-76a3-9b14-5b6a3c7ec26c)
+2026-12-15 10:32:09,627 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to office@aspen-regenerativemedicine.com (Aspen Institute for Anti-Aging and Regenerative Medicine - Denver)
+2026-12-15 10:32:14,258 [INFO] agents.outreach_agent — Outreach: no valid email for Brandon J. Broderick, Personal Injury Attorney at Law (got: None)
+2026-12-15 10:32:14,469 [INFO] agents.outreach_agent — Found email info@kaplunmarx.com on https://kaplunmarx.com/?utm_campaign=PhillyGBP
+2026-12-15 10:32:14,471 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Philadelphia Personal Injury Lawyers, KaplunMarx
+2026-12-15 10:32:14,610 [INFO] agents.email_sender — Resend: sent to info@kaplunmarx.com (id=01a27942-8dd5-780d-a7f7-a5cbb9fd066a)
+2026-12-15 10:32:14,611 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@kaplunmarx.com (Philadelphia Personal Injury Lawyers, KaplunMarx)
+2026-12-15 10:32:18,026 [INFO] agents.outreach_agent — Found email ask@phillyinjurylawyer.com on https://www.phillyinjurylawyer.com/?utm_campaign=gmbox&utm_medium=organic&utm_source=google
+2026-12-15 10:32:18,027 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Philly Injury Lawyer
+2026-12-15 10:32:18,234 [INFO] agents.email_sender — Resend: sent to ask@phillyinjurylawyer.com (id=01a27942-9baf-7605-bd89-6e05a616fe96)
+2026-12-15 10:32:18,235 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to ask@phillyinjurylawyer.com (Philly Injury Lawyer)
+2026-12-15 10:32:24,484 [INFO] agents.outreach_agent — Found email service@plumberphila.com on http://www.plumberphila.com/
+2026-12-15 10:32:24,486 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Plumber Phila
+2026-12-15 10:32:24,616 [INFO] agents.email_sender — Resend: sent to service@plumberphila.com (id=01a27942-b4ee-7473-969d-fd0b9b5d2c89)
+2026-12-15 10:32:24,617 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to service@plumberphila.com (Plumber Phila)
+2026-12-15 10:32:28,156 [INFO] agents.outreach_agent — Found email plumbing.ross@gmail.com on http://www.rogerrossplumbing.com/
+2026-12-15 10:32:28,158 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Roger Ross Plumbing & Heating, Inc
+2026-12-15 10:32:28,272 [INFO] agents.email_sender — Resend: sent to plumbing.ross@gmail.com (id=01a27942-c33e-7a65-b4c8-624b090a0578)
+2026-12-15 10:32:28,273 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to plumbing.ross@gmail.com (Roger Ross Plumbing & Heating, Inc)
+2026-12-15 10:32:31,900 [INFO] agents.outreach_agent — Outreach: no valid email for Whitman Dental Center (got: None)
+2026-12-15 10:32:32,156 [INFO] agents.outreach_agent — Found email NCDCservice@gmail.com on http://www.nicholascosmeticdentalcenter.com/?utm_source=google&utm_medium=organic&utm_campaign=gbp
+2026-12-15 10:32:32,157 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Nicholas Cosmetic Dental Center
+2026-12-15 10:32:32,277 [INFO] agents.email_sender — Resend: sent to NCDCservice@gmail.com (id=01a27942-d2df-7afb-a602-7611b5e40832)
+2026-12-15 10:32:32,278 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to NCDCservice@gmail.com (Nicholas Cosmetic Dental Center)
+2026-12-15 10:32:35,461 [INFO] agents.outreach_agent — Outreach: no valid email for Philly Luxury by The Daly Group (got: None)
+2026-12-15 10:32:35,976 [INFO] agents.outreach_agent — Found email user@domain.com on http://www.domainregroup.com/
+2026-12-15 10:32:35,976 [INFO] agents.outreach_agent — Outreach: no valid email for Domain Real Estate Group (got: 'user@domain.com')
+2026-12-15 10:32:36,747 [INFO] agents.outreach_agent — Found email managepainpa@gmail.com on https://philadelphiapainmanagement.com/philadelphia-location/?utm_source=google&utm_medium=organic&utm_campaign=google-my-business
+2026-12-15 10:32:36,749 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Art of Pain Management
+2026-12-15 10:32:36,878 [INFO] agents.email_sender — Resend: sent to managepainpa@gmail.com (id=01a27942-e4d5-7037-8073-3e4792b96b42)
+2026-12-15 10:32:36,879 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to managepainpa@gmail.com (Art of Pain Management)
+2026-12-15 10:32:40,473 [INFO] agents.outreach_agent — Found email frontdeskPA019@restore.com on http://www.restore.com/locations/pa-philadelphia-center-city-pa019?utm_source=gmb&utm_medium=Yext&y_source=1_NjEyOTExNTAtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D
+2026-12-15 10:32:40,474 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Restore Hyper Wellness
+2026-12-15 10:32:40,596 [INFO] agents.email_sender — Resend: sent to frontdeskPA019@restore.com (id=01a27942-f35e-75c7-8e87-0149b00c44c4)
+2026-12-15 10:32:40,597 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to frontdeskPA019@restore.com (Restore Hyper Wellness)
+2026-12-15 10:32:45,564 [INFO] agents.outreach_agent — Found email info@greenbergregen.com on https://greenbergregen.com/
+2026-12-15 10:32:45,565 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Scott Greenberg
+2026-12-15 10:32:45,686 [INFO] agents.email_sender — Resend: sent to info@greenbergregen.com (id=01a27943-073e-7c02-b24b-ffec11e94f80)
+2026-12-15 10:32:45,687 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@greenbergregen.com (Scott Greenberg)
+2026-12-15 10:32:48,687 [INFO] agents.outreach_agent — Outreach: no valid email for Stem Cell Centers (got: None)
+2026-12-15 10:32:49,678 [INFO] agents.outreach_agent — Outreach: no valid email for AK Law Firm Accident & Injury Lawyers (got: None)
+2026-12-15 10:32:50,375 [INFO] agents.outreach_agent — Found email tom@allthetimeplumbing.com on https://allthetimeplumbing.com/
+2026-12-15 10:32:50,377 [INFO] agents.outreach_agent — Outreach: subject variant 1 for All The Time Plumbing
+2026-12-15 10:32:50,526 [INFO] agents.email_sender — Resend: sent to tom@allthetimeplumbing.com (id=01a27943-1a0e-7242-a3e5-180c7db7e87e)
+2026-12-15 10:32:50,527 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to tom@allthetimeplumbing.com (All The Time Plumbing)
+2026-12-15 10:32:53,874 [INFO] agents.outreach_agent — Found email buzagloyigal00@gmail.com on https://houston-plumbingservices.com/
+2026-12-15 10:32:53,876 [INFO] agents.outreach_agent — Outreach: subject variant 0 for Affordable Plumbing Services Houston
+2026-12-15 10:32:53,992 [INFO] agents.email_sender — Resend: sent to buzagloyigal00@gmail.com (id=01a27943-27b3-7cb6-b6ed-5edb1d5e3819)
+2026-12-15 10:32:53,993 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to buzagloyigal00@gmail.com (Affordable Plumbing Services Houston)
+2026-12-15 10:32:59,053 [INFO] agents.outreach_agent — Outreach: no valid email for Terri Alani, DDS (got: None)
+2026-12-15 10:32:59,490 [INFO] agents.outreach_agent — Found email contact@aa.law on https://aa.law/?utm_source=google&utm_medium=organic&utm_campaign=gmb-sanfrancisco
+2026-12-15 10:32:59,491 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Adamson Ahdoot Accident and Injury Attorneys - San Francisco
+2026-12-15 10:32:59,630 [INFO] agents.email_sender — Resend: sent to contact@aa.law (id=01a27943-3da4-7c4f-94e0-5defcb7b01e9)
+2026-12-15 10:32:59,631 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to contact@aa.law (Adamson Ahdoot Accident and Injury Attorneys - San Francisco)
+2026-12-15 10:33:02,872 [INFO] agents.outreach_agent — Found email service@archplumbinginc.com on https://archplumbinginc.com/
+2026-12-15 10:33:02,873 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Arch Plumbing Inc.
+2026-12-15 10:33:03,002 [INFO] agents.email_sender — Resend: sent to service@archplumbinginc.com (id=01a27943-4ae4-728f-b7dd-2f9d8cfb263c)
+2026-12-15 10:33:03,003 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to service@archplumbinginc.com (Arch Plumbing Inc.)
+2026-12-15 10:33:06,241 [INFO] agents.outreach_agent — Found email 88170cb0c9d64f94b5821ca7fd2d55a4@sentry-next.wixpress.com on https://www.bayareaplumbingsf.com/
+2026-12-15 10:33:06,242 [INFO] agents.outreach_agent — Outreach: no valid email for Bay Area Plumbing (got: '88170cb0c9d64f94b5821ca7fd2d55a4@sentry-next.wixpress.com')
+2026-12-15 10:33:06,244 [INFO] agents.suppression — Suppression: added 88170cb0c9d64f94b5821ca7fd2d55a4@sentry-next.wixpress.com (reason: invalid_format)
+2026-12-15 10:33:06,785 [INFO] agents.outreach_agent — Outreach: no valid email for Discount Plumbing Rooter Services (got: None)
+2026-12-15 10:33:08,522 [INFO] agents.outreach_agent — Outreach: no valid email for Roto-Rooter Plumbing & Water Cleanup (got: None)
+2026-12-15 10:33:09,202 [INFO] agents.outreach_agent — Found email info@medentalsf.com on https://www.medentalsf.com/
+2026-12-15 10:33:09,204 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Olivia Moran, DDS | Veneers Dentist in San Francisco | ME Dental
+2026-12-15 10:33:09,330 [INFO] agents.email_sender — Resend: sent to info@medentalsf.com (id=01a27943-639d-7202-b564-2249b6507aa8)
+2026-12-15 10:33:09,331 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@medentalsf.com (Olivia Moran, DDS | Veneers Dentist in San Francisco | ME Dental)
+2026-12-15 10:33:14,240 [INFO] agents.outreach_agent — Outreach: no valid email for UNO DENTAL SAN FRANCISCO (got: None)
+2026-12-15 10:33:14,751 [INFO] agents.outreach_agent — Outreach: no valid email for Michelle Kim | Mosaik Real Estate | Top 1% SF Realtor (got: None)
+2026-12-15 10:33:17,383 [INFO] agents.outreach_agent — Found email christopherleesf@gmail.com on https://christopherleesf.com/?utm_source=google&utm_medium=organic&utm_campaign=google_business_profile
+2026-12-15 10:33:17,384 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Christopher Lee
+2026-12-15 10:33:17,595 [INFO] agents.email_sender — Resend: sent to christopherleesf@gmail.com (id=01a27943-83e3-7de4-bb54-07426a893d94)
+2026-12-15 10:33:17,596 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to christopherleesf@gmail.com (Christopher Lee)
+2026-12-15 10:33:22,016 [INFO] agents.outreach_agent — Outreach: no valid email for Eli and Edythe Broad Center of Regeneration Medicine and Stem Cell Research (got: None)
+2026-12-15 10:33:22,080 [INFO] agents.outreach_agent — Outreach: no valid email for California Institute for Regenerative Medicine (CIRM) (got: None)
+2026-12-15 10:33:26,104 [INFO] agents.outreach_agent — Outreach: no valid email for Avid Sports Medicine (got: None)
+2026-12-15 10:33:26,105 [INFO] agents.outreach_agent — Outreach: no valid email for The Institute for Predictive Medicine and Longevity: Lonnele Ball, PhD (got: None)
+2026-12-15 10:33:43,657 [INFO] agents.outreach_agent — Outreach: no valid email for Anatara Medicine (got: None)
+2026-12-15 10:33:43,882 [INFO] agents.outreach_agent — Found email info@brumleylawfirm.com on https://www.brumleylawfirm.com/seattle/
+2026-12-15 10:33:43,883 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Brumley Law Firm Car Accident Lawyers - Seattle
+2026-12-15 10:33:44,025 [INFO] agents.email_sender — Resend: sent to info@brumleylawfirm.com (id=01a27943-eb12-7d92-acff-e8b31a4805d6)
+2026-12-15 10:33:44,026 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to info@brumleylawfirm.com (Brumley Law Firm Car Accident Lawyers - Seattle)
+2026-12-15 10:33:47,298 [INFO] agents.outreach_agent — Outreach: no valid email for Morgan & Morgan (got: None)
+2026-12-15 10:33:47,452 [INFO] agents.outreach_agent — Outreach: no valid email for Nick Major Law (got: None)
+2026-12-15 10:33:49,159 [INFO] agents.outreach_agent — Outreach: no valid email for Washington Injury Law (got: None)
+2026-12-15 10:33:49,702 [INFO] agents.outreach_agent — Found email Office@bens.plumbing on https://bens.plumbing/?utm_campaign=gmb
+2026-12-15 10:33:49,704 [INFO] agents.outreach_agent — Outreach: subject variant 2 for Ben’s Plumbing & Drain Cleaning
+2026-12-15 10:33:49,849 [INFO] agents.email_sender — Resend: sent to Office@bens.plumbing (id=01a27944-01e1-717c-a1af-4b97dc5d57e9)
+2026-12-15 10:33:49,850 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to Office@bens.plumbing (Ben’s Plumbing & Drain Cleaning)
+2026-12-15 10:33:53,116 [INFO] agents.outreach_agent — Found email user@domain.com on http://www.dentalcareseattle.com/
+2026-12-15 10:33:53,116 [INFO] agents.outreach_agent — Outreach: no valid email for Dental Care Seattle (got: 'user@domain.com')
+2026-12-15 10:33:53,248 [INFO] agents.outreach_agent — Found email drkashi@seattlesmilescompany.com on https://seattlesmilescompany.com/?utm_source=google&utm_medium=organic&utm_campaign=gmb
+2026-12-15 10:33:53,249 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Seattle Smiles Company
+2026-12-15 10:33:53,376 [INFO] agents.email_sender — Resend: sent to drkashi@seattlesmilescompany.com (id=01a27944-0fa8-74b3-b745-43e46575eca6)
+2026-12-15 10:33:53,377 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to drkashi@seattlesmilescompany.com (Seattle Smiles Company)
+2026-12-15 10:33:56,957 [INFO] agents.outreach_agent — Found email thediva@teamdivarealestate.com on http://www.teamdivarealestate.com/
+2026-12-15 10:33:56,958 [INFO] agents.outreach_agent — Outreach: subject variant 1 for Team Diva Real Estate
+2026-12-15 10:33:57,104 [INFO] agents.email_sender — Resend: sent to thediva@teamdivarealestate.com (id=01a27944-1e37-76a7-bb7d-4bd0483c876e)
+2026-12-15 10:33:57,105 [INFO] agents.outreach_agent — Outreach[resend]: teaser email sent to thediva@teamdivarealestate.com (Team Diva Real Estate)
+2026-12-15 10:34:00,106 [INFO] agents.outreach_agent — Outreach batch complete: sent=62 (subscribers=0), no_email=69, failed=0
+2026-12-15 10:34:00,106 [INFO] local_seo_orchestrator — [4/5] Fulfillment: registering 62 alerts for payment...
+2026-12-15 10:34:00,272 [INFO] agents.fulfillment_agent — Fulfillment: registered 62 alerts for post-payment delivery
+2026-12-15 10:34:00,277 [INFO] local_seo_orchestrator — [5/5] Monitor Agent: recording stats...
+2026-12-15 10:34:01,570 [INFO] local_seo_orchestrator — ============================================================
+2026-12-15 10:34:01,571 [INFO] local_seo_orchestrator — Pipeline complete. 131 rank drop alerts, emails sent.
+2026-12-15 10:34:01,571 [INFO] local_seo_orchestrator — ============================================================
