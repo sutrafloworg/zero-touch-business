@@ -183,6 +183,14 @@
     "isaac.larson@cbrealty.com": {
       "added_at": "2026-12-08T22:14:12.466225+00:00",
       "reason": "unsubscribe_reply"
+    },
+    "web@thesunshineplumbers.com": {
+      "added_at": "2026-12-16T04:56:58.619092+00:00",
+      "reason": "hard_bounce"
+    },
+    "team@updates.resend.com": {
+      "added_at": "2026-12-16T04:57:17.215080+00:00",
+      "reason": "unsubscribe_reply"
     }
   }
 }
