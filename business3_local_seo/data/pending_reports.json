@@ -126209,12 +126209,611 @@
             "category_avg_rating": 4.9,
             "position_summary": "above average"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 24.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Jun 29",
+              "rank": 8
+            },
+            {
+              "date": "Jul 13",
+              "rank": 8
+            },
+            {
+              "date": "Jul 27",
+              "rank": 9
+            },
+            {
+              "date": "Aug 10",
+              "rank": 8
+            },
+            {
+              "date": "Aug 24",
+              "rank": 8
+            },
+            {
+              "date": "Sep 07",
+              "rank": 10
+            },
+            {
+              "date": "Oct 19",
+              "rank": 5
+            },
+            {
+              "date": "Nov 02",
+              "rank": 5
+            },
+            {
+              "date": "Nov 16",
+              "rank": 5
+            },
+            {
+              "date": "Dec 01",
+              "rank": 3
+            },
+            {
+              "date": "Dec 15",
+              "rank": 18
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Jun 29",
+              "reviews": 308
+            },
+            {
+              "date": "Jul 13",
+              "reviews": 308
+            },
+            {
+              "date": "Jul 27",
+              "reviews": 310
+            },
+            {
+              "date": "Aug 10",
+              "reviews": 313
+            },
+            {
+              "date": "Aug 24",
+              "reviews": 317
+            },
+            {
+              "date": "Sep 07",
+              "reviews": 321
+            },
+            {
+              "date": "Oct 19",
+              "reviews": 348
+            },
+            {
+              "date": "Nov 02",
+              "reviews": 355
+            },
+            {
+              "date": "Nov 16",
+              "reviews": 357
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 360
+            },
+            {
+              "date": "Dec 15",
+              "reviews": 368
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              8,
+              8,
+              9,
+              8,
+              8,
+              10,
+              5,
+              5,
+              5,
+              3,
+              18
+            ],
+            "dates": [
+              "Jun 29",
+              "Jul 13",
+              "Jul 27",
+              "Aug 10",
+              "Aug 24",
+              "Sep 07",
+              "Oct 19",
+              "Nov 02",
+              "Nov 16",
+              "Dec 01",
+              "Dec 15"
+            ],
+            "direction": "declining",
+            "best_rank": 3,
+            "worst_rank": 18
+          },
+          "review_velocity": {
+            "per_week": 2.5,
+            "total_gained": 60,
+            "weeks": 24.0,
+            "verdict": "moderate"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "SoCal Emergency Plumbing Los Angeles",
+              "rating": 5.0,
+              "reviews": 14,
+              "review_velocity": -0.71,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJE4lyyWYPEy4RbwaF068g5zs"
+            },
+            {
+              "rank": 2,
+              "name": "SoCal Emergency Plumbing San Fernando Valley",
+              "rating": 5.0,
+              "reviews": 17,
+              "review_velocity": -0.65,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJy-SzS8IC0I8R5IFiliE1qNo"
+            },
+            {
+              "rank": 3,
+              "name": "24/7 Rooter Service",
+              "rating": 5.0,
+              "reviews": 194,
+              "review_velocity": 2.17,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJqZ2g7w7HwoARn91nBskiutc"
+            },
+            {
+              "rank": 4,
+              "name": "John's Plumbing & Drain Services",
+              "rating": 4.9,
+              "reviews": 502,
+              "review_velocity": 1.71,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJrx-0JN3AwoAR6daci8NnYco"
+            },
+            {
+              "rank": 5,
+              "name": "Roto-Rooter Plumbing & Water Cleanup",
+              "rating": 4.8,
+              "reviews": 1070,
+              "review_velocity": 2.79,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJVbykbi25woAR42p0YAKCtUg"
+            },
+            {
+              "rank": 6,
+              "name": "Cali Rooter & Plumbing Inc",
+              "rating": 4.9,
+              "reviews": 142,
+              "review_velocity": 0.5,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJKzYdUk3HwoARIY2OtJ35NIs"
+            },
+            {
+              "rank": 7,
+              "name": "Monkey Wrench Plumbing, Heating, Air & Electric",
+              "rating": 4.8,
+              "reviews": 512,
+              "review_velocity": 1.33,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJqSVGVKO4woARDiPzKBqAEJE"
+            },
+            {
+              "rank": 8,
+              "name": "Coast to Coast Plumbing",
+              "rating": 4.9,
+              "reviews": 132,
+              "review_velocity": 0.79,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJIxF52UKRwoARMHgw_EJAUl4"
+            },
+            {
+              "rank": 9,
+              "name": "GR Plumbing",
+              "rating": 4.9,
+              "reviews": 111,
+              "review_velocity": 0.12,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJEx3ajUnHwoARNPvhDKcA-BA"
+            },
+            {
+              "rank": 10,
+              "name": "New Generation Plumbing",
+              "rating": 4.7,
+              "reviews": 157,
+              "review_velocity": 0.27,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJbQIDcRzEwoARJ9hJIMzX1_U"
+            },
+            {
+              "rank": 11,
+              "name": "Zeno Emergency Plumbing Los Angeles",
+              "rating": 5.0,
+              "reviews": 10,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJxd4acd_DwoARna-9DUpuNd0"
+            },
+            {
+              "rank": 12,
+              "name": "Make It Right Services",
+              "rating": 4.7,
+              "reviews": 104,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJDRnAKO_JwoARMZq_9pH5vCw"
+            },
+            {
+              "rank": 13,
+              "name": "Emergency Plumber Los Angeles //PHLA//",
+              "rating": 3.8,
+              "reviews": 5,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJswq94l23woARIoQr6Y0pGvw"
+            },
+            {
+              "rank": 14,
+              "name": "Precision Emergency Plumber Los Angeles",
+              "rating": 5.0,
+              "reviews": 8,
+              "review_velocity": -0.12,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ_6dEe0PHwoARnA7LUS465Sk"
+            },
+            {
+              "rank": 15,
+              "name": "Alliance United Plumber Los Angeles",
+              "rating": 5.0,
+              "reviews": 24,
+              "review_velocity": 0.32,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ9frj3YrHwoARX63B8Uc1Gw4"
+            },
+            {
+              "rank": 16,
+              "name": "Ritz Plumbing",
+              "rating": 4.1,
+              "reviews": 371,
+              "review_velocity": 4.67,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJnRjN6f24woARxl2N9h6hYgA"
+            },
+            {
+              "rank": 17,
+              "name": "New Pro Plumbing",
+              "rating": 4.9,
+              "reviews": 91,
+              "review_velocity": 0.29,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJx_aDJ0-6woARdsSAzj7k_VQ"
+            },
+            {
+              "rank": 18,
+              "name": "Pacific Plumbing Team",
+              "rating": 4.9,
+              "reviews": 368,
+              "review_velocity": 2.5,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJc4bJDVG7woARGcaqkGcYYe0"
+            },
+            {
+              "rank": 19,
+              "name": "Red Lilly Plumbing",
+              "rating": 4.8,
+              "reviews": 644,
+              "review_velocity": 2.96,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJm0D_wWvHwoAR7NpakxVYyXA"
+            },
+            {
+              "rank": 20,
+              "name": "Rooter Hero Plumbing of Los Angeles",
+              "rating": 4.7,
+              "reviews": 1282,
+              "review_velocity": 0.44,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJfS1Ltdw03YARVw4O6zE1RAo"
+            }
+          ],
+          "subject": {
+            "rank": 18,
+            "name": "Pacific Plumbing Team",
+            "rating": 4.9,
+            "reviews": 368,
+            "review_velocity": 2.5,
+            "website": true,
+            "type": "Plumber",
+            "_key": "ChIJc4bJDVG7woARGcaqkGcYYe0"
+          },
+          "benchmarks": {
+            "avg_rating": 4.79,
+            "avg_reviews": 288,
+            "median_reviews": 137,
+            "typical_reviews": 137,
+            "skewed": true,
+            "your_reviews": 368,
+            "your_rating": 4.9,
+            "reviews_percentile": 70,
+            "pack_size": 20,
+            "top_reviews": 1282
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "SoCal Emergency Plumbing Los Angeles",
+              "rating": 5.0,
+              "reviews": 14,
+              "review_velocity": -0.71,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJE4lyyWYPEy4RbwaF068g5zs",
+              "rank_delta": 0,
+              "review_gain": -17
+            },
+            {
+              "rank": 3,
+              "name": "24/7 Rooter Service",
+              "rating": 5.0,
+              "reviews": 194,
+              "review_velocity": 2.17,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJqZ2g7w7HwoARn91nBskiutc",
+              "rank_delta": 2,
+              "review_gain": 52
+            },
+            {
+              "rank": 4,
+              "name": "John's Plumbing & Drain Services",
+              "rating": 4.9,
+              "reviews": 502,
+              "review_velocity": 1.71,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJrx-0JN3AwoAR6daci8NnYco",
+              "rank_delta": 0,
+              "review_gain": 41
+            },
+            {
+              "rank": 5,
+              "name": "Roto-Rooter Plumbing & Water Cleanup",
+              "rating": 4.8,
+              "reviews": 1070,
+              "review_velocity": 2.79,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJVbykbi25woAR42p0YAKCtUg",
+              "rank_delta": 1,
+              "review_gain": 67
+            },
+            {
+              "rank": 7,
+              "name": "Monkey Wrench Plumbing, Heating, Air & Electric",
+              "rating": 4.8,
+              "reviews": 512,
+              "review_velocity": 1.33,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJqSVGVKO4woARDiPzKBqAEJE",
+              "rank_delta": 2,
+              "review_gain": 32
+            },
+            {
+              "rank": 8,
+              "name": "Coast to Coast Plumbing",
+              "rating": 4.9,
+              "reviews": 132,
+              "review_velocity": 0.79,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJIxF52UKRwoARMHgw_EJAUl4",
+              "rank_delta": 4,
+              "review_gain": 19
+            },
+            {
+              "rank": 9,
+              "name": "GR Plumbing",
+              "rating": 4.9,
+              "reviews": 111,
+              "review_velocity": 0.12,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJEx3ajUnHwoARNPvhDKcA-BA",
+              "rank_delta": 2,
+              "review_gain": 3
+            },
+            {
+              "rank": 12,
+              "name": "Make It Right Services",
+              "rating": 4.7,
+              "reviews": 104,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJDRnAKO_JwoARMZq_9pH5vCw",
+              "rank_delta": 3,
+              "review_gain": 1
+            },
+            {
+              "rank": 13,
+              "name": "Emergency Plumber Los Angeles //PHLA//",
+              "rating": 3.8,
+              "reviews": 5,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJswq94l23woARIoQr6Y0pGvw",
+              "rank_delta": 1,
+              "review_gain": 0
+            },
+            {
+              "rank": 14,
+              "name": "Precision Emergency Plumber Los Angeles",
+              "rating": 5.0,
+              "reviews": 8,
+              "review_velocity": -0.12,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ_6dEe0PHwoARnA7LUS465Sk",
+              "rank_delta": -12,
+              "review_gain": -3
+            },
+            {
+              "rank": 16,
+              "name": "Ritz Plumbing",
+              "rating": 4.1,
+              "reviews": 371,
+              "review_velocity": 4.67,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJnRjN6f24woARxl2N9h6hYgA",
+              "rank_delta": 1,
+              "review_gain": 112
+            },
+            {
+              "rank": 17,
+              "name": "New Pro Plumbing",
+              "rating": 4.9,
+              "reviews": 91,
+              "review_velocity": 0.29,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJx_aDJ0-6woARdsSAzj7k_VQ",
+              "rank_delta": 3,
+              "review_gain": 7
+            },
+            {
+              "rank": 18,
+              "name": "Pacific Plumbing Team",
+              "rating": 4.9,
+              "reviews": 368,
+              "review_velocity": 2.5,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJc4bJDVG7woARGcaqkGcYYe0",
+              "rank_delta": -10,
+              "review_gain": 60
+            },
+            {
+              "rank": 19,
+              "name": "Red Lilly Plumbing",
+              "rating": 4.8,
+              "reviews": 644,
+              "review_velocity": 2.96,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJm0D_wWvHwoAR7NpakxVYyXA",
+              "rank_delta": -16,
+              "review_gain": 71
+            }
+          ],
+          "fastest_climber": {
+            "rank": 8,
+            "name": "Coast to Coast Plumbing",
+            "rating": 4.9,
+            "reviews": 132,
+            "review_velocity": 0.79,
+            "website": true,
+            "type": "Plumber",
+            "_key": "ChIJIxF52UKRwoARMHgw_EJAUl4",
+            "rank_delta": 4,
+            "review_gain": 19
+          },
+          "fastest_review_gainer": {
+            "rank": 16,
+            "name": "Ritz Plumbing",
+            "rating": 4.1,
+            "reviews": 371,
+            "review_velocity": 4.67,
+            "website": true,
+            "type": "Plumber",
+            "_key": "ChIJnRjN6f24woARxl2N9h6hYgA",
+            "rank_delta": 1,
+            "review_gain": 112
+          },
+          "visibility": {
+            "current_rank": 18,
+            "best_rank": 3,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 15.1,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 14.3,
+            "lost_vs_best_rel": 95,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": true,
+              "label": "Review volume at/above category average",
+              "detail": "You have 368 vs a typical competitor's 137."
+            },
+            {
+              "ok": true,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.9 vs category 4.79."
+            },
+            {
+              "ok": true,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 2.5/week (moderate)."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "Ritz Plumbing added 112 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 18,
+          "start_rank": 8,
+          "net_change": -10,
+          "best_rank": 3,
+          "worst_rank": 18
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 17, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-15T10:34:00.125264+00:00",
       "status": "pending",
-      "delivered_at": null
+      "delivered_at": null,
+      "free_report_sent": "2026-12-17T18:17:45.888083+00:00",
+      "free_report_email": "info@pacificplumbingteam.com"
     },
     {
       "id": "56466cd3d77f",
@@ -127474,12 +128073,615 @@
             "category_avg_rating": 4.9,
             "position_summary": "above average"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 22.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Jul 13",
+              "rank": 10
+            },
+            {
+              "date": "Aug 10",
+              "rank": 20
+            },
+            {
+              "date": "Aug 24",
+              "rank": 16
+            },
+            {
+              "date": "Sep 07",
+              "rank": 16
+            },
+            {
+              "date": "Sep 21",
+              "rank": 20
+            },
+            {
+              "date": "Nov 02",
+              "rank": 12
+            },
+            {
+              "date": "Nov 16",
+              "rank": 11
+            },
+            {
+              "date": "Dec 01",
+              "rank": 8
+            },
+            {
+              "date": "Dec 15",
+              "rank": 17
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Jul 13",
+              "reviews": 1791
+            },
+            {
+              "date": "Aug 10",
+              "reviews": 1847
+            },
+            {
+              "date": "Aug 24",
+              "reviews": 1859
+            },
+            {
+              "date": "Sep 07",
+              "reviews": 1873
+            },
+            {
+              "date": "Sep 21",
+              "reviews": 1900
+            },
+            {
+              "date": "Nov 02",
+              "reviews": 1926
+            },
+            {
+              "date": "Nov 16",
+              "reviews": 1931
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 1945
+            },
+            {
+              "date": "Dec 15",
+              "reviews": 1960
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              10,
+              20,
+              16,
+              16,
+              20,
+              12,
+              11,
+              8,
+              17
+            ],
+            "dates": [
+              "Jul 13",
+              "Aug 10",
+              "Aug 24",
+              "Sep 07",
+              "Sep 21",
+              "Nov 02",
+              "Nov 16",
+              "Dec 01",
+              "Dec 15"
+            ],
+            "direction": "declining",
+            "best_rank": 8,
+            "worst_rank": 20
+          },
+          "review_velocity": {
+            "per_week": 7.68,
+            "total_gained": 169,
+            "weeks": 22.0,
+            "verdict": "strong"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "Anderson Injury Lawyers Dallas Oak Cliff",
+              "rating": 4.9,
+              "reviews": 541,
+              "review_velocity": 3.12,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJO8ykUC6ZToYRIwxbfenkYME"
+            },
+            {
+              "rank": 2,
+              "name": "Texas Truck Accident Lawyer",
+              "rating": 5.0,
+              "reviews": 77,
+              "review_velocity": 4.5,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJv2LzTWeZToYRow7o_rxs-yc"
+            },
+            {
+              "rank": 3,
+              "name": "Benton Accident & Injury Lawyers Dallas",
+              "rating": 4.9,
+              "reviews": 301,
+              "review_velocity": -0.25,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJQUMYZL6eToYRxTD5gSrzT8Y"
+            },
+            {
+              "rank": 4,
+              "name": "Thompson Law",
+              "rating": 4.9,
+              "reviews": 1993,
+              "review_velocity": 2.83,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ04BEo86eToYRqwz0Zes0tuk"
+            },
+            {
+              "rank": 5,
+              "name": "Jay Murray Car Accident and Truck Accident Lawyers",
+              "rating": 4.9,
+              "reviews": 353,
+              "review_velocity": 2.71,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJL9TYoy-ZToYRGqqO-9m_fug"
+            },
+            {
+              "rank": 6,
+              "name": "DFW Injury Lawyers",
+              "rating": 4.9,
+              "reviews": 1044,
+              "review_velocity": 4.58,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ43Zt8mydToYRHGzJBzjNdIc"
+            },
+            {
+              "rank": 7,
+              "name": "Mullen & Mullen Law Firm",
+              "rating": 4.9,
+              "reviews": 534,
+              "review_velocity": 1.38,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJb0ob10-ZToYREVKWnUdMZJ8"
+            },
+            {
+              "rank": 8,
+              "name": "Montgomery Law",
+              "rating": 4.7,
+              "reviews": 970,
+              "review_velocity": 2.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ3Q8E5-eQToYRxrmThZeI_Po"
+            },
+            {
+              "rank": 9,
+              "name": "Amaro Law Firm",
+              "rating": 4.9,
+              "reviews": 182,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJiX7wJoWdToYRNroO6rQC-So"
+            },
+            {
+              "rank": 10,
+              "name": "Herrman & Herrman P.L.L.C.",
+              "rating": 5.0,
+              "reviews": 740,
+              "review_velocity": 7.54,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJpW3Cw08fTIYR7qdLqrQtS5Q"
+            },
+            {
+              "rank": 11,
+              "name": "Grossman Law Offices",
+              "rating": 4.9,
+              "reviews": 206,
+              "review_velocity": 0.75,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJm1MpQL8gTIYRd7iR1GQmiFo"
+            },
+            {
+              "rank": 12,
+              "name": "Shamieh Law",
+              "rating": 5.0,
+              "reviews": 866,
+              "review_velocity": 11.42,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJi8YyjWacToYRg6BHmem4Pdw"
+            },
+            {
+              "rank": 13,
+              "name": "Frenkel & Frenkel",
+              "rating": 4.8,
+              "reviews": 1450,
+              "review_velocity": 1.38,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ38EPd0EgTIYRZZDMN1rcFAk"
+            },
+            {
+              "rank": 14,
+              "name": "Dallas Truck Accident Lawyers",
+              "rating": 5.0,
+              "reviews": 34,
+              "review_velocity": 0.5,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJHdXOQJaZToYR0BaxBkhR3tw"
+            },
+            {
+              "rank": 15,
+              "name": "Robert C. Slim Law Firm, PLLC",
+              "rating": 5.0,
+              "reviews": 102,
+              "review_velocity": 0.05,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJx6pIjcgBTIYR56sKD4JrvmE"
+            },
+            {
+              "rank": 16,
+              "name": "Jim Adler & Associates",
+              "rating": 4.6,
+              "reviews": 4319,
+              "review_velocity": 5.88,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJlU70pSqfToYRDYfPtIUBzxk"
+            },
+            {
+              "rank": 17,
+              "name": "Witherite Law Group",
+              "rating": 4.6,
+              "reviews": 1960,
+              "review_velocity": 7.68,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJRyevDiKfToYRxQzx5TBBB90"
+            },
+            {
+              "rank": 18,
+              "name": "AK Law Firm Accident & Injury Lawyers",
+              "rating": 5.0,
+              "reviews": 271,
+              "review_velocity": 2.21,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJheZiKzufToYR_vxvghdCncM"
+            },
+            {
+              "rank": 19,
+              "name": "The Wilhite Law Firm - Personal Injury Attorneys",
+              "rating": 4.9,
+              "reviews": 376,
+              "review_velocity": 0.21,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJsxcM1nufToYRSGRPdIbbdQg"
+            },
+            {
+              "rank": 20,
+              "name": "Morgan & Morgan",
+              "rating": 4.7,
+              "reviews": 747,
+              "review_velocity": 1.21,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ_VGvttefToYR55_YwillBB0"
+            }
+          ],
+          "subject": {
+            "rank": 17,
+            "name": "Witherite Law Group",
+            "rating": 4.6,
+            "reviews": 1960,
+            "review_velocity": 7.68,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJRyevDiKfToYRxQzx5TBBB90"
+          },
+          "benchmarks": {
+            "avg_rating": 4.88,
+            "avg_reviews": 853,
+            "median_reviews": 538,
+            "typical_reviews": 853,
+            "skewed": false,
+            "your_reviews": 1960,
+            "your_rating": 4.6,
+            "reviews_percentile": 90,
+            "pack_size": 20,
+            "top_reviews": 4319
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "Anderson Injury Lawyers Dallas Oak Cliff",
+              "rating": 4.9,
+              "reviews": 541,
+              "review_velocity": 3.12,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJO8ykUC6ZToYRIwxbfenkYME",
+              "rank_delta": 0,
+              "review_gain": 75
+            },
+            {
+              "rank": 3,
+              "name": "Benton Accident & Injury Lawyers Dallas",
+              "rating": 4.9,
+              "reviews": 301,
+              "review_velocity": -0.25,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJQUMYZL6eToYRxTD5gSrzT8Y",
+              "rank_delta": 1,
+              "review_gain": -6
+            },
+            {
+              "rank": 4,
+              "name": "Thompson Law",
+              "rating": 4.9,
+              "reviews": 1993,
+              "review_velocity": 2.83,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ04BEo86eToYRqwz0Zes0tuk",
+              "rank_delta": -1,
+              "review_gain": 68
+            },
+            {
+              "rank": 5,
+              "name": "Jay Murray Car Accident and Truck Accident Lawyers",
+              "rating": 4.9,
+              "reviews": 353,
+              "review_velocity": 2.71,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJL9TYoy-ZToYRGqqO-9m_fug",
+              "rank_delta": 0,
+              "review_gain": 65
+            },
+            {
+              "rank": 6,
+              "name": "DFW Injury Lawyers",
+              "rating": 4.9,
+              "reviews": 1044,
+              "review_velocity": 4.58,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ43Zt8mydToYRHGzJBzjNdIc",
+              "rank_delta": 7,
+              "review_gain": 110
+            },
+            {
+              "rank": 7,
+              "name": "Mullen & Mullen Law Firm",
+              "rating": 4.9,
+              "reviews": 534,
+              "review_velocity": 1.38,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJb0ob10-ZToYREVKWnUdMZJ8",
+              "rank_delta": -5,
+              "review_gain": 33
+            },
+            {
+              "rank": 8,
+              "name": "Montgomery Law",
+              "rating": 4.7,
+              "reviews": 970,
+              "review_velocity": 2.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ3Q8E5-eQToYRxrmThZeI_Po",
+              "rank_delta": 0,
+              "review_gain": 49
+            },
+            {
+              "rank": 9,
+              "name": "Amaro Law Firm",
+              "rating": 4.9,
+              "reviews": 182,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJiX7wJoWdToYRNroO6rQC-So",
+              "rank_delta": 0,
+              "review_gain": -1
+            },
+            {
+              "rank": 10,
+              "name": "Herrman & Herrman P.L.L.C.",
+              "rating": 5.0,
+              "reviews": 740,
+              "review_velocity": 7.54,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJpW3Cw08fTIYR7qdLqrQtS5Q",
+              "rank_delta": -4,
+              "review_gain": 181
+            },
+            {
+              "rank": 11,
+              "name": "Grossman Law Offices",
+              "rating": 4.9,
+              "reviews": 206,
+              "review_velocity": 0.75,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJm1MpQL8gTIYRd7iR1GQmiFo",
+              "rank_delta": 8,
+              "review_gain": 18
+            },
+            {
+              "rank": 12,
+              "name": "Shamieh Law",
+              "rating": 5.0,
+              "reviews": 866,
+              "review_velocity": 11.42,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJi8YyjWacToYRg6BHmem4Pdw",
+              "rank_delta": 0,
+              "review_gain": 274
+            },
+            {
+              "rank": 13,
+              "name": "Frenkel & Frenkel",
+              "rating": 4.8,
+              "reviews": 1450,
+              "review_velocity": 1.38,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ38EPd0EgTIYRZZDMN1rcFAk",
+              "rank_delta": 1,
+              "review_gain": 33
+            },
+            {
+              "rank": 16,
+              "name": "Jim Adler & Associates",
+              "rating": 4.6,
+              "reviews": 4319,
+              "review_velocity": 5.88,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJlU70pSqfToYRDYfPtIUBzxk",
+              "rank_delta": -1,
+              "review_gain": 141
+            },
+            {
+              "rank": 18,
+              "name": "AK Law Firm Accident & Injury Lawyers",
+              "rating": 5.0,
+              "reviews": 271,
+              "review_velocity": 2.21,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJheZiKzufToYR_vxvghdCncM",
+              "rank_delta": -7,
+              "review_gain": 53
+            },
+            {
+              "rank": 19,
+              "name": "The Wilhite Law Firm - Personal Injury Attorneys",
+              "rating": 4.9,
+              "reviews": 376,
+              "review_velocity": 0.21,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJsxcM1nufToYRSGRPdIbbdQg",
+              "rank_delta": -2,
+              "review_gain": 5
+            },
+            {
+              "rank": 20,
+              "name": "Morgan & Morgan",
+              "rating": 4.7,
+              "reviews": 747,
+              "review_velocity": 1.21,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ_VGvttefToYR55_YwillBB0",
+              "rank_delta": -13,
+              "review_gain": 29
+            }
+          ],
+          "fastest_climber": {
+            "rank": 11,
+            "name": "Grossman Law Offices",
+            "rating": 4.9,
+            "reviews": 206,
+            "review_velocity": 0.75,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJm1MpQL8gTIYRd7iR1GQmiFo",
+            "rank_delta": 8,
+            "review_gain": 18
+          },
+          "fastest_review_gainer": {
+            "rank": 12,
+            "name": "Shamieh Law",
+            "rating": 5.0,
+            "reviews": 866,
+            "review_velocity": 11.42,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJi8YyjWacToYRg6BHmem4Pdw",
+            "rank_delta": 0,
+            "review_gain": 274
+          },
+          "visibility": {
+            "current_rank": 17,
+            "best_rank": 8,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 1.9,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 1.1,
+            "lost_vs_best_rel": 58,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": true,
+              "label": "Review volume at/above category average",
+              "detail": "You have 1960 vs a typical competitor's 853."
+            },
+            {
+              "ok": false,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.6 vs category 4.88. A 0.28-star gap costs trust at a glance."
+            },
+            {
+              "ok": true,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 7.68/week (strong)."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "Shamieh Law added 274 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 17,
+          "start_rank": 10,
+          "net_change": -7,
+          "best_rank": 8,
+          "worst_rank": 20
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 17, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-15T10:34:00.125343+00:00",
       "status": "pending",
-      "delivered_at": null
+      "delivered_at": null,
+      "free_report_sent": "2026-12-17T18:18:24.960209+00:00",
+      "free_report_email": "mediainquiries@prexperts.net"
     },
     {
       "id": "aa0f64048e2a",
@@ -128510,12 +129712,659 @@
             "category_avg_rating": 4.8,
             "position_summary": "needs attention"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 24.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Jun 29",
+              "rank": 4
+            },
+            {
+              "date": "Jul 13",
+              "rank": 3
+            },
+            {
+              "date": "Jul 27",
+              "rank": 4
+            },
+            {
+              "date": "Aug 10",
+              "rank": 6
+            },
+            {
+              "date": "Aug 24",
+              "rank": 5
+            },
+            {
+              "date": "Sep 07",
+              "rank": 4
+            },
+            {
+              "date": "Oct 19",
+              "rank": 4
+            },
+            {
+              "date": "Nov 02",
+              "rank": 4
+            },
+            {
+              "date": "Nov 16",
+              "rank": 3
+            },
+            {
+              "date": "Dec 01",
+              "rank": 3
+            },
+            {
+              "date": "Dec 15",
+              "rank": 12
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Jun 29",
+              "reviews": 23
+            },
+            {
+              "date": "Jul 13",
+              "reviews": 22
+            },
+            {
+              "date": "Jul 27",
+              "reviews": 23
+            },
+            {
+              "date": "Aug 10",
+              "reviews": 23
+            },
+            {
+              "date": "Aug 24",
+              "reviews": 23
+            },
+            {
+              "date": "Sep 07",
+              "reviews": 23
+            },
+            {
+              "date": "Oct 19",
+              "reviews": 23
+            },
+            {
+              "date": "Nov 02",
+              "reviews": 23
+            },
+            {
+              "date": "Nov 16",
+              "reviews": 23
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 22
+            },
+            {
+              "date": "Dec 15",
+              "reviews": 22
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              4,
+              3,
+              4,
+              6,
+              5,
+              4,
+              4,
+              4,
+              3,
+              3,
+              12
+            ],
+            "dates": [
+              "Jun 29",
+              "Jul 13",
+              "Jul 27",
+              "Aug 10",
+              "Aug 24",
+              "Sep 07",
+              "Oct 19",
+              "Nov 02",
+              "Nov 16",
+              "Dec 01",
+              "Dec 15"
+            ],
+            "direction": "declining",
+            "best_rank": 3,
+            "worst_rank": 12
+          },
+          "review_velocity": {
+            "per_week": -0.04,
+            "total_gained": -1,
+            "weeks": 24.0,
+            "verdict": "stalled"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "Denver Regenerative Medicine | Stem Cell Therapy, HRT, Testosterone Clinic",
+              "rating": 4.7,
+              "reviews": 159,
+              "review_velocity": 0.62,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJ9xGGFu59bIcR2dlmBqoHW2k"
+            },
+            {
+              "rank": 2,
+              "name": "RegenRx | Regenerative Medicine and Wellness Clinic Denver",
+              "rating": 5.0,
+              "reviews": 105,
+              "review_velocity": 1.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJTzaSH3x5bIcRlWn0X2BSld4"
+            },
+            {
+              "rank": 3,
+              "name": "CU Medicine Regenerative Medicine, Hand and Spine Center",
+              "rating": 4.8,
+              "reviews": 36,
+              "review_velocity": 0.38,
+              "website": true,
+              "type": "Sports medicine clinic",
+              "_key": "ChIJ7c_A5CiFbIcR1kTVmHoKi4w"
+            },
+            {
+              "rank": 4,
+              "name": "Cendant Stem Cell Center",
+              "rating": 4.7,
+              "reviews": 196,
+              "review_velocity": 0.46,
+              "website": true,
+              "type": "Orthopedic clinic",
+              "_key": "ChIJA6GcoZKGbIcRGlkJr7LnsQQ"
+            },
+            {
+              "rank": 5,
+              "name": "Regen Revolution - Regenerative Medicine & Stem Cell Therapy",
+              "rating": 4.8,
+              "reviews": 419,
+              "review_velocity": -0.33,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJY7rtiNp4bIcRRWW4-22TSG4"
+            },
+            {
+              "rank": 6,
+              "name": "Advanced Regenerative Health",
+              "rating": 4.7,
+              "reviews": 277,
+              "review_velocity": 0.5,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJSdA7NXaGbIcRdgM5kqPiwQs"
+            },
+            {
+              "rank": 7,
+              "name": "Kore Regenerative Medicine",
+              "rating": 4.9,
+              "reviews": 104,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJHTYJ2_mFa4cRU0tUZtyeTF4"
+            },
+            {
+              "rank": 8,
+              "name": "Mulka Medical Institute - Denver Regenerative and Musculoskeletal Medicine",
+              "rating": 5.0,
+              "reviews": 3,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Medical clinic",
+              "_key": "ChIJVVWVK_uGbIcRRTBUG8h2wNc"
+            },
+            {
+              "rank": 9,
+              "name": "Beyond Stem Cells Medical Spa",
+              "rating": 4.9,
+              "reviews": 166,
+              "review_velocity": -1.08,
+              "website": true,
+              "type": "Medical spa",
+              "_key": "ChIJbaxn9XN5bIcRFm8EKFywdGc"
+            },
+            {
+              "rank": 10,
+              "name": "Advanced Regenerative Health",
+              "rating": 4.8,
+              "reviews": 130,
+              "review_velocity": 0.75,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJQ1Kkwc13bIcRWtg_EMJWPg8"
+            },
+            {
+              "rank": 11,
+              "name": "Colorado Stem Cell Center",
+              "rating": 3.4,
+              "reviews": 5,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Medical clinic",
+              "_key": "ChIJU1JFq4yGbIcR3DiYsJto_uM"
+            },
+            {
+              "rank": 12,
+              "name": "thriveMD",
+              "rating": 4.8,
+              "reviews": 22,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJp1ycVQOFbIcRSis5tEVWYUw"
+            },
+            {
+              "rank": 13,
+              "name": "Metro Denver Regenerative Medicine",
+              "rating": 0.0,
+              "reviews": 0,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Medical clinic",
+              "_key": "ChIJ5_CzdHiHbIcRH70AaP9gju8"
+            },
+            {
+              "rank": 14,
+              "name": "Cendant Stem Cell Center",
+              "rating": 4.8,
+              "reviews": 32,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJ_2SN_2qFa4cRR7kaDeq8YqA"
+            },
+            {
+              "rank": 15,
+              "name": "Aspen Institute for Anti-Aging and Regenerative Medicine - Denver",
+              "rating": 0.0,
+              "reviews": 0,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Holistic medicine practitioner",
+              "_key": "ChIJhZuoACyBa4cR8GAc1Q0CVEg"
+            },
+            {
+              "rank": 16,
+              "name": "Regenerative Medicine of the Rockies",
+              "rating": 4.8,
+              "reviews": 17,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Medical clinic",
+              "_key": "ChIJX1ViO06CbIcRd5iZb6wToMY"
+            },
+            {
+              "rank": 17,
+              "name": "F&M Regenerative Medicine",
+              "rating": 5.0,
+              "reviews": 5,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJ5YIIzIKBbIcRYKgeJnzi_8U"
+            },
+            {
+              "rank": 18,
+              "name": "Castle Rock Regenerative Healthcare",
+              "rating": 5.0,
+              "reviews": 204,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJmxUZjNyZbIcRQqd5ZcSN2l8"
+            },
+            {
+              "rank": 19,
+              "name": "Denver Regenerative Medicine | Stem Cell Therapy, HRT, Testosterone Clinic",
+              "rating": 5.0,
+              "reviews": 6,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJ5wkQltpRE4cRE3oDNNk9LGk"
+            },
+            {
+              "rank": 20,
+              "name": "Rocky Mountain Regenerative Medicine",
+              "rating": 5.0,
+              "reviews": 63,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJR09rpNHta4cRiR-fM3xzG8Y"
+            }
+          ],
+          "subject": {
+            "rank": 12,
+            "name": "thriveMD",
+            "rating": 4.8,
+            "reviews": 22,
+            "review_velocity": -0.04,
+            "website": true,
+            "type": "Medical clinic",
+            "_key": "ChIJp1ycVQOFbIcRSis5tEVWYUw"
+          },
+          "benchmarks": {
+            "avg_rating": 4.78,
+            "avg_reviews": 97,
+            "median_reviews": 50,
+            "typical_reviews": 50,
+            "skewed": true,
+            "your_reviews": 22,
+            "your_rating": 4.8,
+            "reviews_percentile": 40,
+            "pack_size": 20,
+            "top_reviews": 419
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "Denver Regenerative Medicine | Stem Cell Therapy, HRT, Testosterone Clinic",
+              "rating": 4.7,
+              "reviews": 159,
+              "review_velocity": 0.62,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJ9xGGFu59bIcR2dlmBqoHW2k",
+              "rank_delta": 0,
+              "review_gain": 15
+            },
+            {
+              "rank": 2,
+              "name": "RegenRx | Regenerative Medicine and Wellness Clinic Denver",
+              "rating": 5.0,
+              "reviews": 105,
+              "review_velocity": 1.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJTzaSH3x5bIcRlWn0X2BSld4",
+              "rank_delta": 0,
+              "review_gain": 25
+            },
+            {
+              "rank": 3,
+              "name": "CU Medicine Regenerative Medicine, Hand and Spine Center",
+              "rating": 4.8,
+              "reviews": 36,
+              "review_velocity": 0.38,
+              "website": true,
+              "type": "Sports medicine clinic",
+              "_key": "ChIJ7c_A5CiFbIcR1kTVmHoKi4w",
+              "rank_delta": 2,
+              "review_gain": 9
+            },
+            {
+              "rank": 4,
+              "name": "Cendant Stem Cell Center",
+              "rating": 4.7,
+              "reviews": 196,
+              "review_velocity": 0.46,
+              "website": true,
+              "type": "Orthopedic clinic",
+              "_key": "ChIJA6GcoZKGbIcRGlkJr7LnsQQ",
+              "rank_delta": -1,
+              "review_gain": 11
+            },
+            {
+              "rank": 5,
+              "name": "Regen Revolution - Regenerative Medicine & Stem Cell Therapy",
+              "rating": 4.8,
+              "reviews": 419,
+              "review_velocity": -0.33,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJY7rtiNp4bIcRRWW4-22TSG4",
+              "rank_delta": 1,
+              "review_gain": -8
+            },
+            {
+              "rank": 6,
+              "name": "Advanced Regenerative Health",
+              "rating": 4.7,
+              "reviews": 277,
+              "review_velocity": 0.5,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJSdA7NXaGbIcRdgM5kqPiwQs",
+              "rank_delta": 1,
+              "review_gain": 12
+            },
+            {
+              "rank": 7,
+              "name": "Kore Regenerative Medicine",
+              "rating": 4.9,
+              "reviews": 104,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJHTYJ2_mFa4cRU0tUZtyeTF4",
+              "rank_delta": 2,
+              "review_gain": 0
+            },
+            {
+              "rank": 8,
+              "name": "Mulka Medical Institute - Denver Regenerative and Musculoskeletal Medicine",
+              "rating": 5.0,
+              "reviews": 3,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Medical clinic",
+              "_key": "ChIJVVWVK_uGbIcRRTBUG8h2wNc",
+              "rank_delta": 0,
+              "review_gain": 0
+            },
+            {
+              "rank": 9,
+              "name": "Beyond Stem Cells Medical Spa",
+              "rating": 4.9,
+              "reviews": 166,
+              "review_velocity": -1.08,
+              "website": true,
+              "type": "Medical spa",
+              "_key": "ChIJbaxn9XN5bIcRFm8EKFywdGc",
+              "rank_delta": 6,
+              "review_gain": -26
+            },
+            {
+              "rank": 10,
+              "name": "Advanced Regenerative Health",
+              "rating": 4.8,
+              "reviews": 130,
+              "review_velocity": 0.75,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJQ1Kkwc13bIcRWtg_EMJWPg8",
+              "rank_delta": 4,
+              "review_gain": 18
+            },
+            {
+              "rank": 11,
+              "name": "Colorado Stem Cell Center",
+              "rating": 3.4,
+              "reviews": 5,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Medical clinic",
+              "_key": "ChIJU1JFq4yGbIcR3DiYsJto_uM",
+              "rank_delta": -1,
+              "review_gain": 0
+            },
+            {
+              "rank": 12,
+              "name": "thriveMD",
+              "rating": 4.8,
+              "reviews": 22,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJp1ycVQOFbIcRSis5tEVWYUw",
+              "rank_delta": -8,
+              "review_gain": -1
+            },
+            {
+              "rank": 13,
+              "name": "Metro Denver Regenerative Medicine",
+              "rating": 0.0,
+              "reviews": 0,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Medical clinic",
+              "_key": "ChIJ5_CzdHiHbIcRH70AaP9gju8",
+              "rank_delta": 0,
+              "review_gain": 0
+            },
+            {
+              "rank": 14,
+              "name": "Cendant Stem Cell Center",
+              "rating": 4.8,
+              "reviews": 32,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJ_2SN_2qFa4cRR7kaDeq8YqA",
+              "rank_delta": -2,
+              "review_gain": 0
+            },
+            {
+              "rank": 15,
+              "name": "Aspen Institute for Anti-Aging and Regenerative Medicine - Denver",
+              "rating": 0.0,
+              "reviews": 0,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Holistic medicine practitioner",
+              "_key": "ChIJhZuoACyBa4cR8GAc1Q0CVEg",
+              "rank_delta": -4,
+              "review_gain": 0
+            },
+            {
+              "rank": 17,
+              "name": "F&M Regenerative Medicine",
+              "rating": 5.0,
+              "reviews": 5,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJ5YIIzIKBbIcRYKgeJnzi_8U",
+              "rank_delta": -1,
+              "review_gain": 0
+            },
+            {
+              "rank": 19,
+              "name": "Denver Regenerative Medicine | Stem Cell Therapy, HRT, Testosterone Clinic",
+              "rating": 5.0,
+              "reviews": 6,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJ5wkQltpRE4cRE3oDNNk9LGk",
+              "rank_delta": 0,
+              "review_gain": -1
+            },
+            {
+              "rank": 20,
+              "name": "Rocky Mountain Regenerative Medicine",
+              "rating": 5.0,
+              "reviews": 63,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJR09rpNHta4cRiR-fM3xzG8Y",
+              "rank_delta": 0,
+              "review_gain": -1
+            }
+          ],
+          "fastest_climber": {
+            "rank": 9,
+            "name": "Beyond Stem Cells Medical Spa",
+            "rating": 4.9,
+            "reviews": 166,
+            "review_velocity": -1.08,
+            "website": true,
+            "type": "Medical spa",
+            "_key": "ChIJbaxn9XN5bIcRFm8EKFywdGc",
+            "rank_delta": 6,
+            "review_gain": -26
+          },
+          "fastest_review_gainer": {
+            "rank": 2,
+            "name": "RegenRx | Regenerative Medicine and Wellness Clinic Denver",
+            "rating": 5.0,
+            "reviews": 105,
+            "review_velocity": 1.04,
+            "website": true,
+            "type": "Medical clinic",
+            "_key": "ChIJTzaSH3x5bIcRlWn0X2BSld4",
+            "rank_delta": 0,
+            "review_gain": 25
+          },
+          "visibility": {
+            "current_rank": 12,
+            "best_rank": 3,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 15.1,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 14.3,
+            "lost_vs_best_rel": 95,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": false,
+              "label": "Review volume at/above category average",
+              "detail": "You have 22 vs a typical competitor's 50. Close the 28-review gap to match the pack."
+            },
+            {
+              "ok": true,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.8 vs category 4.78."
+            },
+            {
+              "ok": false,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at -0.04/week (stalled). Listings that add 3+/week consistently outrank those below 1/week."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "RegenRx | Regenerative Medicine and W. added 25 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 12,
+          "start_rank": 4,
+          "net_change": -8,
+          "best_rank": 3,
+          "worst_rank": 12
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 17, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-15T10:34:00.125405+00:00",
       "status": "pending",
-      "delivered_at": null
+      "delivered_at": null,
+      "free_report_sent": "2026-12-17T18:18:04.828623+00:00",
+      "free_report_email": "hello@thrivemd.co"
     },
     {
       "id": "4ec4096617ac",
