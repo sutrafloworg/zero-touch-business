@@ -1,18 +1,8 @@
 {
-  "last_run": "2026-12-16T02:45:32.807118+00:00",
-  "issues_published": 33,
+  "last_run": "2026-12-22T14:45:44.120913+00:00",
+  "issues_published": 34,
   "consecutive_failures": 0,
   "last_published_urls": [
-    "https://openai.com/index/pollo-ai",
-    "https://openai.com/index/radisson",
-    "https://www.producthunt.com/products/agentdock",
-    "https://techcrunch.com/2026/10/13/spacexsi-bundles-x-premium-grok-and-cursor-into-one-subscription/",
-    "https://techcrunch.com/2026/10/13/amex-introduces-a-framework-to-prevent-ai-agents-from-making-unauthorized-purchases/",
-    "https://techcrunch.com/2026/10/13/just-5-years-in-interactive-chatbot-platform-character-ai-files-for-bankruptcy/",
-    "https://techcrunch.com/2026/10/12/windborne-wins-a-hefty-us-air-force-contract-for-its-balloon-data/",
-    "https://techcrunch.com/2026/10/12/honeyjar-offers-ai-tools-to-improve-pr-and-comms-at-every-company/",
-    "https://techcrunch.com/2026/10/12/this-ai-startup-says-it-can-generate-permit-ready-blueprints-in-minutes/",
-    "https://techcrunch.com/2026/10/11/these-execs-think-voice-ai-hasnt-reached-its-chatgpt-moment-yet/",
     "https://techcrunch.com/2026/10/19/microsoft-says-ai-agents-are-like-insider-threats-as-frontier-models-cant-be-trusted/",
     "https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/",
     "https://openai.com/index/amp-beyond-coding",
@@ -102,11 +92,21 @@
     "https://openai.com/index/mazda-openai-automotive-design-astra",
     "https://www.producthunt.com/products/openai",
     "https://www.producthunt.com/products/brandy-6",
-    "https://news.ycombinator.com/item?id=50908326"
+    "https://news.ycombinator.com/item?id=50908326",
+    "https://openai.com/business/customer-stories/perfectted",
+    "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+    "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+    "https://openai.com/index/next-generation-game-development",
+    "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "https://openai.com/index/human-oversight-of-ai-research",
+    "https://openai.com/index/how-we-built-intelligent-ui",
+    "https://openai.com/index/introducing-gpt-live-1-2",
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "https://openai.com/index/global-post-election-report"
   ],
-  "affiliate_rotation_index": 72,
+  "affiliate_rotation_index": 74,
   "pending_retry": [],
   "total_subscribers_last_check": 2,
   "last_status": "OK",
-  "last_broadcast_id": "27676298"
+  "last_broadcast_id": "27797131"
 }
