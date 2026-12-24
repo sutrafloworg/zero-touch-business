@@ -119676,7 +119676,664 @@
             "category_avg_rating": 4.9,
             "position_summary": "needs attention"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 24.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Jun 29",
+              "rank": 6
+            },
+            {
+              "date": "Jul 13",
+              "rank": 7
+            },
+            {
+              "date": "Jul 27",
+              "rank": 7
+            },
+            {
+              "date": "Aug 10",
+              "rank": 5
+            },
+            {
+              "date": "Aug 24",
+              "rank": 6
+            },
+            {
+              "date": "Sep 07",
+              "rank": 6
+            },
+            {
+              "date": "Oct 19",
+              "rank": 11
+            },
+            {
+              "date": "Nov 02",
+              "rank": 8
+            },
+            {
+              "date": "Nov 16",
+              "rank": 7
+            },
+            {
+              "date": "Dec 01",
+              "rank": 15
+            },
+            {
+              "date": "Dec 15",
+              "rank": 5
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Jun 29",
+              "reviews": 4
+            },
+            {
+              "date": "Jul 13",
+              "reviews": 4
+            },
+            {
+              "date": "Jul 27",
+              "reviews": 4
+            },
+            {
+              "date": "Aug 10",
+              "reviews": 4
+            },
+            {
+              "date": "Aug 24",
+              "reviews": 4
+            },
+            {
+              "date": "Sep 07",
+              "reviews": 4
+            },
+            {
+              "date": "Oct 19",
+              "reviews": 4
+            },
+            {
+              "date": "Nov 02",
+              "reviews": 4
+            },
+            {
+              "date": "Nov 16",
+              "reviews": 4
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 4
+            },
+            {
+              "date": "Dec 15",
+              "reviews": 4
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              6,
+              7,
+              7,
+              5,
+              6,
+              6,
+              11,
+              8,
+              7,
+              15,
+              5
+            ],
+            "dates": [
+              "Jun 29",
+              "Jul 13",
+              "Jul 27",
+              "Aug 10",
+              "Aug 24",
+              "Sep 07",
+              "Oct 19",
+              "Nov 02",
+              "Nov 16",
+              "Dec 01",
+              "Dec 15"
+            ],
+            "direction": "volatile",
+            "best_rank": 5,
+            "worst_rank": 15
+          },
+          "review_velocity": {
+            "per_week": 0.0,
+            "total_gained": 0,
+            "weeks": 24.0,
+            "verdict": "stalled"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "RegenOrthoSport Dallas",
+              "rating": 4.9,
+              "reviews": 146,
+              "review_velocity": 2.17,
+              "website": true,
+              "type": "Orthopedic clinic",
+              "_key": "ChIJsTdFUsKfToYRMBISPNn7Qmc"
+            },
+            {
+              "rank": 2,
+              "name": "Dallas Stem Cell Center",
+              "rating": 5.0,
+              "reviews": 19,
+              "review_velocity": 0.5,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJkx5vLw2fToYRLtjAnin-x80"
+            },
+            {
+              "rank": 3,
+              "name": "Innovations Stem Cell Center",
+              "rating": 4.4,
+              "reviews": 31,
+              "review_velocity": 0.21,
+              "website": true,
+              "type": "Pain control clinic",
+              "_key": "ChIJh0KEqD8gTIYRyjWO7jQG4ZQ"
+            },
+            {
+              "rank": 4,
+              "name": "Dallas Regenerative & Anti-Aging",
+              "rating": 4.9,
+              "reviews": 27,
+              "review_velocity": 0.29,
+              "website": true,
+              "type": "Wellness center",
+              "_key": "ChIJMRMhW1IhTIYRxPwJ4GZqJfE"
+            },
+            {
+              "rank": 5,
+              "name": "Dallas Regenerative Solutions",
+              "rating": 4.0,
+              "reviews": 4,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Business to business service",
+              "_key": "ChIJnYn-yjyhToYRyjuvRUvqqJo"
+            },
+            {
+              "rank": 6,
+              "name": "ReMed Pain and Wellness Clinic",
+              "rating": 5.0,
+              "reviews": 101,
+              "review_velocity": 0.71,
+              "website": true,
+              "type": "Pain control clinic",
+              "_key": "ChIJ0yOLJcghTIYRugBioxrmjk0"
+            },
+            {
+              "rank": 7,
+              "name": "Innovare Tx Regenerative & Wellness Clinic",
+              "rating": 5.0,
+              "reviews": 77,
+              "review_velocity": 1.08,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJn_hozpUhTIYRKQoQN5LYKOo"
+            },
+            {
+              "rank": 8,
+              "name": "Regen Wellness",
+              "rating": 4.8,
+              "reviews": 61,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJy1bxHkOfToYRt6JhIfJWz88"
+            },
+            {
+              "rank": 9,
+              "name": "Regenerative Medicine of Texas",
+              "rating": 4.9,
+              "reviews": 104,
+              "review_velocity": 0.29,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJ2yZHBdulToYRxs6qspJs26w"
+            },
+            {
+              "rank": 10,
+              "name": "Principal Stem Cell Therapy and Wellness Institute",
+              "rating": 5.0,
+              "reviews": 4,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJo9zedGIlTIYR7d6WfLmR0w8"
+            },
+            {
+              "rank": 11,
+              "name": "Apex Regenerative Institute",
+              "rating": 5.0,
+              "reviews": 15,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJCSl_T_XVTYYRJmo15hEOVzM"
+            },
+            {
+              "rank": 12,
+              "name": "Innovations Medical",
+              "rating": 4.5,
+              "reviews": 139,
+              "review_velocity": 0.08,
+              "website": true,
+              "type": "Plastic surgery clinic",
+              "_key": "ChIJi27uqD8gTIYRR11w59NFkf0"
+            },
+            {
+              "rank": 13,
+              "name": "Regenerative Institute of America",
+              "rating": 0.0,
+              "reviews": 0,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical Center",
+              "_key": "ChIJnTGr0WCfToYRo_QR6qAuPGk"
+            },
+            {
+              "rank": 14,
+              "name": "North Texas Musculoskeletal Medicine",
+              "rating": 4.9,
+              "reviews": 102,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJcw4oKMLUTYYRlJSmoCI2Gjw"
+            },
+            {
+              "rank": 15,
+              "name": "Advanced Regeneration",
+              "rating": 5.0,
+              "reviews": 80,
+              "review_velocity": 0.42,
+              "website": true,
+              "type": "Alternative medicine practitioner",
+              "_key": "ChIJCaBicLufToYRCLLUewVKaK0"
+            },
+            {
+              "rank": 16,
+              "name": "RegenRx Medical",
+              "rating": 4.7,
+              "reviews": 69,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Medical Center",
+              "_key": "ChIJP8_PZJg7TIYRQk71SMSjUHU"
+            },
+            {
+              "rank": 17,
+              "name": "Optimal Pain & Regenerative Medicine",
+              "rating": 4.7,
+              "reviews": 68,
+              "review_velocity": 0.75,
+              "website": true,
+              "type": "Pain control clinic",
+              "_key": "ChIJJ8XcisZiToYR6NCKCjYQoKg"
+            },
+            {
+              "rank": 18,
+              "name": "Legacy Pain and Regenerative Medicine: Trace Alexander, DC, FNP",
+              "rating": 5.0,
+              "reviews": 563,
+              "review_velocity": 0.83,
+              "website": true,
+              "type": "Chiropractor",
+              "_key": "ChIJm_V8dHQjTIYRzpczCf09sq0"
+            },
+            {
+              "rank": 19,
+              "name": "Dr. J Regenerative Medicine",
+              "rating": 4.7,
+              "reviews": 31,
+              "review_velocity": 0.25,
+              "website": true,
+              "type": "Doctor",
+              "_key": "ChIJDZ1kFYrUTYYRNNbQDw_YykU"
+            },
+            {
+              "rank": 20,
+              "name": "Advanced Regenerative Medicine",
+              "rating": 5.0,
+              "reviews": 6,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Doctor",
+              "_key": "ChIJ_4dJAbkbTIYRKo1mFYNRNmQ"
+            }
+          ],
+          "subject": {
+            "rank": 5,
+            "name": "Dallas Regenerative Solutions",
+            "rating": 4.0,
+            "reviews": 4,
+            "review_velocity": 0.0,
+            "website": true,
+            "type": "Business to business service",
+            "_key": "ChIJnYn-yjyhToYRyjuvRUvqqJo"
+          },
+          "benchmarks": {
+            "avg_rating": 4.81,
+            "avg_reviews": 82,
+            "median_reviews": 64,
+            "typical_reviews": 82,
+            "skewed": false,
+            "your_reviews": 4,
+            "your_rating": 4.0,
+            "reviews_percentile": 15,
+            "pack_size": 20,
+            "top_reviews": 563
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "RegenOrthoSport Dallas",
+              "rating": 4.9,
+              "reviews": 146,
+              "review_velocity": 2.17,
+              "website": true,
+              "type": "Orthopedic clinic",
+              "_key": "ChIJsTdFUsKfToYRMBISPNn7Qmc",
+              "rank_delta": 0,
+              "review_gain": 52
+            },
+            {
+              "rank": 2,
+              "name": "Dallas Stem Cell Center",
+              "rating": 5.0,
+              "reviews": 19,
+              "review_velocity": 0.5,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJkx5vLw2fToYRLtjAnin-x80",
+              "rank_delta": 2,
+              "review_gain": 12
+            },
+            {
+              "rank": 3,
+              "name": "Innovations Stem Cell Center",
+              "rating": 4.4,
+              "reviews": 31,
+              "review_velocity": 0.21,
+              "website": true,
+              "type": "Pain control clinic",
+              "_key": "ChIJh0KEqD8gTIYRyjWO7jQG4ZQ",
+              "rank_delta": 0,
+              "review_gain": 5
+            },
+            {
+              "rank": 4,
+              "name": "Dallas Regenerative & Anti-Aging",
+              "rating": 4.9,
+              "reviews": 27,
+              "review_velocity": 0.29,
+              "website": true,
+              "type": "Wellness center",
+              "_key": "ChIJMRMhW1IhTIYRxPwJ4GZqJfE",
+              "rank_delta": -2,
+              "review_gain": 7
+            },
+            {
+              "rank": 5,
+              "name": "Dallas Regenerative Solutions",
+              "rating": 4.0,
+              "reviews": 4,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Business to business service",
+              "_key": "ChIJnYn-yjyhToYRyjuvRUvqqJo",
+              "rank_delta": 1,
+              "review_gain": 0
+            },
+            {
+              "rank": 6,
+              "name": "ReMed Pain and Wellness Clinic",
+              "rating": 5.0,
+              "reviews": 101,
+              "review_velocity": 0.71,
+              "website": true,
+              "type": "Pain control clinic",
+              "_key": "ChIJ0yOLJcghTIYRugBioxrmjk0",
+              "rank_delta": 1,
+              "review_gain": 17
+            },
+            {
+              "rank": 7,
+              "name": "Innovare Tx Regenerative & Wellness Clinic",
+              "rating": 5.0,
+              "reviews": 77,
+              "review_velocity": 1.08,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJn_hozpUhTIYRKQoQN5LYKOo",
+              "rank_delta": 2,
+              "review_gain": 26
+            },
+            {
+              "rank": 8,
+              "name": "Regen Wellness",
+              "rating": 4.8,
+              "reviews": 61,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJy1bxHkOfToYRt6JhIfJWz88",
+              "rank_delta": 0,
+              "review_gain": 4
+            },
+            {
+              "rank": 9,
+              "name": "Regenerative Medicine of Texas",
+              "rating": 4.9,
+              "reviews": 104,
+              "review_velocity": 0.29,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJ2yZHBdulToYRxs6qspJs26w",
+              "rank_delta": 1,
+              "review_gain": 7
+            },
+            {
+              "rank": 10,
+              "name": "Principal Stem Cell Therapy and Wellness Institute",
+              "rating": 5.0,
+              "reviews": 4,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJo9zedGIlTIYR7d6WfLmR0w8",
+              "rank_delta": 2,
+              "review_gain": 0
+            },
+            {
+              "rank": 12,
+              "name": "Innovations Medical",
+              "rating": 4.5,
+              "reviews": 139,
+              "review_velocity": 0.08,
+              "website": true,
+              "type": "Plastic surgery clinic",
+              "_key": "ChIJi27uqD8gTIYRR11w59NFkf0",
+              "rank_delta": -1,
+              "review_gain": 2
+            },
+            {
+              "rank": 13,
+              "name": "Regenerative Institute of America",
+              "rating": 0.0,
+              "reviews": 0,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical Center",
+              "_key": "ChIJnTGr0WCfToYRo_QR6qAuPGk",
+              "rank_delta": 4,
+              "review_gain": 0
+            },
+            {
+              "rank": 14,
+              "name": "North Texas Musculoskeletal Medicine",
+              "rating": 4.9,
+              "reviews": 102,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJcw4oKMLUTYYRlJSmoCI2Gjw",
+              "rank_delta": 0,
+              "review_gain": 1
+            },
+            {
+              "rank": 15,
+              "name": "Advanced Regeneration",
+              "rating": 5.0,
+              "reviews": 80,
+              "review_velocity": 0.42,
+              "website": true,
+              "type": "Alternative medicine practitioner",
+              "_key": "ChIJCaBicLufToYRCLLUewVKaK0",
+              "rank_delta": 1,
+              "review_gain": 10
+            },
+            {
+              "rank": 16,
+              "name": "RegenRx Medical",
+              "rating": 4.7,
+              "reviews": 69,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Medical Center",
+              "_key": "ChIJP8_PZJg7TIYRQk71SMSjUHU",
+              "rank_delta": -1,
+              "review_gain": 1
+            },
+            {
+              "rank": 17,
+              "name": "Optimal Pain & Regenerative Medicine",
+              "rating": 4.7,
+              "reviews": 68,
+              "review_velocity": 0.75,
+              "website": true,
+              "type": "Pain control clinic",
+              "_key": "ChIJJ8XcisZiToYR6NCKCjYQoKg",
+              "rank_delta": 1,
+              "review_gain": 18
+            },
+            {
+              "rank": 18,
+              "name": "Legacy Pain and Regenerative Medicine: Trace Alexander, DC, FNP",
+              "rating": 5.0,
+              "reviews": 563,
+              "review_velocity": 0.83,
+              "website": true,
+              "type": "Chiropractor",
+              "_key": "ChIJm_V8dHQjTIYRzpczCf09sq0",
+              "rank_delta": 1,
+              "review_gain": 20
+            },
+            {
+              "rank": 19,
+              "name": "Dr. J Regenerative Medicine",
+              "rating": 4.7,
+              "reviews": 31,
+              "review_velocity": 0.25,
+              "website": true,
+              "type": "Doctor",
+              "_key": "ChIJDZ1kFYrUTYYRNNbQDw_YykU",
+              "rank_delta": 1,
+              "review_gain": 6
+            },
+            {
+              "rank": 20,
+              "name": "Advanced Regenerative Medicine",
+              "rating": 5.0,
+              "reviews": 6,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Doctor",
+              "_key": "ChIJ_4dJAbkbTIYRKo1mFYNRNmQ",
+              "rank_delta": -7,
+              "review_gain": 0
+            }
+          ],
+          "fastest_climber": {
+            "rank": 13,
+            "name": "Regenerative Institute of America",
+            "rating": 0.0,
+            "reviews": 0,
+            "review_velocity": 0.0,
+            "website": true,
+            "type": "Medical Center",
+            "_key": "ChIJnTGr0WCfToYRo_QR6qAuPGk",
+            "rank_delta": 4,
+            "review_gain": 0
+          },
+          "fastest_review_gainer": {
+            "rank": 1,
+            "name": "RegenOrthoSport Dallas",
+            "rating": 4.9,
+            "reviews": 146,
+            "review_velocity": 2.17,
+            "website": true,
+            "type": "Orthopedic clinic",
+            "_key": "ChIJsTdFUsKfToYRMBISPNn7Qmc",
+            "rank_delta": 0,
+            "review_gain": 52
+          },
+          "visibility": {
+            "current_rank": 5,
+            "best_rank": 5,
+            "your_ctr_pct": 4.8,
+            "best_ctr_pct": 4.8,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 4.8,
+            "lost_vs_best_pct": 0.0,
+            "lost_vs_best_rel": 0,
+            "reach_vs_top3_x": 14.6
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": false,
+              "label": "Review volume at/above category average",
+              "detail": "You have 4 vs a typical competitor's 82. Close the 78-review gap to match the pack."
+            },
+            {
+              "ok": false,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.0 vs category 4.81. A 0.81-star gap costs trust at a glance."
+            },
+            {
+              "ok": false,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 0.0/week (stalled). Listings that add 3+/week consistently outrank those below 1/week."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "RegenOrthoSport Dallas added 52 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 5,
+          "start_rank": 6,
+          "net_change": 1,
+          "best_rank": 5,
+          "worst_rank": 15
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 24, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-01T03:30:35.905923+00:00",
@@ -119695,7 +120352,9 @@
           "type": "followup_3",
           "sent_at": "2026-12-21T21:54:45.718691+00:00"
         }
-      ]
+      ],
+      "free_report_sent": "2026-12-24T19:28:31.975586+00:00",
+      "free_report_email": "info@dallasregenerativellc.com"
     },
     {
       "id": "50dfd94aafff",
@@ -119836,7 +120495,628 @@
             "category_avg_rating": 4.9,
             "position_summary": "competitive"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 24.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Jun 29",
+              "rank": 12
+            },
+            {
+              "date": "Jul 13",
+              "rank": 9
+            },
+            {
+              "date": "Jul 27",
+              "rank": 11
+            },
+            {
+              "date": "Aug 10",
+              "rank": 14
+            },
+            {
+              "date": "Aug 24",
+              "rank": 11
+            },
+            {
+              "date": "Sep 07",
+              "rank": 11
+            },
+            {
+              "date": "Oct 19",
+              "rank": 9
+            },
+            {
+              "date": "Nov 02",
+              "rank": 10
+            },
+            {
+              "date": "Nov 16",
+              "rank": 11
+            },
+            {
+              "date": "Dec 01",
+              "rank": 19
+            },
+            {
+              "date": "Dec 15",
+              "rank": 16
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Jun 29",
+              "reviews": 387
+            },
+            {
+              "date": "Jul 13",
+              "reviews": 387
+            },
+            {
+              "date": "Jul 27",
+              "reviews": 387
+            },
+            {
+              "date": "Aug 10",
+              "reviews": 391
+            },
+            {
+              "date": "Aug 24",
+              "reviews": 391
+            },
+            {
+              "date": "Sep 07",
+              "reviews": 391
+            },
+            {
+              "date": "Oct 19",
+              "reviews": 396
+            },
+            {
+              "date": "Nov 02",
+              "reviews": 396
+            },
+            {
+              "date": "Nov 16",
+              "reviews": 397
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 397
+            },
+            {
+              "date": "Dec 15",
+              "reviews": 396
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              12,
+              9,
+              11,
+              14,
+              11,
+              11,
+              9,
+              10,
+              11,
+              19,
+              16
+            ],
+            "dates": [
+              "Jun 29",
+              "Jul 13",
+              "Jul 27",
+              "Aug 10",
+              "Aug 24",
+              "Sep 07",
+              "Oct 19",
+              "Nov 02",
+              "Nov 16",
+              "Dec 01",
+              "Dec 15"
+            ],
+            "direction": "declining",
+            "best_rank": 9,
+            "worst_rank": 19
+          },
+          "review_velocity": {
+            "per_week": 0.38,
+            "total_gained": 9,
+            "weeks": 24.0,
+            "verdict": "slow"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "Lloyd Baker Injury Attorneys",
+              "rating": 4.9,
+              "reviews": 874,
+              "review_velocity": 0.79,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJUfJhKl4SK4cRxD6GXSNY6Bg"
+            },
+            {
+              "rank": 2,
+              "name": "TopDog Law Personal Injury Lawyers",
+              "rating": 4.8,
+              "reviews": 365,
+              "review_velocity": 5.06,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJCVEspNUPK4cRdoX35y0ZZag"
+            },
+            {
+              "rank": 3,
+              "name": "Car Accident Lawyer Pros Phoenix",
+              "rating": 4.9,
+              "reviews": 295,
+              "review_velocity": 1.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJPbzJIFsTK4cRFvNUSxdCvYk"
+            },
+            {
+              "rank": 4,
+              "name": "Kelly Law Team Phoenix",
+              "rating": 5.0,
+              "reviews": 390,
+              "review_velocity": 1.42,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJP6hZlSESK4cRZW6zfd58djA"
+            },
+            {
+              "rank": 5,
+              "name": "Hutzler Law - Phoenix Car Accident Lawyer",
+              "rating": 4.9,
+              "reviews": 171,
+              "review_velocity": 0.54,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJSSVdtkENK4cR_YNW97Ygx_g"
+            },
+            {
+              "rank": 6,
+              "name": "Phillips Law Group",
+              "rating": 4.9,
+              "reviews": 2567,
+              "review_velocity": 1.79,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJayKEyV8SK4cRvCr4be5bMvo"
+            },
+            {
+              "rank": 7,
+              "name": "Lamber Goodnow Injury Lawyers",
+              "rating": 4.9,
+              "reviews": 853,
+              "review_velocity": 3.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJU5Hxal4SK4cRmg5HQoSdRxo"
+            },
+            {
+              "rank": 8,
+              "name": "Runion Personal Injury Lawyers - Phoenix Office",
+              "rating": 4.9,
+              "reviews": 235,
+              "review_velocity": 1.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJW7ZF4nMNK4cRd3ZPrrgjy0Y"
+            },
+            {
+              "rank": 9,
+              "name": "Big Auto Accident Attorneys",
+              "rating": 4.9,
+              "reviews": 686,
+              "review_velocity": 1.08,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJQYIqcP11K4cRtkxwA3WnwYU"
+            },
+            {
+              "rank": 10,
+              "name": "Torgenson Law",
+              "rating": 5.0,
+              "reviews": 855,
+              "review_velocity": 8.83,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ5YwtVkcSK4cRbV4fVdUroVY"
+            },
+            {
+              "rank": 11,
+              "name": "Shapiro Law Team",
+              "rating": 5.0,
+              "reviews": 962,
+              "review_velocity": 4.46,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJzevGAq4LK4cRoOl6cmFDw7w"
+            },
+            {
+              "rank": 12,
+              "name": "Rack Law Accident Lawyers Phoenix",
+              "rating": 4.9,
+              "reviews": 573,
+              "review_velocity": 2.39,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJBVoQ_sULK4cRX_lfh6vZYPs"
+            },
+            {
+              "rank": 13,
+              "name": "National Injury Attorneys, LLC",
+              "rating": 5.0,
+              "reviews": 717,
+              "review_velocity": 3.12,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJQYka4GQhF6IRhISqnoLpF1s"
+            },
+            {
+              "rank": 14,
+              "name": "The Lowrider Lawyers",
+              "rating": 5.0,
+              "reviews": 150,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJf947qTATK4cRmB7m_4Jrz_A"
+            },
+            {
+              "rank": 15,
+              "name": "Solorzano Law Firm",
+              "rating": 5.0,
+              "reviews": 912,
+              "review_velocity": 3.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJIYw6cnwTK4cRQuebTbg5X48"
+            },
+            {
+              "rank": 16,
+              "name": "Goldberg & Osborne - Phoenix Injury Lawyers",
+              "rating": 4.7,
+              "reviews": 396,
+              "review_velocity": 0.38,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJx1RiRDgMK4cRHtVCI6Tz8nQ"
+            },
+            {
+              "rank": 17,
+              "name": "Rafi Law Group",
+              "rating": 4.6,
+              "reviews": 3596,
+              "review_velocity": 4.36,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJG2-BLk1uK4cRQ5fZCsoFqf4"
+            },
+            {
+              "rank": 18,
+              "name": "Esquire Law",
+              "rating": 4.8,
+              "reviews": 635,
+              "review_velocity": 4.21,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJK3QWXK0TK4cRfzvllM0-oe0"
+            },
+            {
+              "rank": 19,
+              "name": "Morgan & Morgan",
+              "rating": 4.7,
+              "reviews": 3448,
+              "review_velocity": 17.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ_ebI6c8TK4cRoLOmWnznGSQ"
+            },
+            {
+              "rank": 20,
+              "name": "Big Chad Law Injury & Accident Lawyers",
+              "rating": 5.0,
+              "reviews": 663,
+              "review_velocity": 1.79,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJd1VqW0sSK4cRMpvNtNppxpE"
+            }
+          ],
+          "subject": {
+            "rank": 16,
+            "name": "Goldberg & Osborne - Phoenix Injury Lawyers",
+            "rating": 4.7,
+            "reviews": 396,
+            "review_velocity": 0.38,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJx1RiRDgMK4cRHtVCI6Tz8nQ"
+          },
+          "benchmarks": {
+            "avg_rating": 4.89,
+            "avg_reviews": 967,
+            "median_reviews": 674,
+            "typical_reviews": 967,
+            "skewed": false,
+            "your_reviews": 396,
+            "your_rating": 4.7,
+            "reviews_percentile": 35,
+            "pack_size": 20,
+            "top_reviews": 3596
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "Lloyd Baker Injury Attorneys",
+              "rating": 4.9,
+              "reviews": 874,
+              "review_velocity": 0.79,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJUfJhKl4SK4cRxD6GXSNY6Bg",
+              "rank_delta": 0,
+              "review_gain": 19
+            },
+            {
+              "rank": 3,
+              "name": "Car Accident Lawyer Pros Phoenix",
+              "rating": 4.9,
+              "reviews": 295,
+              "review_velocity": 1.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJPbzJIFsTK4cRFvNUSxdCvYk",
+              "rank_delta": 2,
+              "review_gain": 28
+            },
+            {
+              "rank": 4,
+              "name": "Kelly Law Team Phoenix",
+              "rating": 5.0,
+              "reviews": 390,
+              "review_velocity": 1.42,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJP6hZlSESK4cRZW6zfd58djA",
+              "rank_delta": -2,
+              "review_gain": 34
+            },
+            {
+              "rank": 5,
+              "name": "Hutzler Law - Phoenix Car Accident Lawyer",
+              "rating": 4.9,
+              "reviews": 171,
+              "review_velocity": 0.54,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJSSVdtkENK4cR_YNW97Ygx_g",
+              "rank_delta": 2,
+              "review_gain": 13
+            },
+            {
+              "rank": 6,
+              "name": "Phillips Law Group",
+              "rating": 4.9,
+              "reviews": 2567,
+              "review_velocity": 1.79,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJayKEyV8SK4cRvCr4be5bMvo",
+              "rank_delta": -3,
+              "review_gain": 43
+            },
+            {
+              "rank": 7,
+              "name": "Lamber Goodnow Injury Lawyers",
+              "rating": 4.9,
+              "reviews": 853,
+              "review_velocity": 3.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJU5Hxal4SK4cRmg5HQoSdRxo",
+              "rank_delta": -3,
+              "review_gain": 76
+            },
+            {
+              "rank": 8,
+              "name": "Runion Personal Injury Lawyers - Phoenix Office",
+              "rating": 4.9,
+              "reviews": 235,
+              "review_velocity": 1.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJW7ZF4nMNK4cRd3ZPrrgjy0Y",
+              "rank_delta": -2,
+              "review_gain": 28
+            },
+            {
+              "rank": 9,
+              "name": "Big Auto Accident Attorneys",
+              "rating": 4.9,
+              "reviews": 686,
+              "review_velocity": 1.08,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJQYIqcP11K4cRtkxwA3WnwYU",
+              "rank_delta": 2,
+              "review_gain": 26
+            },
+            {
+              "rank": 10,
+              "name": "Torgenson Law",
+              "rating": 5.0,
+              "reviews": 855,
+              "review_velocity": 8.83,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ5YwtVkcSK4cRbV4fVdUroVY",
+              "rank_delta": 3,
+              "review_gain": 212
+            },
+            {
+              "rank": 11,
+              "name": "Shapiro Law Team",
+              "rating": 5.0,
+              "reviews": 962,
+              "review_velocity": 4.46,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJzevGAq4LK4cRoOl6cmFDw7w",
+              "rank_delta": -3,
+              "review_gain": 107
+            },
+            {
+              "rank": 13,
+              "name": "National Injury Attorneys, LLC",
+              "rating": 5.0,
+              "reviews": 717,
+              "review_velocity": 3.12,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJQYka4GQhF6IRhISqnoLpF1s",
+              "rank_delta": -4,
+              "review_gain": 75
+            },
+            {
+              "rank": 15,
+              "name": "Solorzano Law Firm",
+              "rating": 5.0,
+              "reviews": 912,
+              "review_velocity": 3.17,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJIYw6cnwTK4cRQuebTbg5X48",
+              "rank_delta": 3,
+              "review_gain": 76
+            },
+            {
+              "rank": 16,
+              "name": "Goldberg & Osborne - Phoenix Injury Lawyers",
+              "rating": 4.7,
+              "reviews": 396,
+              "review_velocity": 0.38,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJx1RiRDgMK4cRHtVCI6Tz8nQ",
+              "rank_delta": -4,
+              "review_gain": 9
+            },
+            {
+              "rank": 18,
+              "name": "Esquire Law",
+              "rating": 4.8,
+              "reviews": 635,
+              "review_velocity": 4.21,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJK3QWXK0TK4cRfzvllM0-oe0",
+              "rank_delta": 1,
+              "review_gain": 101
+            },
+            {
+              "rank": 19,
+              "name": "Morgan & Morgan",
+              "rating": 4.7,
+              "reviews": 3448,
+              "review_velocity": 17.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ_ebI6c8TK4cRoLOmWnznGSQ",
+              "rank_delta": -4,
+              "review_gain": 409
+            },
+            {
+              "rank": 20,
+              "name": "Big Chad Law Injury & Accident Lawyers",
+              "rating": 5.0,
+              "reviews": 663,
+              "review_velocity": 1.79,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJd1VqW0sSK4cRMpvNtNppxpE",
+              "rank_delta": 0,
+              "review_gain": 43
+            }
+          ],
+          "fastest_climber": {
+            "rank": 10,
+            "name": "Torgenson Law",
+            "rating": 5.0,
+            "reviews": 855,
+            "review_velocity": 8.83,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJ5YwtVkcSK4cRbV4fVdUroVY",
+            "rank_delta": 3,
+            "review_gain": 212
+          },
+          "fastest_review_gainer": {
+            "rank": 19,
+            "name": "Morgan & Morgan",
+            "rating": 4.7,
+            "reviews": 3448,
+            "review_velocity": 17.04,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJ_ebI6c8TK4cRoLOmWnznGSQ",
+            "rank_delta": -4,
+            "review_gain": 409
+          },
+          "visibility": {
+            "current_rank": 16,
+            "best_rank": 9,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 1.5,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 0.7,
+            "lost_vs_best_rel": 47,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": false,
+              "label": "Review volume at/above category average",
+              "detail": "You have 396 vs a typical competitor's 967. Close the 571-review gap to match the pack."
+            },
+            {
+              "ok": false,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.7 vs category 4.89. A 0.19-star gap costs trust at a glance."
+            },
+            {
+              "ok": false,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 0.38/week (slow). Listings that add 3+/week consistently outrank those below 1/week."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "Morgan & Morgan added 409 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 16,
+          "start_rank": 12,
+          "net_change": -4,
+          "best_rank": 9,
+          "worst_rank": 19
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 24, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-01T03:30:35.905929+00:00",
@@ -119855,7 +121135,9 @@
           "type": "followup_3",
           "sent_at": "2026-12-21T21:54:45.718691+00:00"
         }
-      ]
+      ],
+      "free_report_sent": "2026-12-24T19:28:51.037588+00:00",
+      "free_report_email": "usman@seconddial.com"
     },
     {
       "id": "e4456ef8fbc6",
@@ -131672,7 +132954,566 @@
             "category_avg_rating": 3.7,
             "position_summary": "competitive"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 22.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Jul 13",
+              "rank": 16
+            },
+            {
+              "date": "Jul 27",
+              "rank": 11
+            },
+            {
+              "date": "Aug 10",
+              "rank": 11
+            },
+            {
+              "date": "Aug 24",
+              "rank": 9
+            },
+            {
+              "date": "Oct 19",
+              "rank": 12
+            },
+            {
+              "date": "Dec 01",
+              "rank": 10
+            },
+            {
+              "date": "Dec 15",
+              "rank": 18
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Jul 13",
+              "reviews": 4
+            },
+            {
+              "date": "Jul 27",
+              "reviews": 4
+            },
+            {
+              "date": "Aug 10",
+              "reviews": 4
+            },
+            {
+              "date": "Aug 24",
+              "reviews": 4
+            },
+            {
+              "date": "Oct 19",
+              "reviews": 4
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 4
+            },
+            {
+              "date": "Dec 15",
+              "reviews": 4
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              16,
+              11,
+              11,
+              9,
+              12,
+              10,
+              18
+            ],
+            "dates": [
+              "Jul 13",
+              "Jul 27",
+              "Aug 10",
+              "Aug 24",
+              "Oct 19",
+              "Dec 01",
+              "Dec 15"
+            ],
+            "direction": "declining",
+            "best_rank": 9,
+            "worst_rank": 18
+          },
+          "review_velocity": {
+            "per_week": 0.0,
+            "total_gained": 0,
+            "weeks": 22.0,
+            "verdict": "stalled"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "Nucell Regenerative Health",
+              "rating": 4.9,
+              "reviews": 237,
+              "review_velocity": 0.25,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJLw-dtcLBxokRketsu9wD4KM"
+            },
+            {
+              "rank": 2,
+              "name": "Greenberg Regenerative Medicine",
+              "rating": 4.9,
+              "reviews": 128,
+              "review_velocity": 0.46,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJiXmutp_BxokRjiDIfnb02M8"
+            },
+            {
+              "rank": 3,
+              "name": "Stem Cells Philadelphia",
+              "rating": 4.7,
+              "reviews": 15,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical office",
+              "_key": "ChIJYxBoQVDBxokRdhS2oxlzSKg"
+            },
+            {
+              "rank": 4,
+              "name": "CHM Medical Aesthetics & Regenerative Medicine",
+              "rating": 5.0,
+              "reviews": 2,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Medical clinic",
+              "_key": "ChIJ26J2h6DIxokROVq9xPmP5RE"
+            },
+            {
+              "rank": 5,
+              "name": "Meeting Point Health",
+              "rating": 4.8,
+              "reviews": 177,
+              "review_velocity": 0.33,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJYbftxKG7xokRwVpQvpyOC-w"
+            },
+            {
+              "rank": 6,
+              "name": "Philadelphia PRP and Stem Cell Institute",
+              "rating": 0.0,
+              "reviews": 0,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJK2e7flXDxokRcdpkGCJ6xTY"
+            },
+            {
+              "rank": 7,
+              "name": "Regenexx Philadelphia",
+              "rating": 4.6,
+              "reviews": 82,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Orthopedic clinic",
+              "_key": "ChIJn0mQUPqvxokRC3UuzZiX3SI"
+            },
+            {
+              "rank": 8,
+              "name": "Regenerative Health Center",
+              "rating": 0.0,
+              "reviews": 0,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical office",
+              "_key": "ChIJEbMQQJHpxokR03nTZDYVAcE"
+            },
+            {
+              "rank": 9,
+              "name": "PRP in Philadelphia: Stuart Kauffman, D.O.",
+              "rating": 4.4,
+              "reviews": 40,
+              "review_velocity": -0.04,
+              "website": false,
+              "type": "Doctor",
+              "_key": "ChIJz8yeivmzxokR5zHxbCIXSvc"
+            },
+            {
+              "rank": 10,
+              "name": "Art of Pain Management",
+              "rating": 4.1,
+              "reviews": 23,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Pain control clinic",
+              "_key": "ChIJZRfexoGzxokR6dRwqMUtmh0"
+            },
+            {
+              "rank": 11,
+              "name": "Dr. Stephen Matta DO MBA ~ Regenerative Medicine",
+              "rating": 5.0,
+              "reviews": 3,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Sports medicine physician",
+              "_key": "ChIJQWzWwlO7xokR-r7FBj4XGkg"
+            },
+            {
+              "rank": 12,
+              "name": "Art of Pain Management & Regenerative Medicine",
+              "rating": 3.3,
+              "reviews": 34,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Pain management physician",
+              "_key": "ChIJ80jCZr3BxokReGhRDQ3Yyb4"
+            },
+            {
+              "rank": 13,
+              "name": "Restore Hyper Wellness",
+              "rating": 5.0,
+              "reviews": 210,
+              "review_velocity": 0.36,
+              "website": true,
+              "type": "Medical spa",
+              "_key": "ChIJo2n0KOXHxokRuYda6uYD1j8"
+            },
+            {
+              "rank": 14,
+              "name": "Philadelphia PRP and Stem Cell Institute",
+              "rating": 3.2,
+              "reviews": 25,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Pain control clinic",
+              "_key": "ChIJdV8awQwdcEARIHC1W7PEZ8M"
+            },
+            {
+              "rank": 15,
+              "name": "QC Kinetix - Baederwood",
+              "rating": 4.7,
+              "reviews": 42,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Orthopedic clinic",
+              "_key": "ChIJf0oUC6ixxokRSnllfAUb1e8"
+            },
+            {
+              "rank": 16,
+              "name": "The Regenerative Health & Wellness Center",
+              "rating": 4.7,
+              "reviews": 42,
+              "review_velocity": 0.38,
+              "website": true,
+              "type": "Wellness center",
+              "_key": "ChIJneViuWjNxokR7xe3cXzSAZc"
+            },
+            {
+              "rank": 17,
+              "name": "Regenerative Joint and Spine Center at Premier Orthopaedics",
+              "rating": 4.6,
+              "reviews": 16,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Orthopedic clinic",
+              "_key": "ChIJR-lTPbCVxokRfUAs8BpZsKk"
+            },
+            {
+              "rank": 18,
+              "name": "Scott Greenberg",
+              "rating": 5.0,
+              "reviews": 4,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJAQDAvArAxokR6hgY3LUoD9s"
+            },
+            {
+              "rank": 19,
+              "name": "Stem Cell Centers",
+              "rating": 0.0,
+              "reviews": 0,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Pain management physician",
+              "_key": "ChIJffd4GN2zxokRiYFY79n9ZX0"
+            }
+          ],
+          "subject": {
+            "rank": 18,
+            "name": "Scott Greenberg",
+            "rating": 5.0,
+            "reviews": 4,
+            "review_velocity": 0.0,
+            "website": true,
+            "type": "Medical clinic",
+            "_key": "ChIJAQDAvArAxokR6hgY3LUoD9s"
+          },
+          "benchmarks": {
+            "avg_rating": 4.56,
+            "avg_reviews": 57,
+            "median_reviews": 25,
+            "typical_reviews": 25,
+            "skewed": true,
+            "your_reviews": 4,
+            "your_rating": 5.0,
+            "reviews_percentile": 32,
+            "pack_size": 19,
+            "top_reviews": 237
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "Nucell Regenerative Health",
+              "rating": 4.9,
+              "reviews": 237,
+              "review_velocity": 0.25,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJLw-dtcLBxokRketsu9wD4KM",
+              "rank_delta": 1,
+              "review_gain": 6
+            },
+            {
+              "rank": 2,
+              "name": "Greenberg Regenerative Medicine",
+              "rating": 4.9,
+              "reviews": 128,
+              "review_velocity": 0.46,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJiXmutp_BxokRjiDIfnb02M8",
+              "rank_delta": 1,
+              "review_gain": 11
+            },
+            {
+              "rank": 3,
+              "name": "Stem Cells Philadelphia",
+              "rating": 4.7,
+              "reviews": 15,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Medical office",
+              "_key": "ChIJYxBoQVDBxokRdhS2oxlzSKg",
+              "rank_delta": 1,
+              "review_gain": 0
+            },
+            {
+              "rank": 4,
+              "name": "CHM Medical Aesthetics & Regenerative Medicine",
+              "rating": 5.0,
+              "reviews": 2,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Medical clinic",
+              "_key": "ChIJ26J2h6DIxokROVq9xPmP5RE",
+              "rank_delta": 1,
+              "review_gain": 0
+            },
+            {
+              "rank": 5,
+              "name": "Meeting Point Health",
+              "rating": 4.8,
+              "reviews": 177,
+              "review_velocity": 0.33,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJYbftxKG7xokRwVpQvpyOC-w",
+              "rank_delta": 4,
+              "review_gain": 8
+            },
+            {
+              "rank": 6,
+              "name": "Philadelphia PRP and Stem Cell Institute",
+              "rating": 0.0,
+              "reviews": 0,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Medical clinic",
+              "_key": "ChIJK2e7flXDxokRcdpkGCJ6xTY",
+              "rank_delta": 1,
+              "review_gain": -1
+            },
+            {
+              "rank": 7,
+              "name": "Regenexx Philadelphia",
+              "rating": 4.6,
+              "reviews": 82,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Orthopedic clinic",
+              "_key": "ChIJn0mQUPqvxokRC3UuzZiX3SI",
+              "rank_delta": -1,
+              "review_gain": 4
+            },
+            {
+              "rank": 9,
+              "name": "PRP in Philadelphia: Stuart Kauffman, D.O.",
+              "rating": 4.4,
+              "reviews": 40,
+              "review_velocity": -0.04,
+              "website": false,
+              "type": "Doctor",
+              "_key": "ChIJz8yeivmzxokR5zHxbCIXSvc",
+              "rank_delta": -1,
+              "review_gain": -1
+            },
+            {
+              "rank": 10,
+              "name": "Art of Pain Management",
+              "rating": 4.1,
+              "reviews": 23,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Pain control clinic",
+              "_key": "ChIJZRfexoGzxokR6dRwqMUtmh0",
+              "rank_delta": 1,
+              "review_gain": 1
+            },
+            {
+              "rank": 11,
+              "name": "Dr. Stephen Matta DO MBA ~ Regenerative Medicine",
+              "rating": 5.0,
+              "reviews": 3,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Sports medicine physician",
+              "_key": "ChIJQWzWwlO7xokR-r7FBj4XGkg",
+              "rank_delta": 5,
+              "review_gain": 0
+            },
+            {
+              "rank": 12,
+              "name": "Art of Pain Management & Regenerative Medicine",
+              "rating": 3.3,
+              "reviews": 34,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Pain management physician",
+              "_key": "ChIJ80jCZr3BxokReGhRDQ3Yyb4",
+              "rank_delta": 0,
+              "review_gain": 0
+            },
+            {
+              "rank": 15,
+              "name": "QC Kinetix - Baederwood",
+              "rating": 4.7,
+              "reviews": 42,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Orthopedic clinic",
+              "_key": "ChIJf0oUC6ixxokRSnllfAUb1e8",
+              "rank_delta": -1,
+              "review_gain": 0
+            },
+            {
+              "rank": 16,
+              "name": "The Regenerative Health & Wellness Center",
+              "rating": 4.7,
+              "reviews": 42,
+              "review_velocity": 0.38,
+              "website": true,
+              "type": "Wellness center",
+              "_key": "ChIJneViuWjNxokR7xe3cXzSAZc",
+              "rank_delta": 2,
+              "review_gain": 9
+            },
+            {
+              "rank": 17,
+              "name": "Regenerative Joint and Spine Center at Premier Orthopaedics",
+              "rating": 4.6,
+              "reviews": 16,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Orthopedic clinic",
+              "_key": "ChIJR-lTPbCVxokRfUAs8BpZsKk",
+              "rank_delta": -4,
+              "review_gain": 0
+            },
+            {
+              "rank": 19,
+              "name": "Stem Cell Centers",
+              "rating": 0.0,
+              "reviews": 0,
+              "review_velocity": 0.0,
+              "website": false,
+              "type": "Pain management physician",
+              "_key": "ChIJffd4GN2zxokRiYFY79n9ZX0",
+              "rank_delta": -4,
+              "review_gain": 0
+            }
+          ],
+          "fastest_climber": {
+            "rank": 11,
+            "name": "Dr. Stephen Matta DO MBA ~ Regenerative Medicine",
+            "rating": 5.0,
+            "reviews": 3,
+            "review_velocity": 0.0,
+            "website": false,
+            "type": "Sports medicine physician",
+            "_key": "ChIJQWzWwlO7xokR-r7FBj4XGkg",
+            "rank_delta": 5,
+            "review_gain": 0
+          },
+          "fastest_review_gainer": {
+            "rank": 2,
+            "name": "Greenberg Regenerative Medicine",
+            "rating": 4.9,
+            "reviews": 128,
+            "review_velocity": 0.46,
+            "website": true,
+            "type": "Medical clinic",
+            "_key": "ChIJiXmutp_BxokRjiDIfnb02M8",
+            "rank_delta": 1,
+            "review_gain": 11
+          },
+          "visibility": {
+            "current_rank": 18,
+            "best_rank": 9,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 1.5,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 0.7,
+            "lost_vs_best_rel": 47,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": false,
+              "label": "Review volume at/above category average",
+              "detail": "You have 4 vs a typical competitor's 25. Close the 21-review gap to match the pack."
+            },
+            {
+              "ok": true,
+              "label": "Star rating at/above category average",
+              "detail": "Your 5.0 vs category 4.56."
+            },
+            {
+              "ok": false,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 0.0/week (stalled). Listings that add 3+/week consistently outrank those below 1/week."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "Greenberg Regenerative Medicine added 11 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 18,
+          "start_rank": 16,
+          "net_change": -2,
+          "best_rank": 9,
+          "worst_rank": 18
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 24, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-15T10:34:00.125439+00:00",
@@ -131683,7 +133524,9 @@
           "type": "followup_1",
           "sent_at": "2026-12-21T21:54:45.718691+00:00"
         }
-      ]
+      ],
+      "free_report_sent": "2026-12-24T19:29:09.546346+00:00",
+      "free_report_email": "info@greenbergregen.com"
     },
     {
       "id": "8ce872fd5ddf",
