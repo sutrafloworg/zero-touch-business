@@ -1,0 +1,8 @@
+2026-12-27 08:19:38,228 [INFO] seo_orchestrator — ============================================================
+2026-12-27 08:19:38,228 [INFO] seo_orchestrator — Starting SEO Site pipeline — AI Tools Insider
+2026-12-27 08:19:38,228 [INFO] seo_orchestrator — Timestamp: 2026-12-27T08:19:38.228598+00:00
+2026-12-27 08:19:38,228 [INFO] seo_orchestrator — ============================================================
+2026-12-27 08:19:38,253 [INFO] seo_orchestrator — [1/4] Keyword Agent: selecting next 8 keywords...
+2026-12-27 08:19:38,254 [INFO] agents.keyword_agent — Keyword Agent: no pending keywords remaining
+2026-12-27 08:19:38,254 [INFO] seo_orchestrator — No pending keywords — pipeline complete (all keywords processed!)
+2026-12-27 08:19:38,254 [INFO] seo_orchestrator — Keyword stats: {'done': 42, 'failed': 9}
