@@ -1,18 +1,8 @@
 {
-  "last_run": "2026-12-22T14:45:44.120913+00:00",
-  "issues_published": 34,
+  "last_run": "2026-12-29T15:34:40.470450+00:00",
+  "issues_published": 35,
   "consecutive_failures": 0,
   "last_published_urls": [
-    "https://techcrunch.com/2026/10/19/microsoft-says-ai-agents-are-like-insider-threats-as-frontier-models-cant-be-trusted/",
-    "https://techcrunch.com/2026/10/19/hackers-hit-ai-coding-tool-opencode-running-up-charges-on-users-ai-accounts/",
-    "https://openai.com/index/amp-beyond-coding",
-    "https://techcrunch.com/2026/10/20/otter-ai-raises-320-million-from-general-catalysts-growth-fund-for-its-meeting-tool/",
-    "https://techcrunch.com/2026/10/19/laplace-intelligence-red-teams-robots-and-self-driving-cars-before-they-hit-the-real-world/",
-    "https://techcrunch.com/2026/10/17/replit-is-no-longer-working-with-anthropic-ceo-says/",
-    "https://openai.com/index/low-resource-programming-languages",
-    "https://openai.com/index/sullivan-cromwell",
-    "https://openai.com/index/third-moment-research",
-    "https://www.technologyreview.com/2026/10/19/1147095/ai-stranded-claude-virtual-desert-island-play/",
     "https://techcrunch.com/2026/10/26/how-openai-turned-its-coding-tools-into-dots-an-always-on-personal-assistant/",
     "https://openai.com/index/uber-chatgpt-work-rollout",
     "https://openai.com/index/openai-models-google-cloud",
@@ -102,11 +92,21 @@
     "https://openai.com/index/how-we-built-intelligent-ui",
     "https://openai.com/index/introducing-gpt-live-1-2",
     "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-    "https://openai.com/index/global-post-election-report"
+    "https://openai.com/index/global-post-election-report",
+    "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+    "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+    "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+    "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+    "https://www.producthunt.com/products/nvidia",
+    "https://www.producthunt.com/products/second-brain-cloudflare",
+    "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+    "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
   ],
-  "affiliate_rotation_index": 74,
+  "affiliate_rotation_index": 76,
   "pending_retry": [],
   "total_subscribers_last_check": 2,
   "last_status": "OK",
-  "last_broadcast_id": "27797131"
+  "last_broadcast_id": "27911237"
 }
