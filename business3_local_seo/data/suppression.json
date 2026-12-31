@@ -195,6 +195,10 @@
     "hello@thrivemd.co": {
       "added_at": "2026-12-18T16:38:05.409559+00:00",
       "reason": "hard_bounce"
+    },
+    "ryan@lounge.ai": {
+      "added_at": "2026-12-31T18:27:16.764961+00:00",
+      "reason": "unsubscribe_reply"
     }
   }
 }
