@@ -136348,12 +136348,671 @@
             "category_avg_rating": 4.8,
             "position_summary": "above average"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 24.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Jul 13",
+              "rank": 10
+            },
+            {
+              "date": "Jul 27",
+              "rank": 8
+            },
+            {
+              "date": "Aug 10",
+              "rank": 9
+            },
+            {
+              "date": "Aug 24",
+              "rank": 9
+            },
+            {
+              "date": "Sep 07",
+              "rank": 8
+            },
+            {
+              "date": "Sep 21",
+              "rank": 10
+            },
+            {
+              "date": "Oct 19",
+              "rank": 8
+            },
+            {
+              "date": "Nov 02",
+              "rank": 18
+            },
+            {
+              "date": "Dec 01",
+              "rank": 6
+            },
+            {
+              "date": "Dec 15",
+              "rank": 6
+            },
+            {
+              "date": "Dec 28",
+              "rank": 15
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Jul 13",
+              "reviews": 1215
+            },
+            {
+              "date": "Jul 27",
+              "reviews": 1224
+            },
+            {
+              "date": "Aug 10",
+              "reviews": 1229
+            },
+            {
+              "date": "Aug 24",
+              "reviews": 1238
+            },
+            {
+              "date": "Sep 07",
+              "reviews": 1244
+            },
+            {
+              "date": "Sep 21",
+              "reviews": 1200
+            },
+            {
+              "date": "Oct 19",
+              "reviews": 1283
+            },
+            {
+              "date": "Nov 02",
+              "reviews": 1285
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 1306
+            },
+            {
+              "date": "Dec 15",
+              "reviews": 1336
+            },
+            {
+              "date": "Dec 28",
+              "reviews": 1341
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              10,
+              8,
+              9,
+              9,
+              8,
+              10,
+              8,
+              18,
+              6,
+              6,
+              15
+            ],
+            "dates": [
+              "Jul 13",
+              "Jul 27",
+              "Aug 10",
+              "Aug 24",
+              "Sep 07",
+              "Sep 21",
+              "Oct 19",
+              "Nov 02",
+              "Dec 01",
+              "Dec 15",
+              "Dec 28"
+            ],
+            "direction": "declining",
+            "best_rank": 6,
+            "worst_rank": 18
+          },
+          "review_velocity": {
+            "per_week": 5.25,
+            "total_gained": 126,
+            "weeks": 24.0,
+            "verdict": "strong"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "Malman Law",
+              "rating": 4.8,
+              "reviews": 5604,
+              "review_velocity": 24.92,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJNX5Q7LksDogRyP2RQqDa4uk"
+            },
+            {
+              "rank": 2,
+              "name": "Abels & Annes, P.C.",
+              "rating": 5.0,
+              "reviews": 254,
+              "review_velocity": 0.75,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJp6pa2LosDogR18tVV9R9gQM"
+            },
+            {
+              "rank": 3,
+              "name": "Levin & Perconti",
+              "rating": 4.8,
+              "reviews": 608,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJVYFIH7EsDogR7qVPXG2TT4M"
+            },
+            {
+              "rank": 4,
+              "name": "McCreadyLaw Injury Attorneys",
+              "rating": 4.7,
+              "reviews": 984,
+              "review_velocity": 5.79,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJPWO5FjwlDogR1aT6WGSROVE"
+            },
+            {
+              "rank": 5,
+              "name": "Morgan & Morgan",
+              "rating": 4.8,
+              "reviews": 2279,
+              "review_velocity": 4.96,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJl7dE1JstDogRiHSXrsFqFxU"
+            },
+            {
+              "rank": 6,
+              "name": "The Kryder Law Group, LLC",
+              "rating": 4.8,
+              "reviews": 558,
+              "review_velocity": 0.46,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ64RsIrosDogRm7DEZnr7-Vg"
+            },
+            {
+              "rank": 7,
+              "name": "Ankin Law",
+              "rating": 4.8,
+              "reviews": 1387,
+              "review_velocity": 1.54,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ_YEhdbQsDogRwVaIZxKs7H0"
+            },
+            {
+              "rank": 8,
+              "name": "Attorneys of Chicago Personal Injury Lawyers",
+              "rating": 4.9,
+              "reviews": 139,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJL0Yu-oo_DogRD2GRrDdaw9U"
+            },
+            {
+              "rank": 9,
+              "name": "Powell and Pisman",
+              "rating": 4.8,
+              "reviews": 478,
+              "review_velocity": 1.83,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ1Vtpk03TD4gRN_oPxUEQNVM"
+            },
+            {
+              "rank": 10,
+              "name": "Gainsberg Injury and Accident Lawyers",
+              "rating": 4.9,
+              "reviews": 538,
+              "review_velocity": 1.08,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJhYmczbosDogRwkmGwY0BUlo"
+            },
+            {
+              "rank": 11,
+              "name": "Salvi, Schostok & Pritchard P.C.",
+              "rating": 4.8,
+              "reviews": 226,
+              "review_velocity": 0.42,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJCfpx0bosDogRbAxDNZclqnU"
+            },
+            {
+              "rank": 12,
+              "name": "Zayed Law Personal Injury Attorneys",
+              "rating": 5.0,
+              "reviews": 38,
+              "review_velocity": 4.33,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJmewfk4DND4gRYnPtkwcRRCQ"
+            },
+            {
+              "rank": 13,
+              "name": "Shea Law Group",
+              "rating": 4.9,
+              "reviews": 317,
+              "review_velocity": 0.79,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ3er_oJrSD4gReMs5rCvCOmo"
+            },
+            {
+              "rank": 14,
+              "name": "Rosenfeld Injury Lawyers LLC",
+              "rating": 4.8,
+              "reviews": 454,
+              "review_velocity": 1.12,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJp6pa2LosDogRnEqIt5kGI94"
+            },
+            {
+              "rank": 15,
+              "name": "Costa Ivone, LLC",
+              "rating": 4.7,
+              "reviews": 1341,
+              "review_velocity": 5.25,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJGSENjmc0DogRM2VTcv3KPE8"
+            },
+            {
+              "rank": 16,
+              "name": "Midwest Injury Lawyers",
+              "rating": 5.0,
+              "reviews": 143,
+              "review_velocity": 0.46,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJX5sP4sAtDogR_ShU3Rmr5pk"
+            },
+            {
+              "rank": 17,
+              "name": "Willens & Baez Personal Injury Lawyers, P.C.",
+              "rating": 5.0,
+              "reviews": 166,
+              "review_velocity": -0.12,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJSwAazbssDogRz5Kw4LrDj4A"
+            },
+            {
+              "rank": 18,
+              "name": "Zayed Law Personal Injury Attorneys",
+              "rating": 4.8,
+              "reviews": 617,
+              "review_velocity": 2.25,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJRym6wbssDogRbAhYrIj82h8"
+            },
+            {
+              "rank": 19,
+              "name": "Connolly Injury Law - Chicago Workers Comp Lawyer",
+              "rating": 5.0,
+              "reviews": 234,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJfaMs7RnTD4gRwm0KeOFE2Ow"
+            },
+            {
+              "rank": 20,
+              "name": "Staver Accident Injury Lawyers, P.C.",
+              "rating": 4.9,
+              "reviews": 330,
+              "review_velocity": 0.38,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJc6Wsu7ssDogRljDWsfcqUAw"
+            }
+          ],
+          "subject": {
+            "rank": 15,
+            "name": "Costa Ivone, LLC",
+            "rating": 4.7,
+            "reviews": 1341,
+            "review_velocity": 5.25,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJGSENjmc0DogRM2VTcv3KPE8"
+          },
+          "benchmarks": {
+            "avg_rating": 4.86,
+            "avg_reviews": 835,
+            "median_reviews": 466,
+            "typical_reviews": 835,
+            "skewed": false,
+            "your_reviews": 1341,
+            "your_rating": 4.7,
+            "reviews_percentile": 85,
+            "pack_size": 20,
+            "top_reviews": 5604
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "Malman Law",
+              "rating": 4.8,
+              "reviews": 5604,
+              "review_velocity": 24.92,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJNX5Q7LksDogRyP2RQqDa4uk",
+              "rank_delta": 0,
+              "review_gain": 598
+            },
+            {
+              "rank": 2,
+              "name": "Abels & Annes, P.C.",
+              "rating": 5.0,
+              "reviews": 254,
+              "review_velocity": 0.75,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJp6pa2LosDogR18tVV9R9gQM",
+              "rank_delta": 0,
+              "review_gain": 18
+            },
+            {
+              "rank": 3,
+              "name": "Levin & Perconti",
+              "rating": 4.8,
+              "reviews": 608,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJVYFIH7EsDogR7qVPXG2TT4M",
+              "rank_delta": 0,
+              "review_gain": -1
+            },
+            {
+              "rank": 4,
+              "name": "McCreadyLaw Injury Attorneys",
+              "rating": 4.7,
+              "reviews": 984,
+              "review_velocity": 5.79,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJPWO5FjwlDogR1aT6WGSROVE",
+              "rank_delta": 0,
+              "review_gain": 139
+            },
+            {
+              "rank": 5,
+              "name": "Morgan & Morgan",
+              "rating": 4.8,
+              "reviews": 2279,
+              "review_velocity": 4.96,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJl7dE1JstDogRiHSXrsFqFxU",
+              "rank_delta": 7,
+              "review_gain": 119
+            },
+            {
+              "rank": 6,
+              "name": "The Kryder Law Group, LLC",
+              "rating": 4.8,
+              "reviews": 558,
+              "review_velocity": 0.46,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ64RsIrosDogRm7DEZnr7-Vg",
+              "rank_delta": 0,
+              "review_gain": 11
+            },
+            {
+              "rank": 7,
+              "name": "Ankin Law",
+              "rating": 4.8,
+              "reviews": 1387,
+              "review_velocity": 1.54,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ_YEhdbQsDogRwVaIZxKs7H0",
+              "rank_delta": 8,
+              "review_gain": 37
+            },
+            {
+              "rank": 8,
+              "name": "Attorneys of Chicago Personal Injury Lawyers",
+              "rating": 4.9,
+              "reviews": 139,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJL0Yu-oo_DogRD2GRrDdaw9U",
+              "rank_delta": -3,
+              "review_gain": 0
+            },
+            {
+              "rank": 9,
+              "name": "Powell and Pisman",
+              "rating": 4.8,
+              "reviews": 478,
+              "review_velocity": 1.83,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ1Vtpk03TD4gRN_oPxUEQNVM",
+              "rank_delta": -1,
+              "review_gain": 44
+            },
+            {
+              "rank": 10,
+              "name": "Gainsberg Injury and Accident Lawyers",
+              "rating": 4.9,
+              "reviews": 538,
+              "review_velocity": 1.08,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJhYmczbosDogRwkmGwY0BUlo",
+              "rank_delta": 6,
+              "review_gain": 26
+            },
+            {
+              "rank": 11,
+              "name": "Salvi, Schostok & Pritchard P.C.",
+              "rating": 4.8,
+              "reviews": 226,
+              "review_velocity": 0.42,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJCfpx0bosDogRbAxDNZclqnU",
+              "rank_delta": 0,
+              "review_gain": 10
+            },
+            {
+              "rank": 13,
+              "name": "Shea Law Group",
+              "rating": 4.9,
+              "reviews": 317,
+              "review_velocity": 0.79,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJ3er_oJrSD4gReMs5rCvCOmo",
+              "rank_delta": -4,
+              "review_gain": 19
+            },
+            {
+              "rank": 14,
+              "name": "Rosenfeld Injury Lawyers LLC",
+              "rating": 4.8,
+              "reviews": 454,
+              "review_velocity": 1.12,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJp6pa2LosDogRnEqIt5kGI94",
+              "rank_delta": 0,
+              "review_gain": 27
+            },
+            {
+              "rank": 15,
+              "name": "Costa Ivone, LLC",
+              "rating": 4.7,
+              "reviews": 1341,
+              "review_velocity": 5.25,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJGSENjmc0DogRM2VTcv3KPE8",
+              "rank_delta": -5,
+              "review_gain": 126
+            },
+            {
+              "rank": 16,
+              "name": "Midwest Injury Lawyers",
+              "rating": 5.0,
+              "reviews": 143,
+              "review_velocity": 0.46,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJX5sP4sAtDogR_ShU3Rmr5pk",
+              "rank_delta": -3,
+              "review_gain": 11
+            },
+            {
+              "rank": 17,
+              "name": "Willens & Baez Personal Injury Lawyers, P.C.",
+              "rating": 5.0,
+              "reviews": 166,
+              "review_velocity": -0.12,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJSwAazbssDogRz5Kw4LrDj4A",
+              "rank_delta": 1,
+              "review_gain": -3
+            },
+            {
+              "rank": 18,
+              "name": "Zayed Law Personal Injury Attorneys",
+              "rating": 4.8,
+              "reviews": 617,
+              "review_velocity": 2.25,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJRym6wbssDogRbAhYrIj82h8",
+              "rank_delta": 1,
+              "review_gain": 54
+            },
+            {
+              "rank": 19,
+              "name": "Connolly Injury Law - Chicago Workers Comp Lawyer",
+              "rating": 5.0,
+              "reviews": 234,
+              "review_velocity": -0.04,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJfaMs7RnTD4gRwm0KeOFE2Ow",
+              "rank_delta": -12,
+              "review_gain": -1
+            },
+            {
+              "rank": 20,
+              "name": "Staver Accident Injury Lawyers, P.C.",
+              "rating": 4.9,
+              "reviews": 330,
+              "review_velocity": 0.38,
+              "website": true,
+              "type": "Personal injury attorney",
+              "_key": "ChIJc6Wsu7ssDogRljDWsfcqUAw",
+              "rank_delta": 0,
+              "review_gain": 9
+            }
+          ],
+          "fastest_climber": {
+            "rank": 7,
+            "name": "Ankin Law",
+            "rating": 4.8,
+            "reviews": 1387,
+            "review_velocity": 1.54,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJ_YEhdbQsDogRwVaIZxKs7H0",
+            "rank_delta": 8,
+            "review_gain": 37
+          },
+          "fastest_review_gainer": {
+            "rank": 1,
+            "name": "Malman Law",
+            "rating": 4.8,
+            "reviews": 5604,
+            "review_velocity": 24.92,
+            "website": true,
+            "type": "Personal injury attorney",
+            "_key": "ChIJNX5Q7LksDogRyP2RQqDa4uk",
+            "rank_delta": 0,
+            "review_gain": 598
+          },
+          "visibility": {
+            "current_rank": 15,
+            "best_rank": 6,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 3.4,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 2.6,
+            "lost_vs_best_rel": 76,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": true,
+              "label": "Review volume at/above category average",
+              "detail": "You have 1341 vs a typical competitor's 835."
+            },
+            {
+              "ok": false,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.7 vs category 4.86. A 0.16-star gap costs trust at a glance."
+            },
+            {
+              "ok": true,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 5.25/week (strong)."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "Malman Law added 598 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 15,
+          "start_rank": 10,
+          "net_change": -5,
+          "best_rank": 6,
+          "worst_rank": 18
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 31, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-28T23:17:18.453118+00:00",
       "status": "pending",
-      "delivered_at": null
+      "delivered_at": null,
+      "free_report_sent": "2026-12-31T20:29:41.517772+00:00",
+      "free_report_email": "socialmedia@costaivone.com"
     },
     {
       "id": "73649cf3d73b",
@@ -139941,12 +140600,573 @@
             "category_avg_rating": 5.0,
             "position_summary": "needs attention"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 18.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Aug 24",
+              "rank": 15
+            },
+            {
+              "date": "Oct 19",
+              "rank": 17
+            },
+            {
+              "date": "Nov 16",
+              "rank": 18
+            },
+            {
+              "date": "Dec 01",
+              "rank": 17
+            },
+            {
+              "date": "Dec 15",
+              "rank": 10
+            },
+            {
+              "date": "Dec 28",
+              "rank": 19
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Aug 24",
+              "reviews": 11
+            },
+            {
+              "date": "Oct 19",
+              "reviews": 12
+            },
+            {
+              "date": "Nov 16",
+              "reviews": 12
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 12
+            },
+            {
+              "date": "Dec 15",
+              "reviews": 12
+            },
+            {
+              "date": "Dec 28",
+              "reviews": 12
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              15,
+              17,
+              18,
+              17,
+              10,
+              19
+            ],
+            "dates": [
+              "Aug 24",
+              "Oct 19",
+              "Nov 16",
+              "Dec 01",
+              "Dec 15",
+              "Dec 28"
+            ],
+            "direction": "declining",
+            "best_rank": 10,
+            "worst_rank": 19
+          },
+          "review_velocity": {
+            "per_week": 0.06,
+            "total_gained": 1,
+            "weeks": 18.0,
+            "verdict": "slow"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "Kinoko Real Estate | Kevin & Nini Gueco",
+              "rating": 4.9,
+              "reviews": 110,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJlc_Z-NV_j4ARFhqSzFaIFKc"
+            },
+            {
+              "rank": 2,
+              "name": "Sasha Mazur | Selling San Francisco | Luxury Residential Real Estate Team",
+              "rating": 5.0,
+              "reviews": 41,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJOwRI9fNogk0ReKeKXgZd8Hc"
+            },
+            {
+              "rank": 3,
+              "name": "Dan Risman Jones | Ascend Real Estate",
+              "rating": 4.9,
+              "reviews": 104,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJb1k7WNN_j4ARjCkrz9uM9x0"
+            },
+            {
+              "rank": 4,
+              "name": "Philip Farr Properties - Luxury San Francisco Bay Area Real Estate",
+              "rating": 5.0,
+              "reviews": 32,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJO3lMPOQ5S6cRYM31eAegUuw"
+            },
+            {
+              "rank": 5,
+              "name": "Anna Shea San Francisco Realtor",
+              "rating": 5.0,
+              "reviews": 48,
+              "review_velocity": -0.17,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJj_zlz_V9j4ARK8YKmZIsUxU"
+            },
+            {
+              "rank": 6,
+              "name": "Erin Thompson | Luxury Real Estate Agent | San Francisco | Compass, Founding Member",
+              "rating": 5.0,
+              "reviews": 14,
+              "review_velocity": 0.12,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJUTPyONuAhYARJp7mKtiSz38"
+            },
+            {
+              "rank": 7,
+              "name": "Ruth Krishnan - San Francisco Real Estate",
+              "rating": 5.0,
+              "reviews": 280,
+              "review_velocity": 1.0,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJl0vQbqGBhYARWPL4xEFZ5Bs"
+            },
+            {
+              "rank": 8,
+              "name": "Grant Edward Beggs, Sotheby's International Realty, Luxury Real Estate Agent",
+              "rating": 5.0,
+              "reviews": 33,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJq6r6RtiAhYAReiI-86Qz8b8"
+            },
+            {
+              "rank": 9,
+              "name": "Luba Muzichenko, San Francisco Real Estate Expert",
+              "rating": 5.0,
+              "reviews": 44,
+              "review_velocity": 0.12,
+              "website": true,
+              "type": "Real estate consultant",
+              "_key": "ChIJaRCAVBJ-j4AR3a9iJPTO2HI"
+            },
+            {
+              "rank": 10,
+              "name": "Pacific Edge Real Estate",
+              "rating": 5.0,
+              "reviews": 80,
+              "review_velocity": 0.12,
+              "website": true,
+              "type": "Real estate consultant",
+              "_key": "ChIJ19YBiWh_j4AREoHHkJbgKjQ"
+            },
+            {
+              "rank": 11,
+              "name": "Luxe Places International Realty: Jeffrey Marples",
+              "rating": 5.0,
+              "reviews": 109,
+              "review_velocity": 0.29,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJQ5nKRpeBhYARX_aF34N-zEI"
+            },
+            {
+              "rank": 12,
+              "name": "Mpire Luxe Real Estate",
+              "rating": 5.0,
+              "reviews": 18,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJV943wsOFzgYReuhHZq-hMns"
+            },
+            {
+              "rank": 13,
+              "name": "Haven Group - San Francisco Real Estate Agents",
+              "rating": 5.0,
+              "reviews": 55,
+              "review_velocity": 0.75,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJvclXc6mBhYARvJgC4H1kmf4"
+            },
+            {
+              "rank": 14,
+              "name": "Michael Harrington | San Francisco Luxury Real Estate | Sotheby's International Realty",
+              "rating": 5.0,
+              "reviews": 6,
+              "review_velocity": 0.12,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJk-pFMPaAhYARQ5IO5CT7HyM"
+            },
+            {
+              "rank": 15,
+              "name": "The SF Team | James Shinbori + Eva Stoyanov + Kasia Meron | Compass - Top 1% Real Estate Company San Francisco",
+              "rating": 5.0,
+              "reviews": 23,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJu5sBndSBhYARFdJYsBMx5ec"
+            },
+            {
+              "rank": 16,
+              "name": "Ackerman Realty Group",
+              "rating": 5.0,
+              "reviews": 51,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJ8-UQDNOBhYARaPVfncApSsg"
+            },
+            {
+              "rank": 17,
+              "name": "Janice Lee San Francisco Real Estate",
+              "rating": 4.9,
+              "reviews": 49,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJ6eP0hGKHhYARINxcNrp5b_o"
+            },
+            {
+              "rank": 18,
+              "name": "Michelle Kim | Mosaik Real Estate | Top 1% SF Realtor",
+              "rating": 5.0,
+              "reviews": 79,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJq7RBrgZ_j4ARS2bdvSo_hAI"
+            },
+            {
+              "rank": 19,
+              "name": "Betty Taisch - Luxury Property Specialist",
+              "rating": 4.7,
+              "reviews": 12,
+              "review_velocity": 0.06,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJdWPHy759j4ARmUlAM0LqruY"
+            },
+            {
+              "rank": 20,
+              "name": "Nicholas Guzman | Luxury Real Estate Advisor | Compass",
+              "rating": 5.0,
+              "reviews": 16,
+              "review_velocity": -0.2,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJoXlb6cuAj4ARDjptYYmrys0"
+            }
+          ],
+          "subject": {
+            "rank": 19,
+            "name": "Betty Taisch - Luxury Property Specialist",
+            "rating": 4.7,
+            "reviews": 12,
+            "review_velocity": 0.06,
+            "website": true,
+            "type": "Real estate agent",
+            "_key": "ChIJdWPHy759j4ARmUlAM0LqruY"
+          },
+          "benchmarks": {
+            "avg_rating": 4.97,
+            "avg_reviews": 60,
+            "median_reviews": 46,
+            "typical_reviews": 60,
+            "skewed": false,
+            "your_reviews": 12,
+            "your_rating": 4.7,
+            "reviews_percentile": 10,
+            "pack_size": 20,
+            "top_reviews": 280
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "Kinoko Real Estate | Kevin & Nini Gueco",
+              "rating": 4.9,
+              "reviews": 110,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJlc_Z-NV_j4ARFhqSzFaIFKc",
+              "rank_delta": 0,
+              "review_gain": 4
+            },
+            {
+              "rank": 2,
+              "name": "Sasha Mazur | Selling San Francisco | Luxury Residential Real Estate Team",
+              "rating": 5.0,
+              "reviews": 41,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJOwRI9fNogk0ReKeKXgZd8Hc",
+              "rank_delta": 1,
+              "review_gain": 4
+            },
+            {
+              "rank": 3,
+              "name": "Dan Risman Jones | Ascend Real Estate",
+              "rating": 4.9,
+              "reviews": 104,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJb1k7WNN_j4ARjCkrz9uM9x0",
+              "rank_delta": 16,
+              "review_gain": 4
+            },
+            {
+              "rank": 4,
+              "name": "Philip Farr Properties - Luxury San Francisco Bay Area Real Estate",
+              "rating": 5.0,
+              "reviews": 32,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJO3lMPOQ5S6cRYM31eAegUuw",
+              "rank_delta": -2,
+              "review_gain": 1
+            },
+            {
+              "rank": 5,
+              "name": "Anna Shea San Francisco Realtor",
+              "rating": 5.0,
+              "reviews": 48,
+              "review_velocity": -0.17,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJj_zlz_V9j4ARK8YKmZIsUxU",
+              "rank_delta": 8,
+              "review_gain": -4
+            },
+            {
+              "rank": 6,
+              "name": "Erin Thompson | Luxury Real Estate Agent | San Francisco | Compass, Founding Member",
+              "rating": 5.0,
+              "reviews": 14,
+              "review_velocity": 0.12,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJUTPyONuAhYARJp7mKtiSz38",
+              "rank_delta": 0,
+              "review_gain": 3
+            },
+            {
+              "rank": 7,
+              "name": "Ruth Krishnan - San Francisco Real Estate",
+              "rating": 5.0,
+              "reviews": 280,
+              "review_velocity": 1.0,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJl0vQbqGBhYARWPL4xEFZ5Bs",
+              "rank_delta": -3,
+              "review_gain": 24
+            },
+            {
+              "rank": 8,
+              "name": "Grant Edward Beggs, Sotheby's International Realty, Luxury Real Estate Agent",
+              "rating": 5.0,
+              "reviews": 33,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJq6r6RtiAhYAReiI-86Qz8b8",
+              "rank_delta": 1,
+              "review_gain": 0
+            },
+            {
+              "rank": 10,
+              "name": "Pacific Edge Real Estate",
+              "rating": 5.0,
+              "reviews": 80,
+              "review_velocity": 0.12,
+              "website": true,
+              "type": "Real estate consultant",
+              "_key": "ChIJ19YBiWh_j4AREoHHkJbgKjQ",
+              "rank_delta": 0,
+              "review_gain": 3
+            },
+            {
+              "rank": 11,
+              "name": "Luxe Places International Realty: Jeffrey Marples",
+              "rating": 5.0,
+              "reviews": 109,
+              "review_velocity": 0.29,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJQ5nKRpeBhYARX_aF34N-zEI",
+              "rank_delta": -3,
+              "review_gain": 7
+            },
+            {
+              "rank": 12,
+              "name": "Mpire Luxe Real Estate",
+              "rating": 5.0,
+              "reviews": 18,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJV943wsOFzgYReuhHZq-hMns",
+              "rank_delta": 6,
+              "review_gain": 0
+            },
+            {
+              "rank": 14,
+              "name": "Michael Harrington | San Francisco Luxury Real Estate | Sotheby's International Realty",
+              "rating": 5.0,
+              "reviews": 6,
+              "review_velocity": 0.12,
+              "website": true,
+              "type": "Real estate agency",
+              "_key": "ChIJk-pFMPaAhYARQ5IO5CT7HyM",
+              "rank_delta": -3,
+              "review_gain": 3
+            },
+            {
+              "rank": 15,
+              "name": "The SF Team | James Shinbori + Eva Stoyanov + Kasia Meron | Compass - Top 1% Real Estate Company San Francisco",
+              "rating": 5.0,
+              "reviews": 23,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJu5sBndSBhYARFdJYsBMx5ec",
+              "rank_delta": 2,
+              "review_gain": 1
+            },
+            {
+              "rank": 17,
+              "name": "Janice Lee San Francisco Real Estate",
+              "rating": 4.9,
+              "reviews": 49,
+              "review_velocity": 0.17,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJ6eP0hGKHhYARINxcNrp5b_o",
+              "rank_delta": -10,
+              "review_gain": 4
+            },
+            {
+              "rank": 18,
+              "name": "Michelle Kim | Mosaik Real Estate | Top 1% SF Realtor",
+              "rating": 5.0,
+              "reviews": 79,
+              "review_velocity": 0.04,
+              "website": true,
+              "type": "Real estate agent",
+              "_key": "ChIJq7RBrgZ_j4ARS2bdvSo_hAI",
+              "rank_delta": -6,
+              "review_gain": 1
+            }
+          ],
+          "fastest_climber": {
+            "rank": 3,
+            "name": "Dan Risman Jones | Ascend Real Estate",
+            "rating": 4.9,
+            "reviews": 104,
+            "review_velocity": 0.17,
+            "website": true,
+            "type": "Real estate agent",
+            "_key": "ChIJb1k7WNN_j4ARjCkrz9uM9x0",
+            "rank_delta": 16,
+            "review_gain": 4
+          },
+          "fastest_review_gainer": {
+            "rank": 7,
+            "name": "Ruth Krishnan - San Francisco Real Estate",
+            "rating": 5.0,
+            "reviews": 280,
+            "review_velocity": 1.0,
+            "website": true,
+            "type": "Real estate agent",
+            "_key": "ChIJl0vQbqGBhYARWPL4xEFZ5Bs",
+            "rank_delta": -3,
+            "review_gain": 24
+          },
+          "visibility": {
+            "current_rank": 19,
+            "best_rank": 10,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 1.2,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 0.4,
+            "lost_vs_best_rel": 33,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": false,
+              "label": "Review volume at/above category average",
+              "detail": "You have 12 vs a typical competitor's 60. Close the 48-review gap to match the pack."
+            },
+            {
+              "ok": false,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.7 vs category 4.97. A 0.27-star gap costs trust at a glance."
+            },
+            {
+              "ok": false,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 0.06/week (slow). Listings that add 3+/week consistently outrank those below 1/week."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "Ruth Krishnan - San Francisco Real Es. added 24 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 19,
+          "start_rank": 15,
+          "net_change": -4,
+          "best_rank": 10,
+          "worst_rank": 19
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 31, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-28T23:17:18.453263+00:00",
       "status": "pending",
-      "delivered_at": null
+      "delivered_at": null,
+      "free_report_sent": "2026-12-31T20:29:22.011806+00:00",
+      "free_report_email": "betty@taisch.com"
     },
     {
       "id": "3e9eeeb99b10",
@@ -140183,12 +141403,611 @@
             "category_avg_rating": 4.8,
             "position_summary": "competitive"
           }
-        }
+        },
+        "_analytics": {
+          "has_history": true,
+          "weeks_span": 24.0,
+          "n_snapshots": 12,
+          "rank_history": [
+            {
+              "date": "Jul 13",
+              "rank": 6
+            },
+            {
+              "date": "Jul 27",
+              "rank": 6
+            },
+            {
+              "date": "Aug 10",
+              "rank": 4
+            },
+            {
+              "date": "Aug 24",
+              "rank": 5
+            },
+            {
+              "date": "Sep 07",
+              "rank": 6
+            },
+            {
+              "date": "Oct 19",
+              "rank": 6
+            },
+            {
+              "date": "Nov 02",
+              "rank": 6
+            },
+            {
+              "date": "Nov 16",
+              "rank": 4
+            },
+            {
+              "date": "Dec 01",
+              "rank": 5
+            },
+            {
+              "date": "Dec 15",
+              "rank": 4
+            },
+            {
+              "date": "Dec 28",
+              "rank": 17
+            }
+          ],
+          "review_history": [
+            {
+              "date": "Jul 13",
+              "reviews": 761
+            },
+            {
+              "date": "Jul 27",
+              "reviews": 760
+            },
+            {
+              "date": "Aug 10",
+              "reviews": 767
+            },
+            {
+              "date": "Aug 24",
+              "reviews": 766
+            },
+            {
+              "date": "Sep 07",
+              "reviews": 768
+            },
+            {
+              "date": "Oct 19",
+              "reviews": 772
+            },
+            {
+              "date": "Nov 02",
+              "reviews": 773
+            },
+            {
+              "date": "Nov 16",
+              "reviews": 777
+            },
+            {
+              "date": "Dec 01",
+              "reviews": 779
+            },
+            {
+              "date": "Dec 15",
+              "reviews": 781
+            },
+            {
+              "date": "Dec 28",
+              "reviews": 781
+            }
+          ],
+          "rank_trend": {
+            "history": [
+              6,
+              6,
+              4,
+              5,
+              6,
+              6,
+              6,
+              4,
+              5,
+              4,
+              17
+            ],
+            "dates": [
+              "Jul 13",
+              "Jul 27",
+              "Aug 10",
+              "Aug 24",
+              "Sep 07",
+              "Oct 19",
+              "Nov 02",
+              "Nov 16",
+              "Dec 01",
+              "Dec 15",
+              "Dec 28"
+            ],
+            "direction": "declining",
+            "best_rank": 4,
+            "worst_rank": 17
+          },
+          "review_velocity": {
+            "per_week": 0.83,
+            "total_gained": 20,
+            "weeks": 24.0,
+            "verdict": "slow"
+          },
+          "competitors": [
+            {
+              "rank": 1,
+              "name": "2 Sons Plumbing & Sewer",
+              "rating": 4.9,
+              "reviews": 4204,
+              "review_velocity": 12.96,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJY9f2kZZDkFQRx4l7iyvvJfc"
+            },
+            {
+              "rank": 2,
+              "name": "Bee's Plumbing and Heating",
+              "rating": 4.8,
+              "reviews": 3998,
+              "review_velocity": 15.25,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJz41gBj1BkFQRZEHDjHnhDoA"
+            },
+            {
+              "rank": 3,
+              "name": "Gene Johnson Plumbing",
+              "rating": 4.8,
+              "reviews": 5075,
+              "review_velocity": 21.75,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJB9bQ9OUSkFQRWL7rHmHc8VY"
+            },
+            {
+              "rank": 4,
+              "name": "Beacon Plumbing, Heating, Electrical & Mechanical Inc - Seattle",
+              "rating": 4.6,
+              "reviews": 3975,
+              "review_velocity": 26.38,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJe3YWAgNrkFQRg8fpOVXax-Q"
+            },
+            {
+              "rank": 5,
+              "name": "Mr. Rooter Plumbing of Seattle",
+              "rating": 4.8,
+              "reviews": 2731,
+              "review_velocity": 1.21,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ75-pVKxDkFQRs_HYI-CfFLY"
+            },
+            {
+              "rank": 6,
+              "name": "Anthony's Plumbing",
+              "rating": 5.0,
+              "reviews": 324,
+              "review_velocity": 1.71,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ6fPvVAZBkFQRRBH2ircI6Oc"
+            },
+            {
+              "rank": 7,
+              "name": "Ben\u2019s Plumbing & Drain Cleaning",
+              "rating": 5.0,
+              "reviews": 535,
+              "review_velocity": 5.62,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJR9F8WpAVkFQRW0XZXUvXrtQ"
+            },
+            {
+              "rank": 8,
+              "name": "Raymark Plumbing & Sewer",
+              "rating": 4.8,
+              "reviews": 549,
+              "review_velocity": 3.83,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ3SaIwuATkFQRA_MoY4J_6_s"
+            },
+            {
+              "rank": 9,
+              "name": "Seattle Emergency Plumber Kings",
+              "rating": 4.8,
+              "reviews": 21,
+              "review_velocity": -0.29,
+              "website": false,
+              "type": "Plumber",
+              "_key": "ChIJV55EQbYVkFQRiWT-AkG_Mms"
+            },
+            {
+              "rank": 10,
+              "name": "Craftsman Plumbing",
+              "rating": 4.9,
+              "reviews": 735,
+              "review_velocity": 1.88,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJoZJShdAVkFQRSi2H5YyzP6c"
+            },
+            {
+              "rank": 11,
+              "name": "Best Plumbing",
+              "rating": 4.6,
+              "reviews": 852,
+              "review_velocity": 2.17,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJTU677kAFkFQR7JnZZzgzY3s"
+            },
+            {
+              "rank": 12,
+              "name": "O'Neill Plumbing",
+              "rating": 4.8,
+              "reviews": 403,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJVVVVVZFskFQRI4jTzqkiD0s"
+            },
+            {
+              "rank": 13,
+              "name": "Jafco Plumbing and Sewer",
+              "rating": 4.8,
+              "reviews": 294,
+              "review_velocity": 0.62,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ6dbpGOsEkFQRA1bKE_FJJt0"
+            },
+            {
+              "rank": 14,
+              "name": "Odyssey Plumbing",
+              "rating": 5.0,
+              "reviews": 212,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJWYv1qxcVkFQR1Yx6PIxaJSk"
+            },
+            {
+              "rank": 15,
+              "name": "Steve\u2019s Plumbing, LLC",
+              "rating": 5.0,
+              "reviews": 332,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJNTUwzh3lgSERc4R_ntcubyY"
+            },
+            {
+              "rank": 16,
+              "name": "OneCall Plumber, Seattle",
+              "rating": 5.0,
+              "reviews": 34,
+              "review_velocity": 0.78,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJr_Itr6imDwkRGDYfIsrdOVA"
+            },
+            {
+              "rank": 17,
+              "name": "Bob Oates Sewer Rooter LLC",
+              "rating": 4.8,
+              "reviews": 781,
+              "review_velocity": 0.83,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ_aSJYrYVkFQRIHUUiNK21WY"
+            },
+            {
+              "rank": 18,
+              "name": "Parker Services Plumbing",
+              "rating": 4.9,
+              "reviews": 116,
+              "review_velocity": 0.08,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJW2QIEboVkFQRzBcw8tJ96eA"
+            },
+            {
+              "rank": 19,
+              "name": "South West Plumbing, Heating, Air, & Electric",
+              "rating": 4.8,
+              "reviews": 12614,
+              "review_velocity": 84.8,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJVVVVVWVThVQR6yJlnNfRq-o"
+            },
+            {
+              "rank": 20,
+              "name": "Done Right Plumbing, Heating, and Sewer Repair",
+              "rating": 4.9,
+              "reviews": 318,
+              "review_velocity": 0.0,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJhUYP0F0QkFQRwpV1XD4DDGw"
+            }
+          ],
+          "subject": {
+            "rank": 17,
+            "name": "Bob Oates Sewer Rooter LLC",
+            "rating": 4.8,
+            "reviews": 781,
+            "review_velocity": 0.83,
+            "website": true,
+            "type": "Plumber",
+            "_key": "ChIJ_aSJYrYVkFQRIHUUiNK21WY"
+          },
+          "benchmarks": {
+            "avg_rating": 4.85,
+            "avg_reviews": 1905,
+            "median_reviews": 542,
+            "typical_reviews": 542,
+            "skewed": true,
+            "your_reviews": 781,
+            "your_rating": 4.8,
+            "reviews_percentile": 65,
+            "pack_size": 20,
+            "top_reviews": 12614
+          },
+          "movement": [
+            {
+              "rank": 1,
+              "name": "2 Sons Plumbing & Sewer",
+              "rating": 4.9,
+              "reviews": 4204,
+              "review_velocity": 12.96,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJY9f2kZZDkFQRx4l7iyvvJfc",
+              "rank_delta": 7,
+              "review_gain": 311
+            },
+            {
+              "rank": 2,
+              "name": "Bee's Plumbing and Heating",
+              "rating": 4.8,
+              "reviews": 3998,
+              "review_velocity": 15.25,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJz41gBj1BkFQRZEHDjHnhDoA",
+              "rank_delta": 5,
+              "review_gain": 366
+            },
+            {
+              "rank": 3,
+              "name": "Gene Johnson Plumbing",
+              "rating": 4.8,
+              "reviews": 5075,
+              "review_velocity": 21.75,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJB9bQ9OUSkFQRWL7rHmHc8VY",
+              "rank_delta": 1,
+              "review_gain": 522
+            },
+            {
+              "rank": 4,
+              "name": "Beacon Plumbing, Heating, Electrical & Mechanical Inc - Seattle",
+              "rating": 4.6,
+              "reviews": 3975,
+              "review_velocity": 26.38,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJe3YWAgNrkFQRg8fpOVXax-Q",
+              "rank_delta": -2,
+              "review_gain": 633
+            },
+            {
+              "rank": 5,
+              "name": "Mr. Rooter Plumbing of Seattle",
+              "rating": 4.8,
+              "reviews": 2731,
+              "review_velocity": 1.21,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ75-pVKxDkFQRs_HYI-CfFLY",
+              "rank_delta": -4,
+              "review_gain": 29
+            },
+            {
+              "rank": 6,
+              "name": "Anthony's Plumbing",
+              "rating": 5.0,
+              "reviews": 324,
+              "review_velocity": 1.71,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ6fPvVAZBkFQRRBH2ircI6Oc",
+              "rank_delta": 12,
+              "review_gain": 41
+            },
+            {
+              "rank": 7,
+              "name": "Ben\u2019s Plumbing & Drain Cleaning",
+              "rating": 5.0,
+              "reviews": 535,
+              "review_velocity": 5.62,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJR9F8WpAVkFQRW0XZXUvXrtQ",
+              "rank_delta": 13,
+              "review_gain": 135
+            },
+            {
+              "rank": 8,
+              "name": "Raymark Plumbing & Sewer",
+              "rating": 4.8,
+              "reviews": 549,
+              "review_velocity": 3.83,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ3SaIwuATkFQRA_MoY4J_6_s",
+              "rank_delta": 2,
+              "review_gain": 92
+            },
+            {
+              "rank": 9,
+              "name": "Seattle Emergency Plumber Kings",
+              "rating": 4.8,
+              "reviews": 21,
+              "review_velocity": -0.29,
+              "website": false,
+              "type": "Plumber",
+              "_key": "ChIJV55EQbYVkFQRiWT-AkG_Mms",
+              "rank_delta": -6,
+              "review_gain": -7
+            },
+            {
+              "rank": 10,
+              "name": "Craftsman Plumbing",
+              "rating": 4.9,
+              "reviews": 735,
+              "review_velocity": 1.88,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJoZJShdAVkFQRSi2H5YyzP6c",
+              "rank_delta": 3,
+              "review_gain": 45
+            },
+            {
+              "rank": 11,
+              "name": "Best Plumbing",
+              "rating": 4.6,
+              "reviews": 852,
+              "review_velocity": 2.17,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJTU677kAFkFQR7JnZZzgzY3s",
+              "rank_delta": 0,
+              "review_gain": 52
+            },
+            {
+              "rank": 13,
+              "name": "Jafco Plumbing and Sewer",
+              "rating": 4.8,
+              "reviews": 294,
+              "review_velocity": 0.62,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ6dbpGOsEkFQRA1bKE_FJJt0",
+              "rank_delta": -8,
+              "review_gain": 15
+            },
+            {
+              "rank": 17,
+              "name": "Bob Oates Sewer Rooter LLC",
+              "rating": 4.8,
+              "reviews": 781,
+              "review_velocity": 0.83,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJ_aSJYrYVkFQRIHUUiNK21WY",
+              "rank_delta": -11,
+              "review_gain": 20
+            },
+            {
+              "rank": 18,
+              "name": "Parker Services Plumbing",
+              "rating": 4.9,
+              "reviews": 116,
+              "review_velocity": 0.08,
+              "website": true,
+              "type": "Plumber",
+              "_key": "ChIJW2QIEboVkFQRzBcw8tJ96eA",
+              "rank_delta": -2,
+              "review_gain": 2
+            }
+          ],
+          "fastest_climber": {
+            "rank": 7,
+            "name": "Ben\u2019s Plumbing & Drain Cleaning",
+            "rating": 5.0,
+            "reviews": 535,
+            "review_velocity": 5.62,
+            "website": true,
+            "type": "Plumber",
+            "_key": "ChIJR9F8WpAVkFQRW0XZXUvXrtQ",
+            "rank_delta": 13,
+            "review_gain": 135
+          },
+          "fastest_review_gainer": {
+            "rank": 4,
+            "name": "Beacon Plumbing, Heating, Electrical & Mechanical Inc - Seattle",
+            "rating": 4.6,
+            "reviews": 3975,
+            "review_velocity": 26.38,
+            "website": true,
+            "type": "Plumber",
+            "_key": "ChIJe3YWAgNrkFQRg8fpOVXax-Q",
+            "rank_delta": -2,
+            "review_gain": 633
+          },
+          "visibility": {
+            "current_rank": 17,
+            "best_rank": 4,
+            "your_ctr_pct": 0.8,
+            "best_ctr_pct": 6.4,
+            "top3_ctr_pct": 70.3,
+            "share_pct": 0.8,
+            "lost_vs_best_pct": 5.6,
+            "lost_vs_best_rel": 88,
+            "reach_vs_top3_x": 87.9
+          },
+          "gbp": [
+            {
+              "ok": true,
+              "label": "Website linked on Google Business Profile",
+              "detail": "Linked."
+            },
+            {
+              "ok": true,
+              "label": "Review volume at/above category average",
+              "detail": "You have 781 vs a typical competitor's 542."
+            },
+            {
+              "ok": false,
+              "label": "Star rating at/above category average",
+              "detail": "Your 4.8 vs category 4.85. A 0.05-star gap costs trust at a glance."
+            },
+            {
+              "ok": false,
+              "label": "Adding >=1 review/week (recency signal)",
+              "detail": "You are at 0.83/week (slow). Listings that add 3+/week consistently outrank those below 1/week."
+            },
+            {
+              "ok": false,
+              "label": "Keeping pace with the fastest-gaining competitor",
+              "detail": "Beacon Plumbing, Heating, Electrical. added 633 reviews over the tracked window."
+            }
+          ],
+          "current_rank": 17,
+          "start_rank": 6,
+          "net_change": -11,
+          "best_rank": 4,
+          "worst_rank": 17
+        },
+        "_confidence_score": 10,
+        "_scan_date": "December 31, 2026"
       },
       "pdf_path": "",
       "created_at": "2026-12-28T23:17:18.453274+00:00",
       "status": "pending",
-      "delivered_at": null
+      "delivered_at": null,
+      "free_report_sent": "2026-12-31T20:29:00.520859+00:00",
+      "free_report_email": "info@boboates.com"
     },
     {
       "id": "556881ac28a1",
